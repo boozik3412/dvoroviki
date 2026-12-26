@@ -1,0 +1,15 @@
+{
+  "name": "Dvoroviki.ImpulseMotion.PlayModeTests",
+  "rootNamespace": "Dvoroviki.ImpulseMotion.Tests.PlayMode",
+  "references": ["Dvoroviki.ImpulseMotion.Client"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

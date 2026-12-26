@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "selection_status": "approved",
+  "selection_decision": "DEC-015",
+  "source": {
+    "task_id": "REDACTED",
+    "received_at_utc": "2026-09-11T11:07:10Z",
+    "quote": "мне все нравится, с твоими комментариями по доработке согласен. Берем их как основной набор арен. Также делаем распределение по типу игры (смекалка, скорость, знания)."
+  },
+  "category_status": "approved",
+  "categories": [
+    {
+      "id": "ingenuity",
+      "name": "Смекалка"
+    },
+    {
+      "id": "speed",
+      "name": "Скорость"
+    },
+    {
+      "id": "knowledge",
+      "name": "Знания"
+    }
+  ],
+  "classification_status": "design_baseline",
+  "classification_decision": "DEC-016",
+  "release_plan_status": "partial_first_prototype_selected",
+  "implementation_gate": "DV-T029",
+  "spec": "docs/20_arena_catalog.md",
+  "protected_contract": {
+    "required_release": "R1",
+    "simultaneous_online_pvp": true,
+    "simultaneous_online_coop": true,
+    "automatic_competition": true,
+    "local_coop": true,
+    "ranking_scopes": [
+      "house",
+      "courtyard",
+      "school",
+      "district",
+      "city",
+      "country"
+    ],
+    "walk_evidence": "measured_steps_single_carrier",
+    "skills_are_child_assessment": false,
+    "paid_advantage": false
+  },
+  "primary_arenas": [
+    {
+      "id": "ARENA-001",
+      "name": "Морской бой",
+      "selection_status": "approved",
+      "skill_category": "ingenuity",
+      "secondary_skills": [],
+      "control_type": "turn_based",
+      "classification_status": "design_baseline",
+      "mechanic": "hidden_fleet",
+      "summary": "Поочерёдный поиск скрытого компактного флота; равные ограниченные способности.",
+      "fairness_profile": "equal_rules_information",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    },
+    {
+      "id": "ARENA-002",
+      "name": "Дуэль Искр",
+      "selection_status": "approved",
+      "skill_category": "ingenuity",
+      "secondary_skills": [],
+      "control_type": "turn_based",
+      "classification_status": "design_baseline",
+      "mechanic": "match3_shared_board",
+      "summary": "Обмен фишек и комбинации «3 в ряд» на общем поле по очереди; не угадывание кода.",
+      "fairness_profile": "equal_rules_information",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    },
+    {
+      "id": "ARENA-003",
+      "name": "Тайный код",
+      "selection_status": "approved",
+      "skill_category": "ingenuity",
+      "secondary_skills": [],
+      "control_type": "turn_based",
+      "classification_status": "design_baseline",
+      "mechanic": "bulls_and_cows",
+      "summary": "Отдельная дуэль кодов «быки и коровы» с равными попытками и информацией; Mastermind не отдельная арена.",
+      "fairness_profile": "equal_rules_information",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    },
+    {
+      "id": "ARENA-004",
+      "name": "Меловая дуэль",
+      "selection_status": "approved",
+      "skill_category": "ingenuity",
+      "secondary_skills": [],
+      "control_type": "turn_based",
+      "classification_status": "design_baseline",
+      "mechanic": "noughts_and_crosses",
+      "summary": "Введение 3×3; рабочий вариант 5×5 и четыре в ряд, детали требуют проверки.",
+      "fairness_profile": "equal_rules_information",
+      "opponent": "other_player",
+      "rules_status": "design_baseline",
+      "balance_status": "research_required",
+      "release_stage": "P1",
+      "rules_version": "chalk-duel-0.1.0",
+      "rules_spec": "docs/22_chalk_duel_spec.md"
+    },
+    {
+      "id": "ARENA-005",
+      "name": "Точки",
+      "selection_status": "approved",
+      "skill_category": "ingenuity",
+      "secondary_skills": [],
+      "control_type": "turn_based",
+      "classification_status": "design_baseline",
+      "mechanic": "surround_opponent_points",
+      "summary": "Окружение точек соперника; не квадраты и не замыкание сторон клеток.",
+      "fairness_profile": "equal_rules_information",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    },
+    {
+      "id": "ARENA-006",
+      "name": "Автоматика",
+      "selection_status": "approved",
+      "skill_category": "ingenuity",
+      "secondary_skills": [],
+      "control_type": "automatic",
+      "classification_status": "design_baseline",
+      "mechanic": "robot_programming_pvp",
+      "summary": "Герой собирает робота из модулей и простых правил; автоматический PvP с роботом другого игрока, равный бюджет/класс; герой остаётся эмоциональным центром.",
+      "fairness_profile": "equal_robot_budget_class",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    },
+    {
+      "id": "ARENA-007",
+      "name": "Захват земли",
+      "selection_status": "approved",
+      "skill_category": "speed",
+      "secondary_skills": [
+        "ingenuity"
+      ],
+      "control_type": "realtime",
+      "classification_status": "design_baseline",
+      "mechanic": "trail_territory_capture",
+      "summary": "Движение, след и замыкание территории; соперник прерывает захват.",
+      "fairness_profile": "hero_preparation_pending",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    },
+    {
+      "id": "ARENA-008",
+      "name": "Салочки",
+      "selection_status": "approved",
+      "skill_category": "speed",
+      "secondary_skills": [],
+      "control_type": "realtime",
+      "classification_status": "design_baseline",
+      "mechanic": "digital_tag",
+      "summary": "2–4 цифровых героя, счёт салок; защита от повторной салки — рабочее правило. Реальные шаги не используются.",
+      "fairness_profile": "hero_preparation_pending",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    },
+    {
+      "id": "ARENA-009",
+      "name": "Балда",
+      "selection_status": "approved",
+      "skill_category": "knowledge",
+      "secondary_skills": [],
+      "control_type": "turn_based",
+      "classification_status": "design_baseline",
+      "mechanic": "add_letter_make_word",
+      "summary": "Добавить букву и составить новое слово; подготовленный словарь и одинаковая проверка.",
+      "fairness_profile": "equal_rules_information",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    },
+    {
+      "id": "ARENA-010",
+      "name": "Потерянное слово",
+      "selection_status": "approved",
+      "skill_category": "knowledge",
+      "secondary_skills": [],
+      "control_type": "turn_based",
+      "classification_status": "design_baseline",
+      "mechanic": "restore_hidden_word",
+      "summary": "Мягкая виселица: восстановить надпись, одинаковое слово, лимит ошибок и подсказки.",
+      "fairness_profile": "equal_rules_information",
+      "opponent": "other_player",
+      "rules_status": "spec_pending",
+      "balance_status": "research_required",
+      "release_stage": null
+    }
+  ],
+  "cooperative_tasks": [
+    {
+      "id": "COOP-001",
+      "name": "Операция Варежка",
+      "catalog_role": "separate_cooperative_task",
+      "mode": "online_coop",
+      "status": "design_baseline",
+      "spec": "docs/05_competitions.md"
+    },
+    {
+      "id": "COOP-002",
+      "name": "Разделённый код",
+      "catalog_role": "separate_cooperative_task",
+      "mode": "local_coop",
+      "status": "design_baseline",
+      "spec": "docs/05_competitions.md"
+    }
+  ],
+  "legacy_proposals": [
+    {
+      "id": "LEGACY-001",
+      "name": "Прорыв",
+      "status": "superseded_primary",
+      "role": "prototype_proposal",
+      "spec": "docs/05_competitions.md",
+      "tasks": [
+        "DV-T011",
+        "DV-T016"
+      ]
+    },
+    {
+      "id": "LEGACY-002",
+      "name": "Крепость из коробок",
+      "status": "superseded_primary",
+      "role": "prototype_proposal",
+      "spec": "docs/05_competitions.md",
+      "tasks": [
+        "DV-T017"
+      ]
+    }
+  ],
+  "first_prototype": {
+    "arena_id": "ARENA-004",
+    "stage": "P1",
+    "selection_status": "approved",
+    "decision_id": "DEC-017",
+    "received_at_utc": "2026-09-11T16:30:20Z",
+    "source_kind": "direct_user_answer",
+    "source_quote": "Меловая дуэль — крестики-нолики",
+    "rules_version": "chalk-duel-0.1.0",
+    "rules_status": "design_baseline",
+    "spec": "docs/22_chalk_duel_spec.md",
+    "implementation_status": "not_started",
+    "remaining_release_plan_task": "DV-T031"
+  },
+  "current_release_plan": {
+    "status": "approved",
+    "release": "R1",
+    "authority": "coordination/DV-R1-OWNER-DECISIONS-20261021.json",
+    "included_primary_arenas": [
+      "ARENA-004",
+      "ARENA-006"
+    ],
+    "deferred_primary_arenas": [
+      "ARENA-001",
+      "ARENA-002",
+      "ARENA-003",
+      "ARENA-005",
+      "ARENA-007",
+      "ARENA-008",
+      "ARENA-009",
+      "ARENA-010"
+    ],
+    "cooperative_tasks": [
+      "COOP-001",
+      "COOP-002"
+    ],
+    "ranking_scopes": [
+      "house",
+      "courtyard",
+      "school",
+      "district",
+      "city",
+      "country"
+    ],
+    "rules_spec": "docs/r1-current-decisions.md",
+    "implementation_acceptance": "NOT_ESTABLISHED_BY_CATALOG"
+  },
+  "legacy_release_fields_note": "schema_version1 release_plan_status, primary_arenas.release_stage and first_prototype retain the September baseline checked by the existing v1 validator. They are historical compatibility fields, not the current R1 plan; current_release_plan is the explicitly approved successor. Runtime consumers use the frozen E01 contract; this metadata change does not activate gameplay."
+}

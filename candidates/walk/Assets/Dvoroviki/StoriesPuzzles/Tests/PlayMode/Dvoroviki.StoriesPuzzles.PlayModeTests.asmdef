@@ -1,0 +1,19 @@
+{
+  "name": "Dvoroviki.StoriesPuzzles.PlayModeTests",
+  "rootNamespace": "Dvoroviki.StoriesPuzzles.Client.Tests.PlayMode",
+  "references": [
+    "Dvoroviki.StoriesPuzzles.Client",
+    "Dvoroviki.Headquarters.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Headquarters.dll", "Progression.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

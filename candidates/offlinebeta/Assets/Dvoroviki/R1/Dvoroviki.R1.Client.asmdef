@@ -1,0 +1,14 @@
+{
+  "name": "Dvoroviki.R1.Client",
+  "rootNamespace": "Dvoroviki.R1.Client",
+  "references": ["Unity.ugui", "Dvoroviki.Activity.Client", "Dvoroviki.ActivityDelivery.Client"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Newtonsoft.Json.dll"],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

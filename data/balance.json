@@ -1,0 +1,84 @@
+{
+  "version": "balance-0.1.0",
+  "status": "design_baseline",
+  "day_timezone": "UTC",
+  "hero": {
+    "max_level": 30,
+    "xp_coefficient": 100,
+    "team_unlock": 8,
+    "third_hero_unlock": 12,
+    "primary_share_percent": 80
+  },
+  "steps": {
+    "bands": [
+      {
+        "count": 3000,
+        "quarter_weight": 4
+      },
+      {
+        "count": 3000,
+        "quarter_weight": 2
+      },
+      {
+        "count": 3000,
+        "quarter_weight": 1
+      }
+    ],
+    "xp_divisor": 10,
+    "sparks_divisor": 100
+  },
+  "stories": {
+    "xp": [
+      80,
+      50,
+      30
+    ],
+    "sparks": 5,
+    "daily_limit": 2,
+    "catalog_families": 12
+  },
+  "puzzles": {
+    "xp": 40,
+    "sparks": 3,
+    "daily_limit": 3,
+    "catalog_unique": 36
+  },
+  "active": {
+    "base_xp": 30,
+    "win_bonus": 20,
+    "draw_bonus": 10,
+    "sparks": 4,
+    "daily_limit": 5
+  },
+  "automatic": {
+    "base_xp": 20,
+    "win_bonus": 10,
+    "draw_bonus": 5,
+    "sparks": 2,
+    "daily_limit": 2
+  },
+  "care": {
+    "xp": 0,
+    "sparks": 0,
+    "trust_daily_cap": 10
+  },
+  "expedition": {
+    "node_thresholds": [
+      500,
+      1500,
+      3000,
+      5000
+    ],
+    "extra_xp": 0,
+    "extra_sparks": 0
+  },
+  "economy": {
+    "planned_purchases": [
+      30,
+      60,
+      120
+    ],
+    "paid_xp": 0,
+    "paid_sparks": 0
+  }
+}

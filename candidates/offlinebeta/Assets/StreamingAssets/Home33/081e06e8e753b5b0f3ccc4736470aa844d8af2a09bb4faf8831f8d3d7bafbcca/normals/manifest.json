@@ -1,0 +1,3032 @@
+{
+  "schema": "HOME33_EXACT_POST_NORMAL_FRAMES_1",
+  "state": "LOSSLESS_NUMERIC_SOURCE_READY_RUNTIME_PENDING",
+  "source": {
+    "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/data_motion001_source/native/attempt02/motion120.dvm",
+    "bytes": 252032492,
+    "sha256": "27099a36e42a9734b8cb042b92a27146c0d2911105b65d13e86737de46f39fa3"
+  },
+  "source_journal": {
+    "path": "X:/Workspace/Source/Дворовики/reports/DV-ANIM001-DATA-MOTION001-SOURCE/native/attempt02/frames.jsonl",
+    "bytes": 74532,
+    "sha256": "6bb327683dce6e0b477062625e752e03d226d095ca9f21818f2c4f9c74a08a78"
+  },
+  "body_package": {
+    "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/mobile001/package02/manifest.json",
+    "bytes": 207021,
+    "sha256": "a1f99b7fba255f17ccb0d1850a458f35a67b4e14a2176c97915d701457c6f4f3"
+  },
+  "source_mesh": "Impulse_Base",
+  "frame_count": 120,
+  "fps": 30,
+  "loop_seconds": 4,
+  "corner_count": 354188,
+  "vector_count": 66823,
+  "dtype": "little_endian_float32_XYZ",
+  "map": {
+    "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-map.u32.bin",
+    "bytes": 1416752,
+    "sha256": "a43ab9f7b5994918ddcfebef893544c912c087e76b7dd592d4de83b5814ba415"
+  },
+  "representative_source_corners": {
+    "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/representative-corners.u32.bin",
+    "bytes": 267292,
+    "sha256": "257a15aac333f3efb360bcd7a503dbf9739998cda5c7e338964e8070a21bcfc1"
+  },
+  "normal_space": "POST_ARMATURE_NATIVE_MESH_LOCAL",
+  "captured_mesh_world_row_major_16": [
+    1.0000001192092896,
+    1.4551915228366852e-10,
+    -2.5111690504786566e-08,
+    8.602364687249064e-08,
+    -3.783490187814209e-10,
+    1.0000001192092896,
+    4.392188301949318e-08,
+    -1.1757945728163577e-08,
+    1.7706101473891067e-08,
+    -4.372583006784225e-08,
+    1.0000001192092896,
+    4.3108698832838854e-08,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "coordinate_basis_row_major_16": [
+    -0.9929071134682557,
+    0.11889265757030125,
+    8.680270301030823e-08,
+    0.0,
+    8.742278367890288e-08,
+    6.5914189660868605e-15,
+    0.9999999999999962,
+    0.0,
+    -0.11889265757030078,
+    -0.9929071134682594,
+    1.0393933622725033e-08,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "normal_to_stage_row_major_16": [
+    -0.9929069951218167,
+    0.11889264302152355,
+    1.0958188146196891e-07,
+    0.0,
+    1.1253445778070146e-07,
+    -4.39218659193858e-08,
+    0.9999998807907169,
+    0.0,
+    -0.11889264325270708,
+    -0.9929069951495036,
+    -3.091662002315409e-08,
+    0.0,
+    -8.602363770191705e-08,
+    1.175794618737512e-08,
+    -4.3108691656613135e-08,
+    1.0
+  ],
+  "application": "Apply inverse-transpose(coordinate_basis*captured_mesh_world) once then ownedstage inverse-transpose. No additional bone/DQ rotation of post normals.",
+  "sampling": "Exact ordinal0..119, wrap to0, no unverified interpolation. Zero native vectors retained; zero-safe lighting, no invented direction.",
+  "deduplication": "Partition by exact uint32 bits ofXYZ on ALL120frames, then verify actual gzipreadback reconstructedall354188cornersbyteexact at everyframe. Noquantization/threshold.",
+  "frames": [
+    {
+      "ordinal": 0,
+      "frame": 1,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-000.f32.gz",
+        "bytes": 738072,
+        "sha256": "8eea2b91e32f8288b8d59a4b92f69d9a649cbb1ae9b9116fa7c3e4c4b7c5e7f1"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b7e9675c4d90067df4e9a395a398261462fcfa3f9bd9440e0b32ba5b6257154c",
+      "source_corner_normal_sha256": "58c50f5f8588f2ec42c20d852afb76ac47b289acd4a1f380f18119b64e48ad5c",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14069665493785755,
+        -6.989393599303343e-08,
+        -0.07435618244314575
+      ],
+      "body_stage_bounds_max": [
+        0.1828495531610346,
+        0.9837558667549696,
+        0.14143360144281908
+      ]
+    },
+    {
+      "ordinal": 1,
+      "frame": 2,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-001.f32.gz",
+        "bytes": 738001,
+        "sha256": "0ee2d1c01fd8b3081c593e2d2dd6a34b4638ba5a9d70b6f96fe776ac4aae020d"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "c9178aa2175cbb968124bfa9b4525d4cbc2d99423783288934b4da035b53a4e3",
+      "source_corner_normal_sha256": "837e40d3b6f983680083efaadd3bf10a1d0963af384e66cc9ffea30468922618",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14070907082934378,
+        -6.989393599303343e-08,
+        -0.07435619701716341
+      ],
+      "body_stage_bounds_max": [
+        0.18279496965677364,
+        0.9837559859643524,
+        0.14263860439191725
+      ]
+    },
+    {
+      "ordinal": 2,
+      "frame": 3,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-002.f32.gz",
+        "bytes": 738126,
+        "sha256": "2d4593fe6627a4f40ab43dc76d248643bed0a0cbf5f07ac6dc226a5da94d1cf8"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "9c8d3b23546d202c2dbeacf9338e6448c2f0077889ee11a70154af23b88ede6c",
+      "source_corner_normal_sha256": "a8a61ac9f5559f9a21400489f08fb2d2607d9c894113dc921371564c675f0dbe",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14072137434773968,
+        -6.989393599303343e-08,
+        -0.07435624184648705
+      ],
+      "body_stage_bounds_max": [
+        0.18273891996904654,
+        0.9837562243832111,
+        0.14387212007965122
+      ]
+    },
+    {
+      "ordinal": 3,
+      "frame": 4,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-003.f32.gz",
+        "bytes": 738079,
+        "sha256": "041415beda27b24ac23b5dc089a058e93ac36146fae111214985b45bcd17e1cf"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "a2ba0b36fd08014a5ef2426b52b10cc1514c0f2a645bcbb444f4deb4112d82ec",
+      "source_corner_normal_sha256": "bfee307dc861eb2f78f4768674c4b7fa307dbe016baad733491fb6a366ea619d",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1407337693114268,
+        -6.989393599303343e-08,
+        -0.07435629429500092
+      ],
+      "body_stage_bounds_max": [
+        0.18268158327393438,
+        0.9837567012208356,
+        0.1451301376887617
+      ]
+    },
+    {
+      "ordinal": 4,
+      "frame": 5,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-004.f32.gz",
+        "bytes": 737927,
+        "sha256": "152ecfdc95b442e00ec3802416751e3d605091c50abecd90144928007bfafa8f"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "d16b43b6b6eff854ca7c522710c1fb8186bd62c5e17beba0588aae24ee9cc82c",
+      "source_corner_normal_sha256": "22fd263a16b0bd5b1b34b34e25e4f3eab67789d53c287e29fab29b83d245d6f0",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14074653288265643,
+        -6.989393599303343e-08,
+        -0.07435640658976582
+      ],
+      "body_stage_bounds_max": [
+        0.1826226905497265,
+        0.9837565224074595,
+        0.14640931468765675
+      ]
+    },
+    {
+      "ordinal": 5,
+      "frame": 6,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-005.f32.gz",
+        "bytes": 738013,
+        "sha256": "cb78c5b8f06ffc07d78563da5b470a26989e392a48e87c30f05f6e8c5e8391ad"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "0eb74924de10bbef0087c95948d08b23b0424881e8412e131346014f12559205",
+      "source_corner_normal_sha256": "cf507f4d30c8e3d85b092c07aa53d6dbb17dfd5874ffd0ac5af0aa085466d2e6",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1407584692474735,
+        -6.989393599303343e-08,
+        -0.07435652672517218
+      ],
+      "body_stage_bounds_max": [
+        0.18256229719835312,
+        0.9837567608268022,
+        0.14770528057067378
+      ]
+    },
+    {
+      "ordinal": 6,
+      "frame": 7,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-006.f32.gz",
+        "bytes": 738187,
+        "sha256": "f4ff36d77c219248879f5095c79b6aa429f308be89ad57128f4598a40f07ad25"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "3c335f74b312bd837ff35613924a1f304fbf417a65dd6eeb357f70f5194f5b07",
+      "source_corner_normal_sha256": "74a24b7923b0a54df17069b892dd1c435f65280bda7444f3783206253f068b83",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14077111327847225,
+        -6.989393599303343e-08,
+        -0.07435667645152898
+      ],
+      "body_stage_bounds_max": [
+        0.18250121231650215,
+        0.9837573568742226,
+        0.149014752851014
+      ]
+    },
+    {
+      "ordinal": 7,
+      "frame": 8,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-007.f32.gz",
+        "bytes": 738020,
+        "sha256": "7ba9058afe6392584055b911a669e281a13ed37ac13d896bb272a1e7aa79fad6"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "611da8f1f51633666491f8392ed29074838a3a250b3f83b968c6018aedbf053f",
+      "source_corner_normal_sha256": "d12d6b32d149e1bc72a7332f4f6bf24747dd412bd182b81c608b57a69cb1f806",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1407832911277299,
+        -6.989393599303343e-08,
+        -0.07435687818348272
+      ],
+      "body_stage_bounds_max": [
+        0.18243897391891392,
+        0.983757535689235,
+        0.15033388073159085
+      ]
+    },
+    {
+      "ordinal": 8,
+      "frame": 9,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-008.f32.gz",
+        "bytes": 737972,
+        "sha256": "5a04488efa099a270ca1d41125971b1b00175fb3332d568e1bacc4cdf82d6406"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b633cf81a9634a621f7b72a6a43ad2b62afa6a18c0d034f18ca48ea69356e11f",
+      "source_corner_normal_sha256": "5126f14b3e6ce45f80883f0db4f1010b3d011d50b08885c4c3ed9209cd9f44f8",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14079513865777998,
+        -6.989393599303343e-08,
+        -0.07435708102271794
+      ],
+      "body_stage_bounds_max": [
+        0.18237610776221366,
+        0.9837583105509183,
+        0.15165864568627577
+      ]
+    },
+    {
+      "ordinal": 9,
+      "frame": 10,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-009.f32.gz",
+        "bytes": 738018,
+        "sha256": "4f103a6d59013b94e5cbf6120fa4cc5d90139126960961caa170b7faae7db266"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "851dcf63dd68889f999b57e481aba4cb028906e44827421d8ae0ee4f605bdac1",
+      "source_corner_normal_sha256": "640f5da300ef2de290ba1d06cd71bf462247cb64ffa1ea8c6dcc4024b4c30b65",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14080656412528236,
+        -6.989393599303343e-08,
+        -0.07435731952189721
+      ],
+      "body_stage_bounds_max": [
+        0.18231259749697176,
+        0.9837594430406732,
+        0.15298562809429073
+      ]
+    },
+    {
+      "ordinal": 10,
+      "frame": 11,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-010.f32.gz",
+        "bytes": 738119,
+        "sha256": "561386b5197a2711fc8c445f07e8c7ecdba57a49fd44c06d29fb8c0cf0601372"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b24fb22d7186e9854f01d35f06aefc818c5412eaaee97719f4c148b8952495b7",
+      "source_corner_normal_sha256": "ea76a1fe6781fe42c80c78a8520a7bd8cc1bc1705a3f272aa826f7ef8b2c800d",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14081796014657866,
+        -6.989393599303343e-08,
+        -0.07435759700285059
+      ],
+      "body_stage_bounds_max": [
+        0.18224869237445196,
+        0.9837595622514852,
+        0.15431065687765957
+      ]
+    },
+    {
+      "ordinal": 11,
+      "frame": 12,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-011.f32.gz",
+        "bytes": 737990,
+        "sha256": "e023f4bde638547c6956dd8f0b505d72b73c032fa80c0e8743959cf40b014a01"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "247169f0ce8b18b004f998f80eb55931f922d9d66d1c98ed1de3bc8fc5cf89b8",
+      "source_corner_normal_sha256": "bf1647890b4698d871be2f214caf7a90e0bad95daf6ead00b5b92eb011314d18",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14082936415133226,
+        -6.989393599303343e-08,
+        -0.07435785206914122
+      ],
+      "body_stage_bounds_max": [
+        0.18218477968855046,
+        0.9837599794856992,
+        0.15563060123847935
+      ]
+    },
+    {
+      "ordinal": 12,
+      "frame": 13,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-012.f32.gz",
+        "bytes": 738085,
+        "sha256": "d142e026702311ab8d1091f147cbb2332fb6587403128e7984df7c817f97f65f"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "7306fa29fac2c69118e57202d671e20d13e3e79c784dc2225bc9630441836921",
+      "source_corner_normal_sha256": "1427f2cff9119449065894c80eee35ab8d52182691880d7c4b6a32e5520ba6c9",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14084033878553312,
+        -6.989393599303343e-08,
+        -0.07435816631731833
+      ],
+      "body_stage_bounds_max": [
+        0.18212041605620882,
+        0.983760754347968,
+        0.15694166893920544
+      ]
+    },
+    {
+      "ordinal": 13,
+      "frame": 14,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-013.f32.gz",
+        "bytes": 738089,
+        "sha256": "35f716a352c082b98d6405cc4df9155c264fcdde31c798c2373757732f8ad59a"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "5724592ffcea4de6b4e41ddff5ab83ad279b8c01a4a6d64df9ea3fbb342be954",
+      "source_corner_normal_sha256": "42e091f26709a95c239d82153c94fb3474d5f8a1056fddbf70968d310fb0baae",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14085093158167825,
+        -6.989393599303343e-08,
+        -0.0743584960253289
+      ],
+      "body_stage_bounds_max": [
+        0.18207096489614574,
+        0.9837614696057172,
+        0.1582403614028358
+      ]
+    },
+    {
+      "ordinal": 14,
+      "frame": 15,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-014.f32.gz",
+        "bytes": 738091,
+        "sha256": "29999c931275d9cbef9d610f544a311e546076caac23ca9b90ac2f2a9dd0e9ac"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "a284bd9817ad1e44181294b05e1f6a0a5e0585a52e586e6aa97968e184d03763",
+      "source_corner_normal_sha256": "ecdf332ac15ce5bc5b00d5585566a16b9937191ed851b05737286e4b42a1e029",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14086123286657534,
+        -6.989393599303343e-08,
+        -0.0743588477050907
+      ],
+      "body_stage_bounds_max": [
+        0.18202394011498763,
+        0.9837621848635928,
+        0.15952313456240977
+      ]
+    },
+    {
+      "ordinal": 15,
+      "frame": 16,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-015.f32.gz",
+        "bytes": 737902,
+        "sha256": "ee037cb0a12f425b9627ff71ea41973b8d419f1b5302288e7b3b89fb3c104c82"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "06000353b3967ae2ec3befa5ee4539d18bd45a4165fb284b95240a9461ce5048",
+      "source_corner_normal_sha256": "abdfebc13abdb90b5c0d3c2f56f804cc217ef002d8e484bdd7e5b9b7f009b8c5",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14087101587061002,
+        -6.989393599303343e-08,
+        -0.07435920744695601
+      ],
+      "body_stage_bounds_max": [
+        0.1819777548311982,
+        0.983763436563462,
+        0.16078685326351644
+      ]
+    },
+    {
+      "ordinal": 16,
+      "frame": 17,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-016.f32.gz",
+        "bytes": 737918,
+        "sha256": "3120632be6b34448c587891c64d9dfc670a019277b3db9e008fc524d877c1938"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "f2ee1f00fd599761b657df3891b915d80f8e7ee41b1e6decaa87e07a7982c3aa",
+      "source_corner_normal_sha256": "2d998820e5eadb7e391aa65134e586c5416ecb9d16017dd8f4cb442b8396138d",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14088052950508845,
+        -6.989393599303343e-08,
+        -0.07435961113232557
+      ],
+      "body_stage_bounds_max": [
+        0.18193208881352377,
+        0.9837639134029759,
+        0.1620283087561448
+      ]
+    },
+    {
+      "ordinal": 17,
+      "frame": 18,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-017.f32.gz",
+        "bytes": 737880,
+        "sha256": "db56c4b3a81311d952a10cd43ff6e7012b66693ee3801111d238eebfedff42b7"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "9f0e8f5ad4b60469f1d3093fbd535d4e33c6f004ff3d9b3818a4a70faa5428e0",
+      "source_corner_normal_sha256": "f6db6d95c2d48780f5683d8fa839a87f53ea66592bdc1413395fb204f4fd8377",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14091231416784883,
+        -6.706748351609676e-08,
+        -0.07435992742622652
+      ],
+      "body_stage_bounds_max": [
+        0.1818639763060228,
+        0.9837605755434234,
+        0.163244171321925
+      ]
+    },
+    {
+      "ordinal": 18,
+      "frame": 19,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-018.f32.gz",
+        "bytes": 737842,
+        "sha256": "fd0e0952018832ccd65e02f21374a637e4970c53093baef5ece09cfb099dd18a"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "16a5f1e322ce4dfd0711323043ad61e2820aced4e13ecb13aaf2a40fc58f0225",
+      "source_corner_normal_sha256": "e115ab6d7ef9fc61106d09b3fa84ce6e152ce8a35169a08f526df4635cc30682",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1410660076909671,
+        -6.398235236004046e-08,
+        -0.07436011753870032
+      ],
+      "body_stage_bounds_max": [
+        0.18167282377685925,
+        0.9837322633271243,
+        0.16443110983530984
+      ]
+    },
+    {
+      "ordinal": 19,
+      "frame": 20,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-019.f32.gz",
+        "bytes": 737916,
+        "sha256": "e7ec226ad88983d65c260b7546f94dd938132b3582888fe5129ada7fcbac9661"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "1949c1b43eac49924218e844245f5380cd8bc31c0abc25c955072c157c0fbff9",
+      "source_corner_normal_sha256": "3eb319aff42ff3ce2ef731b93ee12bf73e53e3f2cd72e6cfaeb4a0883d23e075",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14142904343801646,
+        -6.68113463152293e-08,
+        -0.07435989425080816
+      ],
+      "body_stage_bounds_max": [
+        0.18127187311317253,
+        0.9836613337715924,
+        0.16558587874817085
+      ]
+    },
+    {
+      "ordinal": 20,
+      "frame": 21,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-020.f32.gz",
+        "bytes": 737730,
+        "sha256": "f59f3ea806b87f72dfee620e915be8d44804791a94aed00d86dd389c6b369634"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "f7520bc760a0cae6b86d1ac9b4bebc27910d9bdea66dc786ddf8f1b3da4a6a5c",
+      "source_corner_normal_sha256": "5105f429cdb7d58aa6c381a7a22344ace7a692e0841171610004f9c095263a1b",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14205192048521756,
+        -6.845819137617244e-08,
+        -0.07435909948255823
+      ],
+      "body_stage_bounds_max": [
+        0.18060936264281738,
+        0.9835338393849737,
+        0.16670519016574334
+      ]
+    },
+    {
+      "ordinal": 21,
+      "frame": 22,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-021.f32.gz",
+        "bytes": 737751,
+        "sha256": "e9c2aaebb7c762508346b60eeb0d757402d3e772ae211eb3b1623f9293adc1d9"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "4be9ee92dea0eb3ac9541fb85df2bce4fa3cc8a03a456c2539646a7fb272a3a1",
+      "source_corner_normal_sha256": "02384290f5f233f7303cbc7f4700d46040e90d7b0de0ac6b7dc625bffe460884",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14295479371188094,
+        -6.492339700089618e-08,
+        -0.07435766487984549
+      ],
+      "body_stage_bounds_max": [
+        0.1796648362614136,
+        0.9833376208169137,
+        0.16778665405207885
+      ]
+    },
+    {
+      "ordinal": 22,
+      "frame": 23,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-022.f32.gz",
+        "bytes": 737731,
+        "sha256": "360eb0ffc1331e5bc4268296e348d6b20e6fa89b14980f5a3a79d6e24ddd08b7"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b0a9fa573c30dbdd17acca3da9a995a7204d3ee26aa877351ffb58bd69360c4e",
+      "source_corner_normal_sha256": "29ec17a8cd7d7028f19e03f2dbd5651abf9dd28bd119b039c9e5bd37ffaf704a",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14413085839654088,
+        -6.821338915616615e-08,
+        -0.07435558139714864
+      ],
+      "body_stage_bounds_max": [
+        0.1784444242043379,
+        0.9831393766230205,
+        0.16882755546712966
+      ]
+    },
+    {
+      "ordinal": 23,
+      "frame": 24,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-023.f32.gz",
+        "bytes": 737715,
+        "sha256": "ab20b18fc71f29e3fd7343009cc5278aab89a49287154ffa6db747058091eb2b"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "5b788970e36756b960b251a0d40b68cb6184216e4b6f541976b904ca43ccd8fb",
+      "source_corner_normal_sha256": "67f8fb19e0386dce0364491cbdadc9eabfa55a9e85141811b1a318754f94ac5e",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1455522048900395,
+        -6.63199919802951e-08,
+        -0.0743527796089901
+      ],
+      "body_stage_bounds_max": [
+        0.1769765803697455,
+        0.9828886793743489,
+        0.16982546716420419
+      ]
+    },
+    {
+      "ordinal": 24,
+      "frame": 25,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-024.f32.gz",
+        "bytes": 737763,
+        "sha256": "7587e4f0909ba8ea7347408c52b872c8c52f0f6dacd851173c630de4042114bb"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "616c897033fc74d47122b15ff12dc49bbe659b8d7cb87c63310af8ea3ba525c5",
+      "source_corner_normal_sha256": "d99abdd7412c3b2db63f738da0620530f05b32846bc8bb30fccb53666c0468ae",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1471723826381009,
+        -6.826670886759802e-08,
+        -0.07434936261571895
+      ],
+      "body_stage_bounds_max": [
+        0.17530789919833276,
+        0.9825696751819751,
+        0.17077824278568013
+      ]
+    },
+    {
+      "ordinal": 25,
+      "frame": 26,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-025.f32.gz",
+        "bytes": 737957,
+        "sha256": "2bfba83f348a1639a8bf4501896dc94610c6e0f9b4169ecab32cfd5e9b71b1ac"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "4a91c087d5fddfbbfdd867b9cf89ad8067f2881998ba392cb776cb0472e3823e",
+      "source_corner_normal_sha256": "79c4d9bc4295fcad901330c9f48b5aa2e622c367c630cba78a15b257085d52cb",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14893101344721635,
+        -7.067056576078868e-08,
+        -0.07434530184685893
+      ],
+      "body_stage_bounds_max": [
+        0.17349793177510064,
+        0.9821836157470806,
+        0.17168389279868915
+      ]
+    },
+    {
+      "ordinal": 26,
+      "frame": 27,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-026.f32.gz",
+        "bytes": 738052,
+        "sha256": "5f38c14d63a9e8f182cbf70de452b2f6a95dc8a793f66aceae745014767bec09"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "d760329ca82f46acd2adc4d69c27cbf69996cd113f7a67c6b4f06aa9db66b339",
+      "source_corner_normal_sha256": "29878020d5ea149cc75c0fcbab3996f1200e2bc52ae9acc3563322b785198d68",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1507610339650196,
+        -6.72141509879949e-08,
+        -0.07434083823247051
+      ],
+      "body_stage_bounds_max": [
+        0.17161552373455177,
+        0.981738428492534,
+        0.17254065937716653
+      ]
+    },
+    {
+      "ordinal": 27,
+      "frame": 28,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-027.f32.gz",
+        "bytes": 738132,
+        "sha256": "b0f7f2567625512e10b8534285483a74d683fecb28bbe09c239b5f25b5e94205"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b6e9e18d89a96065bc419046fab306610c6ab830159e204155cdc3a04e373b0e",
+      "source_corner_normal_sha256": "d631b43e23aab0b4db02503826bf2ef724e3b312dce9723ac4f4b8ef92f06e58",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.15258979676882553,
+        -6.749482915399374e-08,
+        -0.07433622675325498
+      ],
+      "body_stage_bounds_max": [
+        0.1697333813480986,
+        0.9812485377486475,
+        0.17334681836010013
+      ]
+    },
+    {
+      "ordinal": 28,
+      "frame": 29,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-028.f32.gz",
+        "bytes": 738248,
+        "sha256": "2120f410b22daa690940cfcf79ca0a808ee09b8bde9e1d65dc64bc1231e8f6a7"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "2b5b1ec559ba01fa16dd1681e58ff5499580b1467f43346965b729253298551c",
+      "source_corner_normal_sha256": "8d44b7365cacfc369d51f360248280fd0d2f2309f4af9d6b59fb269ccada9c70",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.154344580363026,
+        -6.631231742407292e-08,
+        -0.07433157474639544
+      ],
+      "body_stage_bounds_max": [
+        0.1679259399221701,
+        0.9807520914347755,
+        0.17410082586217737
+      ]
+    },
+    {
+      "ordinal": 29,
+      "frame": 30,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-029.f32.gz",
+        "bytes": 738361,
+        "sha256": "475e699350e05a70d291965231ff07a81afb915b76636e0466bf8bbd2e95e76b"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "eaf582cc94f85e7535920224c80d4076eeffe553c7d3b9dd2b487d707878c572",
+      "source_corner_normal_sha256": "0e1f93e91af15bfe1310c96091f4f293af5f1867b5aa19fae9f99443ff998942",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1559580497617642,
+        -6.879658904240644e-08,
+        -0.07432722717405854
+      ],
+      "body_stage_bounds_max": [
+        0.16626225914655557,
+        0.9803579853829695,
+        0.1748014896375622
+      ]
+    },
+    {
+      "ordinal": 30,
+      "frame": 31,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-030.f32.gz",
+        "bytes": 738369,
+        "sha256": "89852cbfb448e557c2d97ba14b45c8e9e8150cfaed03ed64a1a4dc60b42b074c"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "3c34d9f0bb8859a011eb7d2d376ab9aa28ab9ef6faecd9a8df1be0f343372994",
+      "source_corner_normal_sha256": "26fc8716da4adaac7c1b44d9e29445fcff59a474342028704dbac290459e4321",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.15737093420558002,
+        -6.887266483510062e-08,
+        -0.0743234017157772
+      ],
+      "body_stage_bounds_max": [
+        0.16480258896435776,
+        0.9799848005754463,
+        0.17544787834064093
+      ]
+    },
+    {
+      "ordinal": 31,
+      "frame": 32,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-031.f32.gz",
+        "bytes": 738489,
+        "sha256": "7bb3f9380f1cca6afb80be068d02ddb403f0b602960693b58cd272f5317574b6"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "13b3342c44733291f48034296ade20be6d271375946ffaa0074ccdbd0d5753c0",
+      "source_corner_normal_sha256": "79e8a67c45f78fd46ab99bbb93f4ad7c8064c780a0787e06fcf6811e123715bb",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1585384998459896,
+        -6.497658115913182e-08,
+        -0.07432024685472972
+      ],
+      "body_stage_bounds_max": [
+        0.1635933132320895,
+        0.9796566172945014,
+        0.17603838931197494
+      ]
+    },
+    {
+      "ordinal": 32,
+      "frame": 33,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-032.f32.gz",
+        "bytes": 738659,
+        "sha256": "22b8d7675ad4c69aa95537ff14f6ba438eef6709868ad6971b743b54bc2114a9"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "5baab818db93042382ede7efe65449c6075c085fed6f821a8b07a27b0b7b8c89",
+      "source_corner_normal_sha256": "92856d7b836eecc60b40c17d57d25014e56c787100728604e3135dfe38938ef1",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1594324840500059,
+        -6.404268636180572e-08,
+        -0.0743178616943298
+      ],
+      "body_stage_bounds_max": [
+        0.16266502908374042,
+        0.9793929858677956,
+        0.1765722905603431
+      ]
+    },
+    {
+      "ordinal": 33,
+      "frame": 34,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-033.f32.gz",
+        "bytes": 738709,
+        "sha256": "200823f3fb0a538122197388f9150259809b0b12cc91dd00ff0984894c29dbbf"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "cb7ab08812041248dd052d3b5f3ad2b8fb150b7f00b71186e7abb80b6e8ee3f3",
+      "source_corner_normal_sha256": "eb0a73d4268da698fbfab82ace8ea28eed05008906fa2fc204c44a477fffc197",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.160046434697805,
+        -6.455862920146172e-08,
+        -0.0743164427753917
+      ],
+      "body_stage_bounds_max": [
+        0.162023351330275,
+        0.9792063636680273,
+        0.17704844441915524
+      ]
+    },
+    {
+      "ordinal": 34,
+      "frame": 35,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-034.f32.gz",
+        "bytes": 738636,
+        "sha256": "a66f207037124c4ddebd2539c2dbd630cfb8c88dc0f56acaa2068442b817f106"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "e5267cd967a211d9d68458d4b922f67c14327f72700ef5481606231060f86130",
+      "source_corner_normal_sha256": "41a1bfc27b055c13e5cd00a205458952521a7230811fd3b08fb9d2b2d7a1ea58",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.16040108570418718,
+        -6.771583898541207e-08,
+        -0.07431587676937648
+      ],
+      "body_stage_bounds_max": [
+        0.1616475962845486,
+        0.9790965122754467,
+        0.17746554987537413
+      ]
+    },
+    {
+      "ordinal": 35,
+      "frame": 36,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-035.f32.gz",
+        "bytes": 738580,
+        "sha256": "fab559d928c3fc43a19f91a05a9ac149ed1291cd6038ce63803092273ed7d2bc"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "120391b7636be1580b3722c71bd02b3b150fc0deb75c015861e2adb189c052aa",
+      "source_corner_normal_sha256": "a3c347559695939fb427092c42ffdfc769d7375c43532d654a27b8b847febb55",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.16054766411693452,
+        -6.775551421140981e-08,
+        -0.07431590643608302
+      ],
+      "body_stage_bounds_max": [
+        0.16148711621851988,
+        0.979051927989215,
+        0.17782305705929394
+      ]
+    },
+    {
+      "ordinal": 36,
+      "frame": 37,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-036.f32.gz",
+        "bytes": 738673,
+        "sha256": "622c52fc8230e5d07907b4b35b4d2553f75a23dfdd31358f8e9337d4c2e5eebd"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b9fc22adcb6f064947b29df013d01b55862a7feea51fad49ffe47ad77ff0afe7",
+      "source_corner_normal_sha256": "cd20ed43a69896b8aa6a97de09b35bac3caf3d8e89dbe972fdb5be72fd14b328",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.16057143631491408,
+        -6.472223500678166e-08,
+        -0.07431632133657588
+      ],
+      "body_stage_bounds_max": [
+        0.16145325603747093,
+        0.979045073454963,
+        0.17811934495391885
+      ]
+    },
+    {
+      "ordinal": 37,
+      "frame": 38,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-037.f32.gz",
+        "bytes": 738625,
+        "sha256": "92ed24e1928392caf737b36e1160300fca6e614b84c7ac2d36e3a67416efdc06"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "7d65dea73301b7f9cf24627f3ea787bbe4cdb5ebb789ef07fe638ae5fecc4d93",
+      "source_corner_normal_sha256": "68e6b93bb1653737e442f420ffdc6a7ee92dabea7a0dc7e376b9706bbeced986",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.16055253625237986,
+        -6.580788945722552e-08,
+        -0.07431696703279526
+      ],
+      "body_stage_bounds_max": [
+        0.16146573239377954,
+        0.9790483517115488,
+        0.1783536894229925
+      ]
+    },
+    {
+      "ordinal": 38,
+      "frame": 39,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-038.f32.gz",
+        "bytes": 738612,
+        "sha256": "13584fde4451e3925abf0e3aa8fa90963dcea93ab2f5501af55ec25285e3309a"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "c30ed209335d11dc40b4819fb45e191909863f32f770e35238da71799fe4a5ea",
+      "source_corner_normal_sha256": "8684e2454ba82bdc48733010904c8d572afb99419dc0b9fbf39e009f71a0449d",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1604224863180312,
+        -6.736947532276543e-08,
+        -0.07431791964236058
+      ],
+      "body_stage_bounds_max": [
+        0.16159352613830166,
+        0.9790661138913288,
+        0.17852568238087982
+      ]
+    },
+    {
+      "ordinal": 39,
+      "frame": 40,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-039.f32.gz",
+        "bytes": 738684,
+        "sha256": "8a11f638520c1966f885023a329911b645f38d33f36d0da5c5eabafdf9eced27"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "8a72f21a65bd15d5e8dd0b531750a8bf234b67d88610fdcc9e2c2c54209aae11",
+      "source_corner_normal_sha256": "3a79f4d50ee0e278e85dbd178ebfadd0760cc926fb2f7c9fccd929c438847a1b",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.16009808043871135,
+        -6.287085284826453e-08,
+        -0.07431954821529695
+      ],
+      "body_stage_bounds_max": [
+        0.1619226172098764,
+        0.9791096252680281,
+        0.1786357388440077
+      ]
+    },
+    {
+      "ordinal": 40,
+      "frame": 41,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-040.f32.gz",
+        "bytes": 738863,
+        "sha256": "427e07b9c426ea8cdeadbf88dcbcd764c092b6e9db92c82ec37f58b3f3525920"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "f052659c8bceed5315459d8d2357aa8934876ae1b337207222a3592ec8076866",
+      "source_corner_normal_sha256": "2585194214ddb0769ce48eb2ef8e750fc5a21b917a699067b09cfa5ee9746914",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.15952228159005985,
+        -6.644763176396511e-08,
+        -0.07432207289948492
+      ],
+      "body_stage_bounds_max": [
+        0.16251050565114292,
+        0.979186276814804,
+        0.1786838341065929
+      ]
+    },
+    {
+      "ordinal": 41,
+      "frame": 42,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-041.f32.gz",
+        "bytes": 738638,
+        "sha256": "cf0e187c696002c8c09b729b3728f97ce194f16ffd558b6370245c28ea6ccdae"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "6c04e9c6c53953c9b841c3a0c9ed5c96101851e1b715486a4d9e3c69d6b8c3b0",
+      "source_corner_normal_sha256": "db6282e66179e8e8d20f2f10a2ffc37322b8c980469ca3a82d7676596c666c88",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.15866119449424607,
+        -6.060026274420502e-08,
+        -0.07432557205959096
+      ],
+      "body_stage_bounds_max": [
+        0.16338980317405058,
+        0.979298929552805,
+        0.17866974928061247
+      ]
+    },
+    {
+      "ordinal": 42,
+      "frame": 43,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-042.f32.gz",
+        "bytes": 738684,
+        "sha256": "72168c8ef2161ba31e79c13bfa08de5939ffc8adfbaeaf96480a6b2ad2421b32"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "87cf8f2d14f2e6977b180528f065e0ff3a37c0d02758facc7dc3d4b68dca361d",
+      "source_corner_normal_sha256": "63e950da001adbe8041a4d70afc95d87600ab30b817a86cee6d64622181ae9e2",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.157503917306306,
+        -6.733004179089626e-08,
+        -0.07433003253756248
+      ],
+      "body_stage_bounds_max": [
+        0.16457309981575938,
+        0.9794480007138375,
+        0.17859375222747373
+      ]
+    },
+    {
+      "ordinal": 43,
+      "frame": 44,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-043.f32.gz",
+        "bytes": 738577,
+        "sha256": "814a11e46f69c563d0d235171cf20eec710d28a6a968a6a893d59dd830c97a84"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "5d785149bc62e471c1aa06e35f2f7c7c7296b144ebb2dbf39fcf441897bbf656",
+      "source_corner_normal_sha256": "8c25ae00cd7b9c296a094243a2f1c1bf958fc57bf7acbd80221087aec4f60975",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1560583115453491,
+        -6.686129464008148e-08,
+        -0.0743354919658733
+      ],
+      "body_stage_bounds_max": [
+        0.16605249508087477,
+        0.9796308080890547,
+        0.17845612721475035
+      ]
+    },
+    {
+      "ordinal": 44,
+      "frame": 45,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-044.f32.gz",
+        "bytes": 738587,
+        "sha256": "4c6c3f99f6c845f6117e691214514a1ed488f5c04fd8002d963d468bd5c42247"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "d58ba2c495a6217408dd882a6a2f236b76b4bd2bf739169555574c67a17c30a0",
+      "source_corner_normal_sha256": "17702a3a7a34b0b829e34860031bab3983d0ce9d1ff44bc4fc0c2661ce87bf5a",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1543458058676869,
+        -6.58270235921093e-08,
+        -0.07434174873221222
+      ],
+      "body_stage_bounds_max": [
+        0.16780267530414547,
+        0.9798436561915597,
+        0.1782569374250244
+      ]
+    },
+    {
+      "ordinal": 45,
+      "frame": 46,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-045.f32.gz",
+        "bytes": 738621,
+        "sha256": "8dc8e62eaf7e7de23848936973c9d97e1395d06e208b41d8cccf7bf2e3fa29a0"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "0d383e05f8ad34e3ed756f62837ac2c61840f149f001ea00e4558e5d75ce4c85",
+      "source_corner_normal_sha256": "6cd5b96db9ce1848ae5d673cde8c01ac63d5d73b29a5ebd421fe13705efdc1fa",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.15240442870716767,
+        -6.76963122129734e-08,
+        -0.07434872994746107
+      ],
+      "body_stage_bounds_max": [
+        0.1697867659060694,
+        0.9800784983957496,
+        0.17799629348157545
+      ]
+    },
+    {
+      "ordinal": 46,
+      "frame": 47,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-046.f32.gz",
+        "bytes": 738530,
+        "sha256": "95274ece4e68e60526478f0e1d8e15fc7118cf44622672068e3337bbb55026cf"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "05986ef2a114127fa115abcd31a92f0a0f8b9fc2aa41460f8b87766a68c9a062",
+      "source_corner_normal_sha256": "8b517002b4180234ed3f7b363bdc164567efb2759955a566f77ac1e16aba4aaa",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1502805383244682,
+        -6.786157147271607e-08,
+        -0.07435618377807811
+      ],
+      "body_stage_bounds_max": [
+        0.1719551614975033,
+        0.980328420565086,
+        0.17767419840692322
+      ]
+    },
+    {
+      "ordinal": 47,
+      "frame": 48,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-047.f32.gz",
+        "bytes": 738468,
+        "sha256": "741d5ea035a494a5413f89c582eba6419fe64b360ace3ce99e031deddd35f6fd"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "49628151109cd48c42f8522533a6a37322b06fbd868bb68675ca3a0ad0c7a42f",
+      "source_corner_normal_sha256": "fac59daa39dbe87b4f039da5326ac6e9190940e5748cc9f09d0cfc9ee1ffc970",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14802937076698036,
+        -6.282312544267692e-08,
+        -0.07436388931437814
+      ],
+      "body_stage_bounds_max": [
+        0.17425122328475512,
+        0.9805848992379526,
+        0.17729125603791535
+      ]
+    },
+    {
+      "ordinal": 48,
+      "frame": 49,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-048.f32.gz",
+        "bytes": 738677,
+        "sha256": "fd4bb95f53be9f910b9ecbcf2725cbe07b2aa1959351e0f877efa45b47eb2a29"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "79a4c5815e1f46f3f2e6b2824d54d8bca392d950a48cd02aa8e6e81e8a3709c6",
+      "source_corner_normal_sha256": "b1e55ba1f84a1998f9c4730ae6934f1c0a7b3f527d7c5c6d073293bb4cb98388",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14571261714510364,
+        -6.913418160526908e-08,
+        -0.0743716363550768
+      ],
+      "body_stage_bounds_max": [
+        0.17661291878238522,
+        0.980839410953094,
+        0.17684822117845275
+      ]
+    },
+    {
+      "ordinal": 49,
+      "frame": 50,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-049.f32.gz",
+        "bytes": 738520,
+        "sha256": "5df6df4cd70f5a889689dd7c13da036105711a80bd78db418e1c8c5eb34ffc55"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "e424b62d4e1cd89f23cefa390db1ea72f9e9727cd03f06f3224323753c6a361d",
+      "source_corner_normal_sha256": "236075de327bd78819628ecec144835433cb7a1cf1c05eb0e73fc1cc2655f231",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1433944231092977,
+        -6.834397078118989e-08,
+        -0.07437913136707995
+      ],
+      "body_stage_bounds_max": [
+        0.17897538770298954,
+        0.9810855780168872,
+        0.17634485225760574
+      ]
+    },
+    {
+      "ordinal": 50,
+      "frame": 51,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-050.f32.gz",
+        "bytes": 738449,
+        "sha256": "812b232b34fbcba5b82e8190d428e6e6ca1e359d6e26c96bb3db7f7f0c9381e6"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "a995286098f3c4121e165346ad1b0893f6bbf8e258fba4a726704fdd85c15684",
+      "source_corner_normal_sha256": "49f92f6387ba13ecb430a8c5eec75b325bcbd2bc9779a60d297599ffd5ceaef7",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14113754990447466,
+        -7.079381194576286e-08,
+        -0.07438624747727823
+      ],
+      "body_stage_bounds_max": [
+        0.18127421984693204,
+        0.9813173207589578,
+        0.17578269484456743
+      ]
+    },
+    {
+      "ordinal": 51,
+      "frame": 52,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-051.f32.gz",
+        "bytes": 738487,
+        "sha256": "77cf078617f08b6b867a5eb919c9137756f2153d3169552a79124a95ab7863b3"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "a59a3ebcfe43ad40c7319b1128c1192b0797a65737610c350b329449e1a12ff4",
+      "source_corner_normal_sha256": "3127ce68533b3af8a7e1281e62bc8604f7971431a78a956b5e9e5680feb87365",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13900435443707312,
+        -6.795684711184411e-08,
+        -0.07439273019526069
+      ],
+      "body_stage_bounds_max": [
+        0.18344705598383737,
+        0.9815276058343423,
+        0.17516206236852513
+      ]
+    },
+    {
+      "ordinal": 52,
+      "frame": 53,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-052.f32.gz",
+        "bytes": 738543,
+        "sha256": "119ea4ba0131701a34073806f5f9b90e9e4d28474962b0f0ddd8c05b337950a5"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "62959287496183b8a3f2746f3fca3f4bf15e6812f0ea4ed97af8cf75b0270a1e",
+      "source_corner_normal_sha256": "b54f8534fac5f1b0014478cfccfdfbe1a197b6b8e3b66337474fc629d302b742",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13725824635669595,
+        -6.810161953781185e-08,
+        -0.07439844702767423
+      ],
+      "body_stage_bounds_max": [
+        0.18543841651408655,
+        0.9817139894559189,
+        0.17448412831667726
+      ]
+    },
+    {
+      "ordinal": 53,
+      "frame": 54,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-053.f32.gz",
+        "bytes": 738563,
+        "sha256": "9d415b0223b2ebd4e9da5284cca7689823e49e1100d70820df037c9fcc0f833b"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "fe7182552dc717c02d7cfa1f19cbcfb7c7b04290eb1ce38e1d3285bd53ec44a0",
+      "source_corner_normal_sha256": "4b5ae3698ea6d2a414084dc1901e4e4f26333001972131154f895368e5cd852c",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1372587493177322,
+        -6.837945661184937e-08,
+        -0.07440330910972291
+      ],
+      "body_stage_bounds_max": [
+        0.18720013671511165,
+        0.9818731933709312,
+        0.17375027255323916
+      ]
+    },
+    {
+      "ordinal": 54,
+      "frame": 55,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-054.f32.gz",
+        "bytes": 738505,
+        "sha256": "df2a4da652be2a8435d741054ab88a70552b6910583365feb3a75b22b7f64cd1"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "92a75b11e0f52f7100492208105ccc86837cec691fc732435cd7947f34e9ea41",
+      "source_corner_normal_sha256": "d68804e75085224852a3b8dbabe9389996bad663c3d6825f49ae819d95027fd2",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.137258956537476,
+        -6.636845076437806e-08,
+        -0.07440730311861488
+      ],
+      "body_stage_bounds_max": [
+        0.1886947309874828,
+        0.9820036082561636,
+        0.17296169170795217
+      ]
+    },
+    {
+      "ordinal": 55,
+      "frame": 56,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-055.f32.gz",
+        "bytes": 738513,
+        "sha256": "bf436a988017f42540543e7d092eb1ada52852b1dc766638d85e4b5a3b07d107"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "59de33def90b324601b39aa05f77a92eb3c3c6064477dcfb3bcc514181a1a075",
+      "source_corner_normal_sha256": "af4fa53ceccce88f4e62e2b503dde44b7325fc5d6a4fb85f90de7221eaf0785e",
+      "zero_source_corners": [
+        351671,
+        351675,
+        351695,
+        351700,
+        351702
+      ],
+      "zero_vector_count": 1,
+      "body_stage_bounds_min": [
+        -0.13725767218287308,
+        -6.38804564939213e-08,
+        -0.07441040111626103
+      ],
+      "body_stage_bounds_max": [
+        0.18989961025871352,
+        0.9821062473922171,
+        0.17211991898413329
+      ]
+    },
+    {
+      "ordinal": 56,
+      "frame": 57,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-056.f32.gz",
+        "bytes": 738496,
+        "sha256": "9a5be09cd32c9fb70dc39d2d0f754f376673dca0a840fb52708b73210cbd05c3"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "9177749ce9645f7268c2fd50bffe09766c51794efa26d8848150ef50dcac8f3a",
+      "source_corner_normal_sha256": "74aa7b46233b042c301fdf5ba6df9e1897058d9f83040c359ed6685b1cda0111",
+      "zero_source_corners": [
+        351671,
+        351675,
+        351695,
+        351700,
+        351702
+      ],
+      "zero_vector_count": 1,
+      "body_stage_bounds_min": [
+        -0.1372509974999732,
+        -7.165260683005974e-08,
+        -0.07441267401524669
+      ],
+      "body_stage_bounds_max": [
+        0.19080638120906068,
+        0.9821821827119391,
+        0.17122714099163044
+      ]
+    },
+    {
+      "ordinal": 57,
+      "frame": 58,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-057.f32.gz",
+        "bytes": 738387,
+        "sha256": "63f2534e0de694a070d4bd92b0215843504116b5014ec07f3723e84fe37d680d"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "ef6f4e3bf9e30d8d9d6dfbdab6f573a46754d6e75f72ddee3bc5e7eed1e70fb1",
+      "source_corner_normal_sha256": "ac14b20bf3d14c1dd634476e1c99c6be6990874d556d30678573ea3e56a3b755",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1372303639897614,
+        -6.81578246875464e-08,
+        -0.07441435827892197
+      ],
+      "body_stage_bounds_max": [
+        0.19142782499512723,
+        0.9822411912802702,
+        0.1702851470358138
+      ]
+    },
+    {
+      "ordinal": 58,
+      "frame": 59,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-058.f32.gz",
+        "bytes": 738549,
+        "sha256": "88eb2701a1c5c2cfead242b951fb200b3874ff491e8fe8f796f212d61bf9fb67"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "9bb63fac3370356167585a9dd3c70a7bb0bd8e89f85143363b2a8e384e9654c4",
+      "source_corner_normal_sha256": "c5f724fbd3a42b302119488be011ebdd52ba47f9ed52e748b5cb1e40315fde70",
+      "zero_source_corners": [
+        351671,
+        351675,
+        351695,
+        351700,
+        351702
+      ],
+      "zero_vector_count": 1,
+      "body_stage_bounds_min": [
+        -0.1371815240743848,
+        -6.562642552097393e-08,
+        -0.07441555872986083
+      ],
+      "body_stage_bounds_max": [
+        0.19179626507866085,
+        0.982273079748188,
+        0.16929607540104344
+      ]
+    },
+    {
+      "ordinal": 59,
+      "frame": 60,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-059.f32.gz",
+        "bytes": 738490,
+        "sha256": "8ed1c3bf92745de038dee48fcded2e38c0b2dde8b3fd7574bbcc123486d2d9ed"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "8804adc17dcae391452329c72d39296579d2da98869888d7b33359b196607c45",
+      "source_corner_normal_sha256": "db483e7de403c1d4b79c1e9623cb13f1f4f8744867c101b9787ee00eacdbfee7",
+      "zero_source_corners": [
+        351671,
+        351675,
+        351695,
+        351700,
+        351702
+      ],
+      "zero_vector_count": 1,
+      "body_stage_bounds_min": [
+        -0.1370846480332767,
+        -6.568401334046025e-08,
+        -0.07441656695595038
+      ],
+      "body_stage_bounds_max": [
+        0.1919693328402861,
+        0.9822866696005073,
+        0.16826302748686064
+      ]
+    },
+    {
+      "ordinal": 60,
+      "frame": 61,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-060.f32.gz",
+        "bytes": 738386,
+        "sha256": "9f66b234df9dbba772524e791df954064ee9065fdb6e6c8bec8b4473b3c0c75c"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "0397cf75926ec92ded2c57b3b08a5226939b6306c861b6310e2aa97507b21077",
+      "source_corner_normal_sha256": "092d970af33ce6b395a949ef70efce2397262846a80e14a198c519389617fdee",
+      "zero_source_corners": [
+        351671,
+        351675,
+        351695,
+        351700,
+        351702
+      ],
+      "zero_vector_count": 1,
+      "body_stage_bounds_min": [
+        -0.13691664293667843,
+        -6.69631735385633e-08,
+        -0.07441779602304965
+      ],
+      "body_stage_bounds_max": [
+        0.19203217713312437,
+        0.9822886365527637,
+        0.16718828555540205
+      ]
+    },
+    {
+      "ordinal": 61,
+      "frame": 62,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-061.f32.gz",
+        "bytes": 738476,
+        "sha256": "ec0534697d2b2697c404944f172d845da3e67af396f0a2983de4750057c9168e"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "960ee5551517554051db6eea3fb253559b518a7045f739e1d96abfb724b6c315",
+      "source_corner_normal_sha256": "dd73d73390bf5a093b3410648b0a5c8642fb597f8a2f4161ecf616ecaee639e5",
+      "zero_source_corners": [
+        351671,
+        351675,
+        351695,
+        351700,
+        351702
+      ],
+      "zero_vector_count": 1,
+      "body_stage_bounds_min": [
+        -0.13665615908219608,
+        -6.573878082174743e-08,
+        -0.07441930668560497
+      ],
+      "body_stage_bounds_max": [
+        0.19206669501409107,
+        0.9822897690432719,
+        0.16607520580591617
+      ]
+    },
+    {
+      "ordinal": 62,
+      "frame": 63,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-062.f32.gz",
+        "bytes": 738583,
+        "sha256": "20448ba09ce177d5bc986ec136192f587e255e4a648a6902612205619670c9d6"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "138bc7102dba093046fafc9069dc489c9fa20532cbdd792fbe550545e7071c8b",
+      "source_corner_normal_sha256": "6e93f63e07753329c5b951136eebf645b280bdbd5adc78cbd64a0e053c0ddcb7",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13629075217186482,
+        -7.238603623477026e-08,
+        -0.07442098656607185
+      ],
+      "body_stage_bounds_max": [
+        0.19205365279929643,
+        0.9823023456386605,
+        0.16492593605497224
+      ]
+    },
+    {
+      "ordinal": 63,
+      "frame": 64,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-063.f32.gz",
+        "bytes": 738375,
+        "sha256": "a9f87504eb23014376beaec7bbdfb14d0468039c2154d15b2c3ae83232224a07"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "6d80495ff46197cb4e719c3a6e5e83496ece9f9b1be53f05ee4eb4c1cc1a1f8a",
+      "source_corner_normal_sha256": "8e9b67ebd2b3932aab72857af0240dbb4c37fd541155eba2d2a9c2f647ffd6aa",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13582609758092515,
+        -7.444770451529016e-08,
+        -0.07442237162724638
+      ],
+      "body_stage_bounds_max": [
+        0.19195647062092572,
+        0.9823323864174848,
+        0.1637434139142339
+      ]
+    },
+    {
+      "ordinal": 64,
+      "frame": 65,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-064.f32.gz",
+        "bytes": 738454,
+        "sha256": "f22f96db018f6e1e30ccae814c9117d364fac56246e0ee04a7d21088d6bf920b"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "c7d4bc4aa5b6c4783efe233b9e062c11766a84ea4d956678d95410fbcf4e2363",
+      "source_corner_normal_sha256": "39f3658755e8467df9f02a5a2b9dd1d50e3a628438b86c7202d2676235fe39ff",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13529314572693404,
+        -6.463649348191525e-08,
+        -0.07442295074753415
+      ],
+      "body_stage_bounds_max": [
+        0.19175267707582194,
+        0.9823826331992933,
+        0.1625301874416379
+      ]
+    },
+    {
+      "ordinal": 65,
+      "frame": 66,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-065.f32.gz",
+        "bytes": 738401,
+        "sha256": "cfe75f8e0224e2286dd3564acebc30f5ae8c0bf0ca0e8832c33092eb4e90be6f"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "6c3fe1bd5093ee8ba64873278e745fb4dd05b9917c9326917fcf2da1388324cd",
+      "source_corner_normal_sha256": "85baa95c89d6b4525d8596e925b69c3a49e8268f42a91982fb2ba46a21750143",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13474980663449537,
+        -6.595281098761594e-08,
+        -0.07442249733998493
+      ],
+      "body_stage_bounds_max": [
+        0.19143004684015427,
+        0.9824570198939122,
+        0.16128973202974203
+      ]
+    },
+    {
+      "ordinal": 66,
+      "frame": 67,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-066.f32.gz",
+        "bytes": 738258,
+        "sha256": "3b0044bbb413ebcee3ab35eb2d9fd5f38df541c3d38dd7de3822f1a7aba74f55"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "916335d330e9357af9af3d1970d6f1ca2f1be37d84f54c507b10fb8bd5a6bd95",
+      "source_corner_normal_sha256": "532d9b5518ed6445fa2d9c885ebe58b299921399468d8f91590b189dadbffae3",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13427399973249282,
+        -7.214199076958661e-08,
+        -0.07442090529624167
+      ],
+      "body_stage_bounds_max": [
+        0.19098699497723598,
+        0.9825522086411782,
+        0.16002487212809924
+      ]
+    },
+    {
+      "ordinal": 67,
+      "frame": 68,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-067.f32.gz",
+        "bytes": 738223,
+        "sha256": "7d5a4a272c50f4ebe5a3f4984ea0fa614a1204637052ea83bddc5cd9a7c402db"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "928c2bdadaf6af79596fedaca68fdb377b7cd5cfa7eef4602e7564b40ed14ef6",
+      "source_corner_normal_sha256": "f5531f322de9c98871669b42268e1f8b267540ba1b206e573b2fd49ed45b7bc6",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1339466508629925,
+        -6.901086730600614e-08,
+        -0.0744185531535885
+      ],
+      "body_stage_bounds_max": [
+        0.1904412028660697,
+        0.9826664709044938,
+        0.15873872661828453
+      ]
+    },
+    {
+      "ordinal": 68,
+      "frame": 69,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-068.f32.gz",
+        "bytes": 738280,
+        "sha256": "0202cca93d879d451e1b1a6c3086bff12b3cdeabce5b20d62519109adc364b18"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "47024b403ee01042420314a96898cfad061dc0419e9243f07dbfa4e82e49665f",
+      "source_corner_normal_sha256": "9a383f1728af88dc3f0d68366233b719490af33a09a568c18081107cc0af5f64",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13382942611876997,
+        -6.409707754999518e-08,
+        -0.07441573915030397
+      ],
+      "body_stage_bounds_max": [
+        0.18980242153493554,
+        0.9827941442384825,
+        0.15743531226679314
+      ]
+    },
+    {
+      "ordinal": 69,
+      "frame": 70,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-069.f32.gz",
+        "bytes": 738129,
+        "sha256": "13e63bc00e8184cf564f5bb06282adb5c9603259b6ed3bd6155e6d3140c5d3ba"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "94afb2b8974a9daa35a71b8e6b08e161d7918ba775ffcdc988eea17b29700b3a",
+      "source_corner_normal_sha256": "bfcd9743c142f4ba66d7e0d76b97bf114a96fd657118fa16ba30a155d2892513",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13404076379225338,
+        -6.520223637566296e-08,
+        -0.07441269025938926
+      ],
+      "body_stage_bounds_max": [
+        0.18908377734163584,
+        0.982928731731271,
+        0.1561174890215839
+      ]
+    },
+    {
+      "ordinal": 70,
+      "frame": 71,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-070.f32.gz",
+        "bytes": 737991,
+        "sha256": "38ef0feb4700900506285054ccd27232c9e110cb5a0901e4d5db7297f5514395"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "ce904e42250afd0af81f399505ec59d004dead5f728115f8ffb303a842ae9607",
+      "source_corner_normal_sha256": "46796b27c8457164c6c4848815b33ec88e5f223b8f795cb6ef49febcf1f61cce",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13486419332860025,
+        -6.971394753452928e-08,
+        -0.07440932611309772
+      ],
+      "body_stage_bounds_max": [
+        0.18830910473592222,
+        0.983065941842058,
+        0.15478947289386308
+      ]
+    },
+    {
+      "ordinal": 71,
+      "frame": 72,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-071.f32.gz",
+        "bytes": 738083,
+        "sha256": "2c127e2245fc51f64a665f05c1f0e42051ee3e4792b5adcb861226825c80d034"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "788fc021f5a875999fcbaccf276dda82adab08ce4a9762912de54fc6530a315b",
+      "source_corner_normal_sha256": "74bed511e434a3010c4527e1b070e7b46cc9591b99eb9fc5e5468d228ec895ee",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13571529667883794,
+        -6.731860929168247e-08,
+        -0.07440542565059802
+      ],
+      "body_stage_bounds_max": [
+        0.1875056849623225,
+        0.9831989200293432,
+        0.15345462018079575
+      ]
+    },
+    {
+      "ordinal": 72,
+      "frame": 73,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-072.f32.gz",
+        "bytes": 737938,
+        "sha256": "513ca82e2765c5ce94196bc358a3b85f6c78014c984ea4f5ab27581042919344"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "5faeeefa51b8370445f03302e13c3b24e138a5b515b6df06e66d6af935f21b48",
+      "source_corner_normal_sha256": "8f6d08dff8457089a702fbaae193ceff616ac727c203f3051f5e320820082397",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13656605185593848,
+        -7.220838183551392e-08,
+        -0.07440087225939641
+      ],
+      "body_stage_bounds_max": [
+        0.18670128885612106,
+        0.9833239707978004,
+        0.15211745903808724
+      ]
+    },
+    {
+      "ordinal": 73,
+      "frame": 74,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-073.f32.gz",
+        "bytes": 737807,
+        "sha256": "30de6aee49e383e25ec19182359f317474c2d63b6ba0f3bc6a454b1cd9caaaf2"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "2201fe1d00750f6cd7358da7bf42945065c77d2ef6c2433d8542e2d43014f11a",
+      "source_corner_normal_sha256": "3aa48b4bf1ecfa9c197b83e54750fc74137b1c5f4ed4ad0d62432163e34360f0",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1373882789224728,
+        -6.483506139941743e-08,
+        -0.07439573849966599
+      ],
+      "body_stage_bounds_max": [
+        0.18592469624265953,
+        0.9834359085358167,
+        0.15078085004403405
+      ]
+    },
+    {
+      "ordinal": 74,
+      "frame": 75,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-074.f32.gz",
+        "bytes": 737712,
+        "sha256": "b5e3835492b9d2a7122af850c8b2a456b7d296ed734f8807c8d51afb76c05079"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "bd96fc2e17b6ad3af9e9b1803d7078d5e518c79c938bbfcbbb456d12a339cd6f",
+      "source_corner_normal_sha256": "31aaff8de6e206c08312444cb459bdcc23162dd1364e81fc88879230d1dca838",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13815512198059215,
+        -6.421169818255798e-08,
+        -0.07439042088155556
+      ],
+      "body_stage_bounds_max": [
+        0.1852026956143891,
+        0.9835340179810138,
+        0.14944949482976796
+      ]
+    },
+    {
+      "ordinal": 75,
+      "frame": 76,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-075.f32.gz",
+        "bytes": 737792,
+        "sha256": "a5895349ccf5864598503bb3ea156b0493dfeac77e374a69551a64c8fa39215b"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b2b08b2eab800ed984a607aa89b7c20cf98665134487b173e521a6ceb5ea3eb4",
+      "source_corner_normal_sha256": "24e20bbac25ef1892414cf1faedc2c1c6cdd8bf6294c9e4d16b33220c3870cc5",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13884171721760621,
+        -6.861678839660384e-08,
+        -0.07438539672229771
+      ],
+      "body_stage_bounds_max": [
+        0.18455848582674944,
+        0.9836159149414304,
+        0.14812703018003348
+      ]
+    },
+    {
+      "ordinal": 76,
+      "frame": 77,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-076.f32.gz",
+        "bytes": 737907,
+        "sha256": "c42544a6432562654112f560e07d2d0ef84fef5fdf47f85e6ae1b81b35f7f7c2"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "441c7069ed95487be70e28bce405d525236e65c8d03622994efd32e383054aac",
+      "source_corner_normal_sha256": "c4c439c7359ae4cb4a1fcaa2ffa54d83cafc8f6ae4332371454c5f9b1a07bd20",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13942968059169822,
+        -6.583573563035948e-08,
+        -0.07438111592817434
+      ],
+      "body_stage_bounds_max": [
+        0.18401315593135964,
+        0.9836814205982788,
+        0.14681758754461788
+      ]
+    },
+    {
+      "ordinal": 77,
+      "frame": 78,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-077.f32.gz",
+        "bytes": 737870,
+        "sha256": "4b2730e92f079e8afb3158c93cb9c7820d301368ca9b394de9d6f5f9f414977a"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "30788248273d03fabf9ceed10788a7ca058b7a568a1adcee1b1c11e58e1cd859",
+      "source_corner_normal_sha256": "f85461f6c7e10604eb96f40fff937e459d70858c2e5bc2552d00fd2f452a2927",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.13990446486419775,
+        -6.732967273799422e-08,
+        -0.0743776232962617
+      ],
+      "body_stage_bounds_max": [
+        0.18358039919578054,
+        0.9837320846690444,
+        0.1455248468419731
+      ]
+    },
+    {
+      "ordinal": 78,
+      "frame": 79,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-078.f32.gz",
+        "bytes": 738016,
+        "sha256": "7726bf451f49fbc45c197a6cf16677c763af00afdc7306d5c2bd3c28c856543f"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "c48cd205c75490d20175c01c5b28b26693d04901cd7fcad725d304f5df8e3c45",
+      "source_corner_normal_sha256": "0f55cd5ed9acc43fa7abdabb1ec48988ce9f26255c5b5c1bf9b3c1b2b15f90f5",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14025898111495005,
+        -6.800996018767375e-08,
+        -0.07437504035257932
+      ],
+      "body_stage_bounds_max": [
+        0.18326608264455496,
+        0.9837683243846025,
+        0.14425271379399457
+      ]
+    },
+    {
+      "ordinal": 79,
+      "frame": 80,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-079.f32.gz",
+        "bytes": 737906,
+        "sha256": "c819a161da14395c845f71eab45f39b409fb3f0e90264784f3b595e549d6fde7"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "10190eb43a08211172f887c00420ea22ae494d56c955e365eb4435e8a11fc7fd",
+      "source_corner_normal_sha256": "5d819060cca732a5b3053087ae2594ac39c8664f84a82c5622170d10eb8b821a",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14049548157337013,
+        -6.863471139429271e-08,
+        -0.0743732218536849
+      ],
+      "body_stage_bounds_max": [
+        0.18307007175143872,
+        0.9837913914429842,
+        0.14300521923287388
+      ]
+    },
+    {
+      "ordinal": 80,
+      "frame": 81,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-080.f32.gz",
+        "bytes": 738086,
+        "sha256": "e45b7f8928e8fd527de28fa7ed950924bad24a398395464b7d80fcd50daf9a74"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "bd7169025cdc142480fefe5942799140794a967450333c77d10bd641f46a4eb4",
+      "source_corner_normal_sha256": "87fd3bd2963dcff52744c3f49756b52723f9739692a87e70ead9424681915fb5",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14062504417127678,
+        -6.384657657148175e-08,
+        -0.07437208001658656
+      ],
+      "body_stage_bounds_max": [
+        0.18297958073633197,
+        0.9838037892423973,
+        0.1417858018736845
+      ]
+    },
+    {
+      "ordinal": 81,
+      "frame": 82,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-081.f32.gz",
+        "bytes": 738220,
+        "sha256": "41adcfd5271b07f9cd0ade379c30095e9548ec763507687b05ea3957dbf442e4"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "7757f23784698aedd8fa599a9fb48f2a7abd3440c52e4df49e493672e77e3088",
+      "source_corner_normal_sha256": "fe5428fb1394177ba06364b226c83419c323436db536a3d1c6cab23f4ccf2933",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14067003637244468,
+        -6.321562943146835e-08,
+        -0.07437132143239779
+      ],
+      "body_stage_bounds_max": [
+        0.1829722602939115,
+        0.9838084980210614,
+        0.14059824924154168
+      ]
+    },
+    {
+      "ordinal": 82,
+      "frame": 83,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-082.f32.gz",
+        "bytes": 738057,
+        "sha256": "2e345fa77fb0673a4c877a73046e9c528e2db2f733d1f1f2807cc1ea2c7211bd"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "e6275b7f86916e781557105da941df72fe87e6f7d721e22ca751083839491a75",
+      "source_corner_normal_sha256": "699e40fdb244e48593d42c26953d1a3b7cb68aa19b8aa75e785c5c5ffd5c442d",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14066741182083334,
+        -6.202498711951996e-08,
+        -0.07437079103915656
+      ],
+      "body_stage_bounds_max": [
+        0.18301159957763702,
+        0.9838087960435483,
+        0.13944586864401365
+      ]
+    },
+    {
+      "ordinal": 83,
+      "frame": 84,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-083.f32.gz",
+        "bytes": 738006,
+        "sha256": "4091dc9cbef67a7eb21c5c1cc2e9df83b50a829cd6bacfb53cca85f378892b1e"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "0c2056bf66d0e8be62cbc1c0df6f7d4f70b4ad7a64b1373ff675172f4d83b324",
+      "source_corner_normal_sha256": "70690743b942e6b86c09e752cf5dcad7caeafa1f8828c527f82c30a39b73c6e0",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1406552374479408,
+        -6.202498711951996e-08,
+        -0.07437028830431423
+      ],
+      "body_stage_bounds_max": [
+        0.183057628449098,
+        0.983807842366456,
+        0.1383324330354127
+      ]
+    },
+    {
+      "ordinal": 84,
+      "frame": 85,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-084.f32.gz",
+        "bytes": 738087,
+        "sha256": "40a45eddac6c3b1cda027d556318fa874e3a30951067a34be848bd297ff9bb96"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "ec7b2ac0fc592ded811c8d1133349485d8e74c746c67ac91e86dd9cc056ef621",
+      "source_corner_normal_sha256": "098b7fc2618671ef0098360ef32c274e0c76ca46d2bf4400cc7cd5c3012e0101",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1406439120181969,
+        -6.989393599303343e-08,
+        -0.07436977927900544
+      ],
+      "body_stage_bounds_max": [
+        0.1831015729037988,
+        0.9838064118540594,
+        0.13726135537348014
+      ]
+    },
+    {
+      "ordinal": 85,
+      "frame": 86,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-085.f32.gz",
+        "bytes": 737991,
+        "sha256": "44246f5856864596513a6cd8ef53943669cbea5687fd55877f7e815cec9900c9"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "d613aa669c8db961af2d82f3938d776e8050a758a28ba2d4c927793977489c9c",
+      "source_corner_normal_sha256": "5d2877011c16a57bcebf570607b5b4f8364830e681fbdb071b64378149aaffa4",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14063391781051363,
+        -6.989393599303343e-08,
+        -0.07436926241305516
+      ],
+      "body_stage_bounds_max": [
+        0.18314316568773747,
+        0.9838048621358275,
+        0.13623577876217013
+      ]
+    },
+    {
+      "ordinal": 86,
+      "frame": 87,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-086.f32.gz",
+        "bytes": 738191,
+        "sha256": "9f9e57532136f390e1e30ed65b00e32d9f91c1d5b9b4bacf82877b048611d70c"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "7efeee7d8a7c7b2c26711f0caf0ed08b58577ab5318662472440dba347fee30a",
+      "source_corner_normal_sha256": "7a1cd136abe1a02ab6535bf57f1226a2c70dab6cdadd042b6f048801605cba69",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14062316516997664,
+        -6.989393599303343e-08,
+        -0.07436873792790928
+      ],
+      "body_stage_bounds_max": [
+        0.1831818609224217,
+        0.9838021799337752,
+        0.13525909447606324
+      ]
+    },
+    {
+      "ordinal": 87,
+      "frame": 88,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-087.f32.gz",
+        "bytes": 738037,
+        "sha256": "e80dc5d29d8ee59bd6c1d59964082d6c20e2da36acc41d3312bc256a43dc81b5"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "8ddccc012510559a0a9a627e5aed4530e5b68593df8ff2b2317de022e57f4062",
+      "source_corner_normal_sha256": "6dff4a61f78fbddc7620cab4828c024661a340b613e29aae7f68ebde2a367885",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14061323496302716,
+        -6.989393599303343e-08,
+        -0.0743681919139255
+      ],
+      "body_stage_bounds_max": [
+        0.1832187682184523,
+        0.9837991997137348,
+        0.13433450106683126
+      ]
+    },
+    {
+      "ordinal": 88,
+      "frame": 89,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-088.f32.gz",
+        "bytes": 738255,
+        "sha256": "de9f227dcac6ebc95752e562694c5e07c2476b979664ca445e00e0779b6f8326"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "f9c4e4dc97db3e20d6928279403ced0f124859b301f34ab8a6e26581ea22b61a",
+      "source_corner_normal_sha256": "711348b0dedba03c09db62b9b4ede2769ed829949d06737518041531777f634f",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14060384046307675,
+        -6.989393599303343e-08,
+        -0.07436765263330891
+      ],
+      "body_stage_bounds_max": [
+        0.18325254733889526,
+        0.9837956830574348,
+        0.13346481403044266
+      ]
+    },
+    {
+      "ordinal": 89,
+      "frame": 90,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-089.f32.gz",
+        "bytes": 738064,
+        "sha256": "7f2986d4584c4f05389d5bf1f6cd256cdefd5f3f16dbf97ce7d4cb759ab07b4a"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "ee0849393dd34707bf09c2441fe78f7172286913e356bfc21330a7709a183fea",
+      "source_corner_normal_sha256": "4ace32c87c0495f0026e3adc55e7d2c89a00fb36ef1b6418e7744143abe1849f",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1405950776746903,
+        -6.989393599303343e-08,
+        -0.07436713576735685
+      ],
+      "body_stage_bounds_max": [
+        0.18328380812828385,
+        0.9837905570811522,
+        0.13265309540693102
+      ]
+    },
+    {
+      "ordinal": 90,
+      "frame": 91,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-090.f32.gz",
+        "bytes": 737991,
+        "sha256": "0cba1461a8495c98293de8018561c81e380fc3c371b7aba4503856dfec23d042"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "04cab116d2ed4c1606ca56e5cf1e6cb1259c07c35a1e65a95ffffed8bcb77447",
+      "source_corner_normal_sha256": "4d36f9ad7bd04c86826bbf91d0d4db1bfe618fe0354c18dbadf9580a95aef4f1",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1405867704419635,
+        -6.989393599303343e-08,
+        -0.07436658169127314
+      ],
+      "body_stage_bounds_max": [
+        0.1833121849837344,
+        0.9837841198078905,
+        0.1319017645669241
+      ]
+    },
+    {
+      "ordinal": 91,
+      "frame": 92,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-091.f32.gz",
+        "bytes": 738081,
+        "sha256": "d661661349321d4965caa53c8c5f4a5a987356314d4db245109b91a1b00610c7"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "cd1395e084fc3a1a3939754b136fb2a85b66f9d7e98ccaa865ff3871ecd5b679",
+      "source_corner_normal_sha256": "a807ffd3d435a157f82002d377286c7b40998f981692394508594faf28d00389",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14057961775656358,
+        -6.989393599303343e-08,
+        -0.07436602066035657
+      ],
+      "body_stage_bounds_max": [
+        0.18333806306469513,
+        0.983776848074336,
+        0.1312135490965099
+      ]
+    },
+    {
+      "ordinal": 92,
+      "frame": 93,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-092.f32.gz",
+        "bytes": 738105,
+        "sha256": "540b86f9fd8ded5e6f5ae33dd958f5ecd33dbd6f6723e0fa583f2215af947936"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b6132962c566679e3c9c4cd465a9a9a9d8ce2a1e742a778dfaafdb5b31b9acef",
+      "source_corner_normal_sha256": "fd3e1402afff37792042d6c0910470b5b71cc3000e41dce23af388bf6ae82d15",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1405724527884154,
+        -6.989393599303343e-08,
+        -0.07436546658427107
+      ],
+      "body_stage_bounds_max": [
+        0.1833609630015912,
+        0.9837677286007034,
+        0.13059020505957625
+      ]
+    },
+    {
+      "ordinal": 93,
+      "frame": 94,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-093.f32.gz",
+        "bytes": 738132,
+        "sha256": "fb3ba40940a4a9bb3c68a07ba1d1a869d5004e996e469bb6526b4a1705e7358d"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "ee51fca843beacb69d581c5f75b989bb6fd60d6c82cf1d1891e4fc29a0b56d66",
+      "source_corner_normal_sha256": "834b161ff5b4b71c2bd96987b8039c65b9666d37202f9b4acceb046f5c04ca57",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1405665869126591,
+        -6.989393599303343e-08,
+        -0.07436494949686413
+      ],
+      "body_stage_bounds_max": [
+        0.18338113033055015,
+        0.9837567613861239,
+        0.13003435771861405
+      ]
+    },
+    {
+      "ordinal": 94,
+      "frame": 95,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-094.f32.gz",
+        "bytes": 738057,
+        "sha256": "d5e754ef35a1a10e18d3f0f750c6d0ee8c13acc36ab9da398587952702149da7"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "7500d5c000e71a20a364bc4e2ff7b05276d9fe5f6861910cb9ed06f49c9415e7",
+      "source_corner_normal_sha256": "56ab629aba5531706340509e219f6e57bc7d7218a82aa9f48e7166b37418edad",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1405611942174719,
+        -6.989393599303343e-08,
+        -0.07436439630659805
+      ],
+      "body_stage_bounds_max": [
+        0.18339858154597066,
+        0.9837447808947055,
+        0.12954893962210454
+      ]
+    },
+    {
+      "ordinal": 95,
+      "frame": 96,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-095.f32.gz",
+        "bytes": 738137,
+        "sha256": "7b248db213dbc73bc216139f89978058c71c9406ed7cf82192d4221e464d6647"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "0025fa3e0e74a2374cb60cbd2af9bde5f9f5903595b5d2011affd9e292cc0603",
+      "source_corner_normal_sha256": "3726b216897e4714ff98d17f3b4256d4a3ac1c2cfa024aa8c9383fbd986056c4",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14055668913272285,
+        -6.989393599303343e-08,
+        -0.07436387944064418
+      ],
+      "body_stage_bounds_max": [
+        0.1834129740763998,
+        0.9837313689578296,
+        0.12913650554066647
+      ]
+    },
+    {
+      "ordinal": 96,
+      "frame": 97,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-096.f32.gz",
+        "bytes": 737944,
+        "sha256": "fff3a4b4b77674d245b9efc312595d94865ee6c3d5a4319df9eb7b6549623787"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "4923f8b37b2028b88e990eb6a50c6e2c816e251b375c21484097700b3fe24c53",
+      "source_corner_normal_sha256": "80bf069d13aa0c4c55b91b3a076540cbf9a0055cfe9cb3523df9f43f1ac20a24",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14055288276504982,
+        -6.989393599303343e-08,
+        -0.07436336952951596
+      ],
+      "body_stage_bounds_max": [
+        0.18342416724456004,
+        0.9837399520720251,
+        0.12879530494506292
+      ]
+    },
+    {
+      "ordinal": 97,
+      "frame": 98,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-097.f32.gz",
+        "bytes": 738040,
+        "sha256": "1181e0180b3bdc3d314a36f4fedda948e32534734b3c3c5aecb0cf7d7210c301"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "92dc883fc90a315f0741b520fd37d6a2bb99379b493fcc19a90a10662df10bff",
+      "source_corner_normal_sha256": "6f6d7991cfbf55c659c715cf9b9298a7dedd2da4d4d8dbcba59765180a99e231",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14054987555949336,
+        -6.989393599303343e-08,
+        -0.0743628387539144
+      ],
+      "body_stage_bounds_max": [
+        0.18343281348671459,
+        0.9837469258595748,
+        0.12852669528446575
+      ]
+    },
+    {
+      "ordinal": 98,
+      "frame": 99,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-098.f32.gz",
+        "bytes": 738031,
+        "sha256": "fc1a5455df8fb7358951455e337291f87ff5676fb3e3892d42670dd4b32e7ece"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "5fa3d907048a5364a5bd20ec3ed7d41fb22c1d49c77367ee094853c23dff07b4",
+      "source_corner_normal_sha256": "d2740f408c83cb091016b75158f3537ce6bfde1d355972ef9c8ae8d6545ca7a5",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14054821539141793,
+        -6.989393599303343e-08,
+        -0.07436233668343306
+      ],
+      "body_stage_bounds_max": [
+        0.18343823407830398,
+        0.983752051900796,
+        0.12833122188358567
+      ]
+    },
+    {
+      "ordinal": 99,
+      "frame": 100,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-099.f32.gz",
+        "bytes": 738027,
+        "sha256": "726bc237ba34b2755bb26d9465cfb316f87d265b8f2bf24a220a3ec19ce28935"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "7b2c46ec1a093b6205853615f9f67231d30c775585fda759186351fb034f7e98",
+      "source_corner_normal_sha256": "cc8eb0e2f6f83013d9ab64fa48d36c78773526ee5ef62543bdc94eb61730f5f6",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14054719082206135,
+        -6.989393599303343e-08,
+        -0.07436185747052595
+      ],
+      "body_stage_bounds_max": [
+        0.18344116898377277,
+        0.9837564626830878,
+        0.12820990002866514
+      ]
+    },
+    {
+      "ordinal": 100,
+      "frame": 101,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-100.f32.gz",
+        "bytes": 738029,
+        "sha256": "ec847ae3de49260908713e5d4f3c3dc4c4d3adf275ede461d36dfd390da86c2b"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "22b89a75975d4ff078e35573aa13a1d7730ebc9dc811147c7a2400013c443e34",
+      "source_corner_normal_sha256": "e4543cdde59c456a835d055baae25d871a8fb452a53cde4234715998ddfb54b8",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14054687432055601,
+        -6.989393599303343e-08,
+        -0.0743613784790701
+      ],
+      "body_stage_bounds_max": [
+        0.18344044289664843,
+        0.9837595621590614,
+        0.12816291995316553
+      ]
+    },
+    {
+      "ordinal": 101,
+      "frame": 102,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-101.f32.gz",
+        "bytes": 738056,
+        "sha256": "05c543b4cce55a7a09869c8892dbe21549e1a0b5765c94a32798aa390a50268d"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "476307b179b050f42435513b3687a2990dd3ef7e0087bbc3cb637f86046fa199",
+      "source_corner_normal_sha256": "cde5b2e1083bc87c12c3554a06b16f46ca72bea6f5701ce3777e5ac9c3792797",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14054767112253516,
+        -6.989393599303343e-08,
+        -0.07436092212373181
+      ],
+      "body_stage_bounds_max": [
+        0.18343715786385031,
+        0.983761886769861,
+        0.12819054548610326
+      ]
+    },
+    {
+      "ordinal": 102,
+      "frame": 103,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-102.f32.gz",
+        "bytes": 737971,
+        "sha256": "62e5616ca2748a495b51f91cea28ad2d7d52d68e78388f86c75d5861f22f41fc"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "6dc447b90a9b2700f44aa5816ffeb73994cd744f1cbabea04d897b09af46d4be",
+      "source_corner_normal_sha256": "5286dddf5a74ab595c494b2582071f5b52580e7584791d17aab5b7801dda4b5e",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14054897576285663,
+        -6.989393599303343e-08,
+        -0.07436046466111565
+      ],
+      "body_stage_bounds_max": [
+        0.1834310504877677,
+        0.9837627808638127,
+        0.12829267827866198
+      ]
+    },
+    {
+      "ordinal": 103,
+      "frame": 104,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-103.f32.gz",
+        "bytes": 737982,
+        "sha256": "d47b2cb5f169478f3fb917c6062541a870484d51b850c699acd3c1c3314212ca"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "1d9cebe438847057754d74dbef84c5787a1e9491e932367afec209e73701cf83",
+      "source_corner_normal_sha256": "21d24832299aed3fcdeccf2602f2329ad6085be53873ce4cab1113ba1bbc9393",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14055163522217037,
+        -6.989393599303343e-08,
+        -0.07436003811817546
+      ],
+      "body_stage_bounds_max": [
+        0.18342182299188606,
+        0.9837631385104157,
+        0.12846878942807033
+      ]
+    },
+    {
+      "ordinal": 104,
+      "frame": 105,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-104.f32.gz",
+        "bytes": 738007,
+        "sha256": "69058841c8017a1aa40b26a51c21aefbf6556d25d426cc2905202f1fe0eac3e3"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "55adf5bcd8ee4a52dffe4fa1b20ed5d318087adf9ca6a623bfb7b9bca78891b2",
+      "source_corner_normal_sha256": "c8cd2ac59a2c23a3f7ae6a6599dcb5775d59afd033de702f5dab324c6600f3e9",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14055512873800333,
+        -6.989393599303343e-08,
+        -0.07435961113232557
+      ],
+      "body_stage_bounds_max": [
+        0.18340998931564187,
+        0.9837630193143416,
+        0.1287183567363085
+      ]
+    },
+    {
+      "ordinal": 105,
+      "frame": 106,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-105.f32.gz",
+        "bytes": 738045,
+        "sha256": "6903a4df2a42edbb7eea35f5cd22bb1c066ec28bd60352643116cf0412dadd33"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "214855cab62d9036b2440f7079e0b55b198fbafa27e30851412bf35cab863944",
+      "source_corner_normal_sha256": "8975d60313907e514ed0e130dd7bdf2d0cde792d6d64ae66a60014e6e48f3f05",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1405592498915973,
+        -6.989393599303343e-08,
+        -0.07435920744695601
+      ],
+      "body_stage_bounds_max": [
+        0.18339443960771817,
+        0.9837628405084635,
+        0.1290402555070374
+      ]
+    },
+    {
+      "ordinal": 106,
+      "frame": 107,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-106.f32.gz",
+        "bytes": 738009,
+        "sha256": "c251d3f61588df363f2e85e4f3fd1ea9f21389f5f999f0ca09ffda0826d0e8bb"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "7720fa3ff632ba1bf438237c66648fb8e97150d7c8c6ae0b99ac18bb14194ab5",
+      "source_corner_normal_sha256": "d783985ef260297ffaaf1bdf70d68c5b0338d3f8cf93abacf7584c628e1fce1f",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14056370544243066,
+        -6.989393599303343e-08,
+        -0.0743588477050907
+      ],
+      "body_stage_bounds_max": [
+        0.18337645441900416,
+        0.9837619464423122,
+        0.1294340807278833
+      ]
+    },
+    {
+      "ordinal": 107,
+      "frame": 108,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-107.f32.gz",
+        "bytes": 738063,
+        "sha256": "33b22adaa8e394195034f808425d9b9aff77b51d047a1071d28f4734a0715f57"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "0295e1640e96bc1e988f98b3c5dae04157501d7a6d0798a67e8c59536a617550",
+      "source_corner_normal_sha256": "033d56894ee538e72f8b7872ea4fa39383cc9d3a4103acf81ceaa27e20212adf",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1405694460348193,
+        -6.989393599303343e-08,
+        -0.0743584960253289
+      ],
+      "body_stage_bounds_max": [
+        0.18335586309960936,
+        0.9837614696053626,
+        0.1299023918821676
+      ]
+    },
+    {
+      "ordinal": 108,
+      "frame": 109,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-108.f32.gz",
+        "bytes": 738077,
+        "sha256": "731da22185d0ba7322475f2d61a4e96ec723518e87eb959d46bf264d6a741d72"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "1fb32b52ee682334688956848799a8b2bb36b8ecefe578a4b09f0424c1b479ad",
+      "source_corner_normal_sha256": "1bd99985e69fd0a4a4a46a2d02d8ffb72c852efa61d5baf3968873d094db1935",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14057603508201558,
+        -6.989393599303343e-08,
+        -0.07435816631731833
+      ],
+      "body_stage_bounds_max": [
+        0.18333244812368035,
+        0.983760754347968,
+        0.1304397982656345
+      ]
+    },
+    {
+      "ordinal": 109,
+      "frame": 110,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-109.f32.gz",
+        "bytes": 738033,
+        "sha256": "85fa19d1e63a7da71fcee863f2b0aed3767543a443e8ebdd74bed992f4654b28"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "15a52ff1e9fe89e4f178c1094177ac439dcdec5f289cfa34bf47f081c45804d5",
+      "source_corner_normal_sha256": "96c77e8f187b294fccd1011b0c615404cb0ebc897f46d69766f8fb859c0e8e33",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14058277234779987,
+        -6.989393599303343e-08,
+        -0.07435785206914122
+      ],
+      "body_stage_bounds_max": [
+        0.18330597159153778,
+        0.9837599794856992,
+        0.13104464862739745
+      ]
+    },
+    {
+      "ordinal": 110,
+      "frame": 111,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-110.f32.gz",
+        "bytes": 738062,
+        "sha256": "bab7e9cde79708e19584c1704c68aac25475540a56d9eb2e0436291190e17132"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "b9dec0437fbd53d5b99ffe683a863acd7f209234d7359b12b321cedfce819858",
+      "source_corner_normal_sha256": "fad209cf84aa5de6fc059bf7950aed8d314da44444ca04ee36a60bc00058d244",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14059082199326056,
+        -6.989393599303343e-08,
+        -0.07435759700285059
+      ],
+      "body_stage_bounds_max": [
+        0.18327656273737122,
+        0.9837595622514852,
+        0.13171463674114164
+      ]
+    },
+    {
+      "ordinal": 111,
+      "frame": 112,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-111.f32.gz",
+        "bytes": 738087,
+        "sha256": "ffb628e301042e08b25897e64cf1e6292524d09cc9b1fb4076ed809af8a5749a"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "661983b2560420e7d9f0a05b924894bf52a4c75a7335719966957318551f2061",
+      "source_corner_normal_sha256": "ba68a37d1a91db7862289c6cdf1e47bb92826b895a7e275c7077b13a2c1cc4eb",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14059915775480547,
+        -6.989393599303343e-08,
+        -0.07435731952189721
+      ],
+      "body_stage_bounds_max": [
+        0.18324478757301285,
+        0.9837594430406732,
+        0.13244793902978894
+      ]
+    },
+    {
+      "ordinal": 112,
+      "frame": 113,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-112.f32.gz",
+        "bytes": 738004,
+        "sha256": "7d4bfa20ae7d44aaa2686b24d63c77e18e5b41ea6b50f07019387b25c1a18c31"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "105fda3aa008ec203a14e2b9bb828d70dbc38df3ba0d14e8ac1047faa23470d0",
+      "source_corner_normal_sha256": "9828a79b7468e7e164f3361dbf762684344ef62b109f4af4b4cd01fe260f7e82",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14060840655948897,
+        -6.989393599303343e-08,
+        -0.07435708102271794
+      ],
+      "body_stage_bounds_max": [
+        0.18321044920986712,
+        0.9837583105509183,
+        0.13324201838133168
+      ]
+    },
+    {
+      "ordinal": 113,
+      "frame": 114,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-113.f32.gz",
+        "bytes": 738023,
+        "sha256": "0bcb485c9087e7ae501d693b4acc1e909f6914fa4a8d580b6d49ceb292631b43"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "bbcb50c293d6b1a7bc3df547b4a8fe637e67b34a3a353af0e49f38cdab3c2ae8",
+      "source_corner_normal_sha256": "c65ef80dfdcc8c0a0546e74bdc22f9a482529dd375c98d6b9dd936534793cd2d",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14061826454837692,
+        -6.989393599303343e-08,
+        -0.07435687818348272
+      ],
+      "body_stage_bounds_max": [
+        0.183173439700363,
+        0.983757535689235,
+        0.13409407136524532
+      ]
+    },
+    {
+      "ordinal": 114,
+      "frame": 115,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-114.f32.gz",
+        "bytes": 738110,
+        "sha256": "3a9bdc77575b902c388e176307e1e7619e36c67a518c20257bc5e5c7af166e34"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "236279511885a9f6af1ab24cd2bcf3dae768c444576b526d3d14641a3a8ea843",
+      "source_corner_normal_sha256": "88dbbfd9fc1cacf7670f0aae3b4674f4af2d6eec1cd3841484bc0e65d475e413",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1406282784951172,
+        -6.989393599303343e-08,
+        -0.07435667645152898
+      ],
+      "body_stage_bounds_max": [
+        0.18313422910133118,
+        0.9837573568742226,
+        0.1350014727190542
+      ]
+    },
+    {
+      "ordinal": 115,
+      "frame": 116,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-115.f32.gz",
+        "bytes": 738022,
+        "sha256": "bb3612c871ddea259381a728bb6ceb2391810b7ea3181c567edc37f85bf7c65f"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "99eafc7f8bf87237600379b2f7f8429bffe736701f2539fe174a33f96c3035ec",
+      "source_corner_normal_sha256": "e6608b3486d3be0be885ad8263c43c6a7fd5a10264b094fee0964130529cd8b5",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14063888237466032,
+        -6.989393599303343e-08,
+        -0.07435652672517218
+      ],
+      "body_stage_bounds_max": [
+        0.18309217124987182,
+        0.9837567608268022,
+        0.13596135212145902
+      ]
+    },
+    {
+      "ordinal": 116,
+      "frame": 117,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-116.f32.gz",
+        "bytes": 737919,
+        "sha256": "5ba2d07ecad53bfc610ee218f80b507e2d8af3d72628bedd15ab944e558fe0f3"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "c6424dbcbe7cf8cbfe92629fccb5639b18ce1efbba82a332dc0dcd9145b68598",
+      "source_corner_normal_sha256": "ac990c3ccd8771974b72999a3e1a0779acf2718959ec3b5dadfaa8889a2c8118",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14064985986767742,
+        -6.989393599303343e-08,
+        -0.07435640658976582
+      ],
+      "body_stage_bounds_max": [
+        0.18304787510853804,
+        0.9837565224074595,
+        0.1369704379063619
+      ]
+    },
+    {
+      "ordinal": 117,
+      "frame": 118,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-117.f32.gz",
+        "bytes": 738086,
+        "sha256": "e9a6a3aedba96baaf1bdd5926d7c138166e391f1a125ad695a9cf8b33205311d"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "35ec837970dbb27827b7509f2e9b4db934b58ce5b10f4f97e3472a4fb8e1755e",
+      "source_corner_normal_sha256": "5b4275f539438296df534b1658581f7c03812c7e0bafb51c1d66117841c57c8d",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14066107315668225,
+        -6.989393599303343e-08,
+        -0.07435629429500092
+      ],
+      "body_stage_bounds_max": [
+        0.18300129837569784,
+        0.9837567012208356,
+        0.1380256017652767
+      ]
+    },
+    {
+      "ordinal": 118,
+      "frame": 119,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-118.f32.gz",
+        "bytes": 738116,
+        "sha256": "6fe6fed5e238d01b5d70329a39947868de24a50222af5a3759ae4aa124e20c1d"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "2114ffc4a0160bc72da26cb2014127f344def08584475dfa81ddc8abf6dd3c7d",
+      "source_corner_normal_sha256": "feab557409efa0ff60a00352ffb8d157bd73c8a081fa059dd71c05be04d263d7",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.14067265835611517,
+        -6.989393599303343e-08,
+        -0.07435624184648705
+      ],
+      "body_stage_bounds_max": [
+        0.18295256389393083,
+        0.9837562243832111,
+        0.1391236305916447
+      ]
+    },
+    {
+      "ordinal": 119,
+      "frame": 120,
+      "file": {
+        "path": "X:/Workspace/Source/Дворовики/art/impulse_animation_v001/home33-idle/normal-frames01/normal-119.f32.gz",
+        "bytes": 738013,
+        "sha256": "89ee74d4817b1e1661609e565930c65b460763a1edd11a54f8b64a3792f545e1"
+      },
+      "raw_bytes": 801876,
+      "raw_sha256": "f0de7d5acf9365ffb7b62bf40e732151a48540b99b1646582695dc8659dc5cf7",
+      "source_corner_normal_sha256": "5bdcceb60afa2e02888a0b7a9a50f68e2ae2e158f986194d2c23ab81fb1dce0b",
+      "zero_source_corners": [],
+      "zero_vector_count": 0,
+      "body_stage_bounds_min": [
+        -0.1406849234637419,
+        -6.989393599303343e-08,
+        -0.07435619701716341
+      ],
+      "body_stage_bounds_max": [
+        0.18290209616163988,
+        0.9837559859643524,
+        0.1402607302808112
+      ]
+    }
+  ],
+  "compressed_total_bytes": 88581710,
+  "decoded_frame_bytes": 801876,
+  "runtime_working_bytes_three_buffers_plus_map": 3822380,
+  "source_uncompressed_all_frames_bytes": 510030720,
+  "runtime_expanded120frame_cache": false,
+  "zero_corner_frame_samples": 30,
+  "body_full_loop_stage_bounds": {
+    "min": [
+      -0.16057143631491408,
+      -7.444770451529016e-08,
+      -0.07442295074753415
+    ],
+    "max": [
+      0.19206669501409107,
+      0.9838087960435483,
+      0.1786838341065929
+    ]
+  },
+  "other24_mesh_normals": "Not provided by this body-only nativeDVM; explicit independent fidelity evidence required",
+  "device_FPS": "NOT_RUN"
+}

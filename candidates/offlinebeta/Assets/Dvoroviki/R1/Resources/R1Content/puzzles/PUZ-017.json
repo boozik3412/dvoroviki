@@ -1,0 +1,257 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "puzzle_id": "PUZ-017",
+  "puzzle_type": "energy_network",
+  "difficulty": "practice",
+  "title": "Лента вокруг площади",
+  "prompt": "Соедини источник A со всеми отмеченными огоньками D, F. Не больше 5 связей. Разрешены только показанные линии, пересечение на рисунке не создаёт узел. Это вымышленная световая схема.",
+  "definition": {
+    "nodes": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "source": "A",
+    "targets": [
+      "D",
+      "F"
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "A",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "D"
+      ],
+      [
+        "B",
+        "E"
+      ]
+    ],
+    "positions": [
+      {
+        "id": "A",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "B",
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": "C",
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": "D",
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": "E",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": "F",
+        "x": 2,
+        "y": 1
+      }
+    ],
+    "max_edges": 5
+  },
+  "hints": [
+    "У источника A найди начало пути к каждому отмеченному огоньку. Общий участок может вести к нескольким целям.",
+    "Один допустимый вариант начинается связями A–E, E–F."
+  ],
+  "author_solution": {
+    "edges": [
+      [
+        "A",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "D"
+      ]
+    ]
+  },
+  "walkthrough": [
+    {
+      "step": 1,
+      "text": "Выбери A–E. Эта связь разрешена на рисунке. Проверь, какие отмеченные огоньки ещё не связаны с A."
+    },
+    {
+      "step": 2,
+      "text": "Выбери E–F. Эта связь разрешена на рисунке. Проверь, какие отмеченные огоньки ещё не связаны с A."
+    },
+    {
+      "step": 3,
+      "text": "Выбери F–D. Все отмеченные огоньки теперь связаны с A; уложились в число связей."
+    }
+  ],
+  "fixtures": {
+    "positive": [
+      {
+        "id": "author",
+        "answer": {
+          "edges": [
+            [
+              "A",
+              "E"
+            ],
+            [
+              "E",
+              "F"
+            ],
+            [
+              "F",
+              "D"
+            ]
+          ]
+        },
+        "expected": "solved",
+        "explanation": "Все отмеченные цели достижимы от источника."
+      },
+      {
+        "id": "alternative",
+        "answer": {
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "C",
+              "D"
+            ],
+            [
+              "F",
+              "D"
+            ]
+          ]
+        },
+        "expected": "solved",
+        "explanation": "Другой допустимый набор тоже соединяет все цели в пределах бюджета."
+      }
+    ],
+    "negative": [
+      {
+        "id": "empty",
+        "answer": {
+          "edges": []
+        },
+        "expected": "unsolved",
+        "explanation": "Без связей отмеченные узлы не подключены."
+      },
+      {
+        "id": "foreign_node",
+        "answer": {
+          "edges": [
+            [
+              "A",
+              "Z"
+            ]
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Узла Z и такой связи нет в задаче."
+      },
+      {
+        "id": "duplicate_reversed",
+        "answer": {
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "B",
+              "A"
+            ]
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Одна связь указана дважды в противоположных направлениях."
+      },
+      {
+        "id": "over_budget",
+        "answer": {
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "B",
+              "C"
+            ],
+            [
+              "C",
+              "D"
+            ],
+            [
+              "A",
+              "E"
+            ],
+            [
+              "E",
+              "F"
+            ],
+            [
+              "F",
+              "D"
+            ]
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Лимит числа связей превышен, даже если цели уже соединены."
+      }
+    ]
+  },
+  "legacy_source": null
+}

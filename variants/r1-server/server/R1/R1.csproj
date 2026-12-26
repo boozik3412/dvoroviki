@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="10.0.3" />
+    <ProjectReference Include="../../domain/ChalkDuel/ChalkDuel.csproj" />
+    <ProjectReference Include="../../domain/Progression/Progression.csproj" />
+    <ProjectReference Include="../../domain/Headquarters/Headquarters.csproj" />
+    <Compile Remove="Inputs/**/*.cs" />
+    <Compile Include="Inputs/Mvp-1c0051eb/client/Assets/Dvoroviki/Headquarters/Persistence/HeadquartersLocalCodec.cs" />
+    <Compile Include="Inputs/Mvp-1c0051eb/client/Assets/Dvoroviki/Headquarters/Runtime/SyntheticProfileProvider.cs" />
+    <EmbeddedResource Include="Storage/*.sql" />
+    <Content Update="Contracts/*.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Update="Expeditions/*.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Remove="Inputs/**" />
+  </ItemGroup>
+</Project>

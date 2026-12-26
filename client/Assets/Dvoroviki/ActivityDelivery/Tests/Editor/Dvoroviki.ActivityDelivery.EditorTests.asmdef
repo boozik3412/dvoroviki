@@ -1,0 +1,22 @@
+{
+  "name": "Dvoroviki.ActivityDelivery.EditorTests",
+  "rootNamespace": "Dvoroviki.ActivityDelivery.Client.Tests.Editor",
+  "references": [
+    "Dvoroviki.ActivityDelivery.Client",
+    "Dvoroviki.Activity.Client"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

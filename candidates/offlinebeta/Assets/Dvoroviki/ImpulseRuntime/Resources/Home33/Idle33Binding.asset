@@ -1,0 +1,1515 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02784010a32c5478983fa7a901a8ce67, type: 3}
+  m_Name: Idle33Binding
+  m_EditorClassIdentifier:
+  packageSha256: "081e06e8e753b5b0f3ccc4736470aa844d8af2a09bb4faf8831f8d3d7bafbcca"
+  files:
+  - path: "body/manifest.json"
+    sha256: "a1f99b7fba255f17ccb0d1850a458f35a67b4e14a2176c97915d701457c6f4f3"
+    bytes: 207021
+  - path: "body/geometry.bin"
+    sha256: "237a2053dec5b9807cc5d3b8e12c1b5c2bd68bef1a21eb58d43583550672ca46"
+    bytes: 27139518
+  - path: "body/reference120.json"
+    sha256: "aad4d8de9759515a30369ef4eb135c7998fbe51e24962f169073581886e0e4d8"
+    bytes: 55375
+  - path: "body/pose_global.f32.bin"
+    sha256: "eb9e036d6474123792eab561d109e395bf7e7be8f2a3ec46c6bfca1741f74d45"
+    bytes: 314880
+  - path: "body/rest_global.f32.bin"
+    sha256: "9bc1e2ac0cbd1dbca7482e56bf72b48194a5e31cedff4a0c371489a904fdae07"
+    bytes: 2624
+  - path: "body/root_world.f32.bin"
+    sha256: "f7951912f196e18ca186cff40579c13ab59496ef93627f1a6e81764224286076"
+    bytes: 7680
+  - path: "body/rig_bind_world.f32.bin"
+    sha256: "c85cc301ae55d96eb160fa2d1c0e646a21dafe09ae70a7828445b4e9acc6d804"
+    bytes: 64
+  - path: "body/protected_regions.u8.bin"
+    sha256: "ca86865e903b4ef0a8fa638e5fcf316f0c3cdba0eded6b0e813946aa708784ab"
+    bytes: 86374
+  - path: "triangles/manifest.json"
+    sha256: "90d35f695fe6a212ac61ed4c7393b39414d5900b9d5c999c7557d1962b068874"
+    bytes: 31562
+  - path: "triangles/triangle-patches.u32.gz"
+    sha256: "a9ba4458389ab7b8876471d9a57b0808ad7af3b5a65deecfeea2d4987ae8ddbe"
+    bytes: 98351
+  - path: "normals/manifest.json"
+    sha256: "5ed2d21089448f1daf8a28ecb8e08fd1a490b411fe8f840d6184d5f702938cc2"
+    bytes: 109777
+  - path: "normals/normal-map.u32.bin"
+    sha256: "a43ab9f7b5994918ddcfebef893544c912c087e76b7dd592d4de83b5814ba415"
+    bytes: 1416752
+  - path: "normals/normal-000.f32.gz"
+    sha256: "8eea2b91e32f8288b8d59a4b92f69d9a649cbb1ae9b9116fa7c3e4c4b7c5e7f1"
+    bytes: 738072
+  - path: "normals/normal-001.f32.gz"
+    sha256: "0ee2d1c01fd8b3081c593e2d2dd6a34b4638ba5a9d70b6f96fe776ac4aae020d"
+    bytes: 738001
+  - path: "normals/normal-002.f32.gz"
+    sha256: "2d4593fe6627a4f40ab43dc76d248643bed0a0cbf5f07ac6dc226a5da94d1cf8"
+    bytes: 738126
+  - path: "normals/normal-003.f32.gz"
+    sha256: "041415beda27b24ac23b5dc089a058e93ac36146fae111214985b45bcd17e1cf"
+    bytes: 738079
+  - path: "normals/normal-004.f32.gz"
+    sha256: "152ecfdc95b442e00ec3802416751e3d605091c50abecd90144928007bfafa8f"
+    bytes: 737927
+  - path: "normals/normal-005.f32.gz"
+    sha256: "cb78c5b8f06ffc07d78563da5b470a26989e392a48e87c30f05f6e8c5e8391ad"
+    bytes: 738013
+  - path: "normals/normal-006.f32.gz"
+    sha256: "f4ff36d77c219248879f5095c79b6aa429f308be89ad57128f4598a40f07ad25"
+    bytes: 738187
+  - path: "normals/normal-007.f32.gz"
+    sha256: "7ba9058afe6392584055b911a669e281a13ed37ac13d896bb272a1e7aa79fad6"
+    bytes: 738020
+  - path: "normals/normal-008.f32.gz"
+    sha256: "5a04488efa099a270ca1d41125971b1b00175fb3332d568e1bacc4cdf82d6406"
+    bytes: 737972
+  - path: "normals/normal-009.f32.gz"
+    sha256: "4f103a6d59013b94e5cbf6120fa4cc5d90139126960961caa170b7faae7db266"
+    bytes: 738018
+  - path: "normals/normal-010.f32.gz"
+    sha256: "561386b5197a2711fc8c445f07e8c7ecdba57a49fd44c06d29fb8c0cf0601372"
+    bytes: 738119
+  - path: "normals/normal-011.f32.gz"
+    sha256: "e023f4bde638547c6956dd8f0b505d72b73c032fa80c0e8743959cf40b014a01"
+    bytes: 737990
+  - path: "normals/normal-012.f32.gz"
+    sha256: "d142e026702311ab8d1091f147cbb2332fb6587403128e7984df7c817f97f65f"
+    bytes: 738085
+  - path: "normals/normal-013.f32.gz"
+    sha256: "35f716a352c082b98d6405cc4df9155c264fcdde31c798c2373757732f8ad59a"
+    bytes: 738089
+  - path: "normals/normal-014.f32.gz"
+    sha256: "29999c931275d9cbef9d610f544a311e546076caac23ca9b90ac2f2a9dd0e9ac"
+    bytes: 738091
+  - path: "normals/normal-015.f32.gz"
+    sha256: "ee037cb0a12f425b9627ff71ea41973b8d419f1b5302288e7b3b89fb3c104c82"
+    bytes: 737902
+  - path: "normals/normal-016.f32.gz"
+    sha256: "3120632be6b34448c587891c64d9dfc670a019277b3db9e008fc524d877c1938"
+    bytes: 737918
+  - path: "normals/normal-017.f32.gz"
+    sha256: "db56c4b3a81311d952a10cd43ff6e7012b66693ee3801111d238eebfedff42b7"
+    bytes: 737880
+  - path: "normals/normal-018.f32.gz"
+    sha256: "fd0e0952018832ccd65e02f21374a637e4970c53093baef5ece09cfb099dd18a"
+    bytes: 737842
+  - path: "normals/normal-019.f32.gz"
+    sha256: "e7ec226ad88983d65c260b7546f94dd938132b3582888fe5129ada7fcbac9661"
+    bytes: 737916
+  - path: "normals/normal-020.f32.gz"
+    sha256: "f59f3ea806b87f72dfee620e915be8d44804791a94aed00d86dd389c6b369634"
+    bytes: 737730
+  - path: "normals/normal-021.f32.gz"
+    sha256: "e9c2aaebb7c762508346b60eeb0d757402d3e772ae211eb3b1623f9293adc1d9"
+    bytes: 737751
+  - path: "normals/normal-022.f32.gz"
+    sha256: "360eb0ffc1331e5bc4268296e348d6b20e6fa89b14980f5a3a79d6e24ddd08b7"
+    bytes: 737731
+  - path: "normals/normal-023.f32.gz"
+    sha256: "ab20b18fc71f29e3fd7343009cc5278aab89a49287154ffa6db747058091eb2b"
+    bytes: 737715
+  - path: "normals/normal-024.f32.gz"
+    sha256: "7587e4f0909ba8ea7347408c52b872c8c52f0f6dacd851173c630de4042114bb"
+    bytes: 737763
+  - path: "normals/normal-025.f32.gz"
+    sha256: "2bfba83f348a1639a8bf4501896dc94610c6e0f9b4169ecab32cfd5e9b71b1ac"
+    bytes: 737957
+  - path: "normals/normal-026.f32.gz"
+    sha256: "5f38c14d63a9e8f182cbf70de452b2f6a95dc8a793f66aceae745014767bec09"
+    bytes: 738052
+  - path: "normals/normal-027.f32.gz"
+    sha256: "b0f7f2567625512e10b8534285483a74d683fecb28bbe09c239b5f25b5e94205"
+    bytes: 738132
+  - path: "normals/normal-028.f32.gz"
+    sha256: "2120f410b22daa690940cfcf79ca0a808ee09b8bde9e1d65dc64bc1231e8f6a7"
+    bytes: 738248
+  - path: "normals/normal-029.f32.gz"
+    sha256: "475e699350e05a70d291965231ff07a81afb915b76636e0466bf8bbd2e95e76b"
+    bytes: 738361
+  - path: "normals/normal-030.f32.gz"
+    sha256: "89852cbfb448e557c2d97ba14b45c8e9e8150cfaed03ed64a1a4dc60b42b074c"
+    bytes: 738369
+  - path: "normals/normal-031.f32.gz"
+    sha256: "7bb3f9380f1cca6afb80be068d02ddb403f0b602960693b58cd272f5317574b6"
+    bytes: 738489
+  - path: "normals/normal-032.f32.gz"
+    sha256: "22b8d7675ad4c69aa95537ff14f6ba438eef6709868ad6971b743b54bc2114a9"
+    bytes: 738659
+  - path: "normals/normal-033.f32.gz"
+    sha256: "200823f3fb0a538122197388f9150259809b0b12cc91dd00ff0984894c29dbbf"
+    bytes: 738709
+  - path: "normals/normal-034.f32.gz"
+    sha256: "a66f207037124c4ddebd2539c2dbd630cfb8c88dc0f56acaa2068442b817f106"
+    bytes: 738636
+  - path: "normals/normal-035.f32.gz"
+    sha256: "fab559d928c3fc43a19f91a05a9ac149ed1291cd6038ce63803092273ed7d2bc"
+    bytes: 738580
+  - path: "normals/normal-036.f32.gz"
+    sha256: "622c52fc8230e5d07907b4b35b4d2553f75a23dfdd31358f8e9337d4c2e5eebd"
+    bytes: 738673
+  - path: "normals/normal-037.f32.gz"
+    sha256: "92ed24e1928392caf737b36e1160300fca6e614b84c7ac2d36e3a67416efdc06"
+    bytes: 738625
+  - path: "normals/normal-038.f32.gz"
+    sha256: "13584fde4451e3925abf0e3aa8fa90963dcea93ab2f5501af55ec25285e3309a"
+    bytes: 738612
+  - path: "normals/normal-039.f32.gz"
+    sha256: "8a11f638520c1966f885023a329911b645f38d33f36d0da5c5eabafdf9eced27"
+    bytes: 738684
+  - path: "normals/normal-040.f32.gz"
+    sha256: "427e07b9c426ea8cdeadbf88dcbcd764c092b6e9db92c82ec37f58b3f3525920"
+    bytes: 738863
+  - path: "normals/normal-041.f32.gz"
+    sha256: "cf0e187c696002c8c09b729b3728f97ce194f16ffd558b6370245c28ea6ccdae"
+    bytes: 738638
+  - path: "normals/normal-042.f32.gz"
+    sha256: "72168c8ef2161ba31e79c13bfa08de5939ffc8adfbaeaf96480a6b2ad2421b32"
+    bytes: 738684
+  - path: "normals/normal-043.f32.gz"
+    sha256: "814a11e46f69c563d0d235171cf20eec710d28a6a968a6a893d59dd830c97a84"
+    bytes: 738577
+  - path: "normals/normal-044.f32.gz"
+    sha256: "4c6c3f99f6c845f6117e691214514a1ed488f5c04fd8002d963d468bd5c42247"
+    bytes: 738587
+  - path: "normals/normal-045.f32.gz"
+    sha256: "8dc8e62eaf7e7de23848936973c9d97e1395d06e208b41d8cccf7bf2e3fa29a0"
+    bytes: 738621
+  - path: "normals/normal-046.f32.gz"
+    sha256: "95274ece4e68e60526478f0e1d8e15fc7118cf44622672068e3337bbb55026cf"
+    bytes: 738530
+  - path: "normals/normal-047.f32.gz"
+    sha256: "741d5ea035a494a5413f89c582eba6419fe64b360ace3ce99e031deddd35f6fd"
+    bytes: 738468
+  - path: "normals/normal-048.f32.gz"
+    sha256: "fd4bb95f53be9f910b9ecbcf2725cbe07b2aa1959351e0f877efa45b47eb2a29"
+    bytes: 738677
+  - path: "normals/normal-049.f32.gz"
+    sha256: "5df6df4cd70f5a889689dd7c13da036105711a80bd78db418e1c8c5eb34ffc55"
+    bytes: 738520
+  - path: "normals/normal-050.f32.gz"
+    sha256: "812b232b34fbcba5b82e8190d428e6e6ca1e359d6e26c96bb3db7f7f0c9381e6"
+    bytes: 738449
+  - path: "normals/normal-051.f32.gz"
+    sha256: "77cf078617f08b6b867a5eb919c9137756f2153d3169552a79124a95ab7863b3"
+    bytes: 738487
+  - path: "normals/normal-052.f32.gz"
+    sha256: "119ea4ba0131701a34073806f5f9b90e9e4d28474962b0f0ddd8c05b337950a5"
+    bytes: 738543
+  - path: "normals/normal-053.f32.gz"
+    sha256: "9d415b0223b2ebd4e9da5284cca7689823e49e1100d70820df037c9fcc0f833b"
+    bytes: 738563
+  - path: "normals/normal-054.f32.gz"
+    sha256: "df2a4da652be2a8435d741054ab88a70552b6910583365feb3a75b22b7f64cd1"
+    bytes: 738505
+  - path: "normals/normal-055.f32.gz"
+    sha256: "bf436a988017f42540543e7d092eb1ada52852b1dc766638d85e4b5a3b07d107"
+    bytes: 738513
+  - path: "normals/normal-056.f32.gz"
+    sha256: "9a5be09cd32c9fb70dc39d2d0f754f376673dca0a840fb52708b73210cbd05c3"
+    bytes: 738496
+  - path: "normals/normal-057.f32.gz"
+    sha256: "63f2534e0de694a070d4bd92b0215843504116b5014ec07f3723e84fe37d680d"
+    bytes: 738387
+  - path: "normals/normal-058.f32.gz"
+    sha256: "88eb2701a1c5c2cfead242b951fb200b3874ff491e8fe8f796f212d61bf9fb67"
+    bytes: 738549
+  - path: "normals/normal-059.f32.gz"
+    sha256: "8ed1c3bf92745de038dee48fcded2e38c0b2dde8b3fd7574bbcc123486d2d9ed"
+    bytes: 738490
+  - path: "normals/normal-060.f32.gz"
+    sha256: "9f66b234df9dbba772524e791df954064ee9065fdb6e6c8bec8b4473b3c0c75c"
+    bytes: 738386
+  - path: "normals/normal-061.f32.gz"
+    sha256: "ec0534697d2b2697c404944f172d845da3e67af396f0a2983de4750057c9168e"
+    bytes: 738476
+  - path: "normals/normal-062.f32.gz"
+    sha256: "20448ba09ce177d5bc986ec136192f587e255e4a648a6902612205619670c9d6"
+    bytes: 738583
+  - path: "normals/normal-063.f32.gz"
+    sha256: "a9f87504eb23014376beaec7bbdfb14d0468039c2154d15b2c3ae83232224a07"
+    bytes: 738375
+  - path: "normals/normal-064.f32.gz"
+    sha256: "f22f96db018f6e1e30ccae814c9117d364fac56246e0ee04a7d21088d6bf920b"
+    bytes: 738454
+  - path: "normals/normal-065.f32.gz"
+    sha256: "cfe75f8e0224e2286dd3564acebc30f5ae8c0bf0ca0e8832c33092eb4e90be6f"
+    bytes: 738401
+  - path: "normals/normal-066.f32.gz"
+    sha256: "3b0044bbb413ebcee3ab35eb2d9fd5f38df541c3d38dd7de3822f1a7aba74f55"
+    bytes: 738258
+  - path: "normals/normal-067.f32.gz"
+    sha256: "7d5a4a272c50f4ebe5a3f4984ea0fa614a1204637052ea83bddc5cd9a7c402db"
+    bytes: 738223
+  - path: "normals/normal-068.f32.gz"
+    sha256: "0202cca93d879d451e1b1a6c3086bff12b3cdeabce5b20d62519109adc364b18"
+    bytes: 738280
+  - path: "normals/normal-069.f32.gz"
+    sha256: "13e63bc00e8184cf564f5bb06282adb5c9603259b6ed3bd6155e6d3140c5d3ba"
+    bytes: 738129
+  - path: "normals/normal-070.f32.gz"
+    sha256: "38ef0feb4700900506285054ccd27232c9e110cb5a0901e4d5db7297f5514395"
+    bytes: 737991
+  - path: "normals/normal-071.f32.gz"
+    sha256: "2c127e2245fc51f64a665f05c1f0e42051ee3e4792b5adcb861226825c80d034"
+    bytes: 738083
+  - path: "normals/normal-072.f32.gz"
+    sha256: "513ca82e2765c5ce94196bc358a3b85f6c78014c984ea4f5ab27581042919344"
+    bytes: 737938
+  - path: "normals/normal-073.f32.gz"
+    sha256: "30de6aee49e383e25ec19182359f317474c2d63b6ba0f3bc6a454b1cd9caaaf2"
+    bytes: 737807
+  - path: "normals/normal-074.f32.gz"
+    sha256: "b5e3835492b9d2a7122af850c8b2a456b7d296ed734f8807c8d51afb76c05079"
+    bytes: 737712
+  - path: "normals/normal-075.f32.gz"
+    sha256: "a5895349ccf5864598503bb3ea156b0493dfeac77e374a69551a64c8fa39215b"
+    bytes: 737792
+  - path: "normals/normal-076.f32.gz"
+    sha256: "c42544a6432562654112f560e07d2d0ef84fef5fdf47f85e6ae1b81b35f7f7c2"
+    bytes: 737907
+  - path: "normals/normal-077.f32.gz"
+    sha256: "4b2730e92f079e8afb3158c93cb9c7820d301368ca9b394de9d6f5f9f414977a"
+    bytes: 737870
+  - path: "normals/normal-078.f32.gz"
+    sha256: "7726bf451f49fbc45c197a6cf16677c763af00afdc7306d5c2bd3c28c856543f"
+    bytes: 738016
+  - path: "normals/normal-079.f32.gz"
+    sha256: "c819a161da14395c845f71eab45f39b409fb3f0e90264784f3b595e549d6fde7"
+    bytes: 737906
+  - path: "normals/normal-080.f32.gz"
+    sha256: "e45b7f8928e8fd527de28fa7ed950924bad24a398395464b7d80fcd50daf9a74"
+    bytes: 738086
+  - path: "normals/normal-081.f32.gz"
+    sha256: "41adcfd5271b07f9cd0ade379c30095e9548ec763507687b05ea3957dbf442e4"
+    bytes: 738220
+  - path: "normals/normal-082.f32.gz"
+    sha256: "2e345fa77fb0673a4c877a73046e9c528e2db2f733d1f1f2807cc1ea2c7211bd"
+    bytes: 738057
+  - path: "normals/normal-083.f32.gz"
+    sha256: "4091dc9cbef67a7eb21c5c1cc2e9df83b50a829cd6bacfb53cca85f378892b1e"
+    bytes: 738006
+  - path: "normals/normal-084.f32.gz"
+    sha256: "40a45eddac6c3b1cda027d556318fa874e3a30951067a34be848bd297ff9bb96"
+    bytes: 738087
+  - path: "normals/normal-085.f32.gz"
+    sha256: "44246f5856864596513a6cd8ef53943669cbea5687fd55877f7e815cec9900c9"
+    bytes: 737991
+  - path: "normals/normal-086.f32.gz"
+    sha256: "9f9e57532136f390e1e30ed65b00e32d9f91c1d5b9b4bacf82877b048611d70c"
+    bytes: 738191
+  - path: "normals/normal-087.f32.gz"
+    sha256: "e80dc5d29d8ee59bd6c1d59964082d6c20e2da36acc41d3312bc256a43dc81b5"
+    bytes: 738037
+  - path: "normals/normal-088.f32.gz"
+    sha256: "de9f227dcac6ebc95752e562694c5e07c2476b979664ca445e00e0779b6f8326"
+    bytes: 738255
+  - path: "normals/normal-089.f32.gz"
+    sha256: "7f2986d4584c4f05389d5bf1f6cd256cdefd5f3f16dbf97ce7d4cb759ab07b4a"
+    bytes: 738064
+  - path: "normals/normal-090.f32.gz"
+    sha256: "0cba1461a8495c98293de8018561c81e380fc3c371b7aba4503856dfec23d042"
+    bytes: 737991
+  - path: "normals/normal-091.f32.gz"
+    sha256: "d661661349321d4965caa53c8c5f4a5a987356314d4db245109b91a1b00610c7"
+    bytes: 738081
+  - path: "normals/normal-092.f32.gz"
+    sha256: "540b86f9fd8ded5e6f5ae33dd958f5ecd33dbd6f6723e0fa583f2215af947936"
+    bytes: 738105
+  - path: "normals/normal-093.f32.gz"
+    sha256: "fb3ba40940a4a9bb3c68a07ba1d1a869d5004e996e469bb6526b4a1705e7358d"
+    bytes: 738132
+  - path: "normals/normal-094.f32.gz"
+    sha256: "d5e754ef35a1a10e18d3f0f750c6d0ee8c13acc36ab9da398587952702149da7"
+    bytes: 738057
+  - path: "normals/normal-095.f32.gz"
+    sha256: "7b248db213dbc73bc216139f89978058c71c9406ed7cf82192d4221e464d6647"
+    bytes: 738137
+  - path: "normals/normal-096.f32.gz"
+    sha256: "fff3a4b4b77674d245b9efc312595d94865ee6c3d5a4319df9eb7b6549623787"
+    bytes: 737944
+  - path: "normals/normal-097.f32.gz"
+    sha256: "1181e0180b3bdc3d314a36f4fedda948e32534734b3c3c5aecb0cf7d7210c301"
+    bytes: 738040
+  - path: "normals/normal-098.f32.gz"
+    sha256: "fc1a5455df8fb7358951455e337291f87ff5676fb3e3892d42670dd4b32e7ece"
+    bytes: 738031
+  - path: "normals/normal-099.f32.gz"
+    sha256: "726bc237ba34b2755bb26d9465cfb316f87d265b8f2bf24a220a3ec19ce28935"
+    bytes: 738027
+  - path: "normals/normal-100.f32.gz"
+    sha256: "ec847ae3de49260908713e5d4f3c3dc4c4d3adf275ede461d36dfd390da86c2b"
+    bytes: 738029
+  - path: "normals/normal-101.f32.gz"
+    sha256: "05c543b4cce55a7a09869c8892dbe21549e1a0b5765c94a32798aa390a50268d"
+    bytes: 738056
+  - path: "normals/normal-102.f32.gz"
+    sha256: "62e5616ca2748a495b51f91cea28ad2d7d52d68e78388f86c75d5861f22f41fc"
+    bytes: 737971
+  - path: "normals/normal-103.f32.gz"
+    sha256: "d47b2cb5f169478f3fb917c6062541a870484d51b850c699acd3c1c3314212ca"
+    bytes: 737982
+  - path: "normals/normal-104.f32.gz"
+    sha256: "69058841c8017a1aa40b26a51c21aefbf6556d25d426cc2905202f1fe0eac3e3"
+    bytes: 738007
+  - path: "normals/normal-105.f32.gz"
+    sha256: "6903a4df2a42edbb7eea35f5cd22bb1c066ec28bd60352643116cf0412dadd33"
+    bytes: 738045
+  - path: "normals/normal-106.f32.gz"
+    sha256: "c251d3f61588df363f2e85e4f3fd1ea9f21389f5f999f0ca09ffda0826d0e8bb"
+    bytes: 738009
+  - path: "normals/normal-107.f32.gz"
+    sha256: "33b22adaa8e394195034f808425d9b9aff77b51d047a1071d28f4734a0715f57"
+    bytes: 738063
+  - path: "normals/normal-108.f32.gz"
+    sha256: "731da22185d0ba7322475f2d61a4e96ec723518e87eb959d46bf264d6a741d72"
+    bytes: 738077
+  - path: "normals/normal-109.f32.gz"
+    sha256: "85fa19d1e63a7da71fcee863f2b0aed3767543a443e8ebdd74bed992f4654b28"
+    bytes: 738033
+  - path: "normals/normal-110.f32.gz"
+    sha256: "bab7e9cde79708e19584c1704c68aac25475540a56d9eb2e0436291190e17132"
+    bytes: 738062
+  - path: "normals/normal-111.f32.gz"
+    sha256: "ffb628e301042e08b25897e64cf1e6292524d09cc9b1fb4076ed809af8a5749a"
+    bytes: 738087
+  - path: "normals/normal-112.f32.gz"
+    sha256: "7d4bfa20ae7d44aaa2686b24d63c77e18e5b41ea6b50f07019387b25c1a18c31"
+    bytes: 738004
+  - path: "normals/normal-113.f32.gz"
+    sha256: "0bcb485c9087e7ae501d693b4acc1e909f6914fa4a8d580b6d49ceb292631b43"
+    bytes: 738023
+  - path: "normals/normal-114.f32.gz"
+    sha256: "3a9bdc77575b902c388e176307e1e7619e36c67a518c20257bc5e5c7af166e34"
+    bytes: 738110
+  - path: "normals/normal-115.f32.gz"
+    sha256: "bb3612c871ddea259381a728bb6ceb2391810b7ea3181c567edc37f85bf7c65f"
+    bytes: 738022
+  - path: "normals/normal-116.f32.gz"
+    sha256: "5ba2d07ecad53bfc610ee218f80b507e2d8af3d72628bedd15ab944e558fe0f3"
+    bytes: 737919
+  - path: "normals/normal-117.f32.gz"
+    sha256: "e9a6a3aedba96baaf1bdd5926d7c138166e391f1a125ad695a9cf8b33205311d"
+    bytes: 738086
+  - path: "normals/normal-118.f32.gz"
+    sha256: "6fe6fed5e238d01b5d70329a39947868de24a50222af5a3759ae4aa124e20c1d"
+    bytes: 738116
+  - path: "normals/normal-119.f32.gz"
+    sha256: "89ee74d4817b1e1661609e565930c65b460763a1edd11a54f8b64a3792f545e1"
+    bytes: 738013
+  - path: "other-normals/manifest.json"
+    sha256: "0f04ed8b017823810c799fe4a52a7f4594e911365bbc43aeb1b7559ea1e7a361"
+    bytes: 86509
+  - path: "other-normals/normal-map.u32.bin"
+    sha256: "b312b409235f738500cbab65fc081db4e1bc2bbbbfcfde0a76127a2721c1c3a8"
+    bytes: 188292
+  - path: "other-normals/normal-000.f32.gz"
+    sha256: "b792f59e44e72a8a277e0f4e4f64874bf7ed24b715ac0793d541848de694c8a2"
+    bytes: 212733
+  - path: "other-normals/normal-001.f32.gz"
+    sha256: "7a752f850ebbe9d67193ce68b3a4a87a54fbed4036c511e436df9f4e39ac7627"
+    bytes: 212785
+  - path: "other-normals/normal-002.f32.gz"
+    sha256: "429e9abfbf0a1a0affd252af42c7ce6ee8c0dfebb3a2e5853a9027bb552648da"
+    bytes: 212835
+  - path: "other-normals/normal-003.f32.gz"
+    sha256: "97af4ecb9a0d3a2b9a7ce2c9925c8709b834533bde0662b2af8f0d3da9632d34"
+    bytes: 212749
+  - path: "other-normals/normal-004.f32.gz"
+    sha256: "441f399538921b842f3766b0591732753832ec6b2bc797f36c9179ca729d9b68"
+    bytes: 212748
+  - path: "other-normals/normal-005.f32.gz"
+    sha256: "d6a48b344c2f9417e69f5205b1bd955cadf86502ac8d3f188c33c12b6b4f4d50"
+    bytes: 212760
+  - path: "other-normals/normal-006.f32.gz"
+    sha256: "04b8df7332747003e205dfd81582ce2f92573229a07a4a4793cac4051ef35253"
+    bytes: 212790
+  - path: "other-normals/normal-007.f32.gz"
+    sha256: "1b96f2203ccdbb1846d6e749a4652bda56625a0f13683b293ebd91e9167c53eb"
+    bytes: 212757
+  - path: "other-normals/normal-008.f32.gz"
+    sha256: "d77762a1af727f404a73476f1fe0fc1724ef41f2931ddcc313cf9d7c0a51b17e"
+    bytes: 212781
+  - path: "other-normals/normal-009.f32.gz"
+    sha256: "43faf8c1d4a8662027d0ab1eacda7d48afc8110f6d39386ef43787207099afb6"
+    bytes: 212720
+  - path: "other-normals/normal-010.f32.gz"
+    sha256: "0982fdbefe882bb17da0d915e42cdc19318b1080003b938932d537941c1b91d2"
+    bytes: 212731
+  - path: "other-normals/normal-011.f32.gz"
+    sha256: "9f8c4639c7c70c0f0b1a170bb328d9ac80d10f43412eee48f3a3ba26b21150a5"
+    bytes: 212655
+  - path: "other-normals/normal-012.f32.gz"
+    sha256: "1c9155fcd03444ae007758bcbe25b227e6a7e448c770f03928cc1384759ac102"
+    bytes: 212711
+  - path: "other-normals/normal-013.f32.gz"
+    sha256: "4eba439b9ad0be7849a92b9e527f0914fd7354a9b291d4d8d43bfdf9728ddb5b"
+    bytes: 212780
+  - path: "other-normals/normal-014.f32.gz"
+    sha256: "9aba03beedcd38d7b3e81e30684aa28e14884fef5179e7bd08102149b178a726"
+    bytes: 212766
+  - path: "other-normals/normal-015.f32.gz"
+    sha256: "61fbdfc152e1d0e225a29195200507697d23f4550345ee63b3c035a878d05188"
+    bytes: 212755
+  - path: "other-normals/normal-016.f32.gz"
+    sha256: "2ac627ac5e81c9cc00b619f9817259128573469ac5a849c733c17e65145e35b0"
+    bytes: 212789
+  - path: "other-normals/normal-017.f32.gz"
+    sha256: "629cf8685eff17ec051432e93e8549a15dae5cbf9617e931d8861af298907665"
+    bytes: 212702
+  - path: "other-normals/normal-018.f32.gz"
+    sha256: "dd55abd483c1684e77b340a5f674d8d6b33982ad5e738f680a8278e7e6933c58"
+    bytes: 212683
+  - path: "other-normals/normal-019.f32.gz"
+    sha256: "ba0f03fc947b8dd62534838295977c2df9606a95d16bf8861472d3881df2f162"
+    bytes: 212709
+  - path: "other-normals/normal-020.f32.gz"
+    sha256: "67d6191ef1e7c8a1d9295c994254f0b74ecacded1017303a29f2faf535a10661"
+    bytes: 212770
+  - path: "other-normals/normal-021.f32.gz"
+    sha256: "4cfeda3c917bb9ed53e80e37363298c5d4f241975084ac1eb3c325664ad87240"
+    bytes: 212631
+  - path: "other-normals/normal-022.f32.gz"
+    sha256: "c4b48f5e9f16bdc16a0df4b3940f44edcaf7a34a1e8b5561321853365cc3d5a6"
+    bytes: 212657
+  - path: "other-normals/normal-023.f32.gz"
+    sha256: "4e48f1af2ed8262e04e84df628374a9812548df2d6c69e5c867bd88337543273"
+    bytes: 212560
+  - path: "other-normals/normal-024.f32.gz"
+    sha256: "bf1ec053609ea8697dce72508416c03306ae6a4e3ab73bb85dcbcde8a5716eda"
+    bytes: 212708
+  - path: "other-normals/normal-025.f32.gz"
+    sha256: "cd2589dc097014c8cf4d1d94000e640a90d453b19ba04ccfecef07cc4012565e"
+    bytes: 212725
+  - path: "other-normals/normal-026.f32.gz"
+    sha256: "1d7fbab2a1f6901d6ff4eb2be4b3aa8ab3b0979b3c524dc9922104849b1890e3"
+    bytes: 212715
+  - path: "other-normals/normal-027.f32.gz"
+    sha256: "771d98abf446ce752ffab5ed58051f2a5a4c5767ae715803a49b55cde85e873f"
+    bytes: 212690
+  - path: "other-normals/normal-028.f32.gz"
+    sha256: "b8f3277e59313938d9b99333ab8761fbcc8f62a785dcac40b45beaca9b6d24e8"
+    bytes: 212727
+  - path: "other-normals/normal-029.f32.gz"
+    sha256: "84e4e3c0cfef9ee15e9b7a37c7621e6e5c6c38657491ed81010245069eff698d"
+    bytes: 212694
+  - path: "other-normals/normal-030.f32.gz"
+    sha256: "a5b8c097d54a44067c5023171487a4079a174d31859de2e2f48c6f8364b9135c"
+    bytes: 212701
+  - path: "other-normals/normal-031.f32.gz"
+    sha256: "ecfc715bdd35dcd94bfbcb87e2a674c5267d311a00f954776bfd92484392af61"
+    bytes: 212609
+  - path: "other-normals/normal-032.f32.gz"
+    sha256: "59b2de2a029c02e65c14a6bdefbd3a485bb6ac8b2edca289127e64b4685816a9"
+    bytes: 212615
+  - path: "other-normals/normal-033.f32.gz"
+    sha256: "26187b1fcf062ff58a203a61d6a63e1cf95a52d947dca2e09ec880af649578ed"
+    bytes: 212629
+  - path: "other-normals/normal-034.f32.gz"
+    sha256: "de1ad3636ae11fe3651a238dbaacd564132083ae0e48f5a227918008c83de067"
+    bytes: 212665
+  - path: "other-normals/normal-035.f32.gz"
+    sha256: "a63239824681911fc879e711eecb7104fa35383e914b3e7c74d1be10ebaffba2"
+    bytes: 212599
+  - path: "other-normals/normal-036.f32.gz"
+    sha256: "06b8e4581e8cfaaa4c0e1fe72a7e570933f99ed39f66600fa6450ec6f2de452c"
+    bytes: 212602
+  - path: "other-normals/normal-037.f32.gz"
+    sha256: "ce61784161a47f6e416804cfefde8f4d951764b53642bd81863d124ef6659abe"
+    bytes: 212587
+  - path: "other-normals/normal-038.f32.gz"
+    sha256: "fe5ad5d6c7d50580170b1984ba1c30295de6bff8dde439d548d0988f049db3f8"
+    bytes: 212641
+  - path: "other-normals/normal-039.f32.gz"
+    sha256: "6a987af55c1b74d7c1fd1352b0d33acc28804ee45e4e5fb0a256405c231d776b"
+    bytes: 212666
+  - path: "other-normals/normal-040.f32.gz"
+    sha256: "12b4e4a1632c717fe16f945ab12731f2961b199a0a502fa5bbb70bff87be5fa7"
+    bytes: 212638
+  - path: "other-normals/normal-041.f32.gz"
+    sha256: "5b3d3a8fd8c696fa9adebdb1bfda5830a6e0ec3328685c7f2c5fd33fce209f9a"
+    bytes: 212714
+  - path: "other-normals/normal-042.f32.gz"
+    sha256: "79cd8a3d63b2744dd0b9ac09f8c733754640e61a5a84c3c1417173d6c62743f2"
+    bytes: 212654
+  - path: "other-normals/normal-043.f32.gz"
+    sha256: "f9182dd5c8c3d23a4d6c475b7fc58745591e9941b0198e2153048aaec167c694"
+    bytes: 212668
+  - path: "other-normals/normal-044.f32.gz"
+    sha256: "be0941fd60f40cc481fdf27d3355b19930d8fb2cfe4ab6483955087dac7e9481"
+    bytes: 212674
+  - path: "other-normals/normal-045.f32.gz"
+    sha256: "5f41cfce0e6a25f86c1a22cd08fa0b6888a599a8b78a5afe0421697fe8588fe1"
+    bytes: 212717
+  - path: "other-normals/normal-046.f32.gz"
+    sha256: "7185c567c80b37d63478bfbbc5c5a82712deb6bdbc80b372de3827709569fdda"
+    bytes: 212684
+  - path: "other-normals/normal-047.f32.gz"
+    sha256: "539fcc9fef92fd24f01585470bf4d7f834dd5faffe26c00ff9d57c78e51ae537"
+    bytes: 212690
+  - path: "other-normals/normal-048.f32.gz"
+    sha256: "3715e104c647fab9aaec87fddc46f0b3a01a285c2b970248984d6e4f0e9b2e4f"
+    bytes: 212691
+  - path: "other-normals/normal-049.f32.gz"
+    sha256: "d27df7e8d3605bce8029ad3e8d1316b2eb736c9b00935a406f7dfe17a4b554ec"
+    bytes: 212711
+  - path: "other-normals/normal-050.f32.gz"
+    sha256: "73b71386799ca20a8419554dfa920539ea32acd0f949657875f92b999780022e"
+    bytes: 212653
+  - path: "other-normals/normal-051.f32.gz"
+    sha256: "91c3342bd88f7975ada6943ddf6fc0e2ebb57c4bfc03023eb55160c7e7225674"
+    bytes: 212535
+  - path: "other-normals/normal-052.f32.gz"
+    sha256: "2e3f90e7c5070e59aad86bd5c338a8110deebbbad70b3f4f42686bda7b2e1aa3"
+    bytes: 212608
+  - path: "other-normals/normal-053.f32.gz"
+    sha256: "e434eef0a2c833157578691c84722582964695a423a934c198468c4321cc26ad"
+    bytes: 212636
+  - path: "other-normals/normal-054.f32.gz"
+    sha256: "f4f868b6bb4053b4c470544d62c229bf6c6673b3e6873a90ea9f3d20901ac6ba"
+    bytes: 212617
+  - path: "other-normals/normal-055.f32.gz"
+    sha256: "c6b2d46d9d40c0cd7f67d20e9020440f6e578a5ef17e851c72a5f0db9c5796b3"
+    bytes: 212606
+  - path: "other-normals/normal-056.f32.gz"
+    sha256: "fb3085f03f0557757bacb186da9c79d8c7ed1a36022e0933fd18184fd3875db3"
+    bytes: 212612
+  - path: "other-normals/normal-057.f32.gz"
+    sha256: "cb34d45162f0cdc2f8daa4254cb479d3f547d55a9cf9a25c5b30747771c7eebc"
+    bytes: 212596
+  - path: "other-normals/normal-058.f32.gz"
+    sha256: "e1cd6d02276342fd4eedf013cb3cb739b984b2ca1287de54a518e80639f7a97d"
+    bytes: 212627
+  - path: "other-normals/normal-059.f32.gz"
+    sha256: "c0ec65d2f3f808dcb659c1dcabff6b4d13c841e16e99ad11ce96c43b7511ec27"
+    bytes: 212604
+  - path: "other-normals/normal-060.f32.gz"
+    sha256: "e7faeba5a24d0b36ec358e813db823908bcbbbf87e710273f0b6283df4b12fec"
+    bytes: 212583
+  - path: "other-normals/normal-061.f32.gz"
+    sha256: "f442b5631eb9aca7ba83598698e442103bc7158dd26e2defa29c0e65119ac3db"
+    bytes: 212552
+  - path: "other-normals/normal-062.f32.gz"
+    sha256: "5ade8f059c650ec4dbf05236b5880e04a793dbb58153d60925b4d67ec2a126e9"
+    bytes: 212637
+  - path: "other-normals/normal-063.f32.gz"
+    sha256: "6dcf002849ea51eb8249c1085ea6c98c477dc0717496e8a788cd0e5997e8b73d"
+    bytes: 212590
+  - path: "other-normals/normal-064.f32.gz"
+    sha256: "22ddec8d0c558d7dfe50ded77d23070b3dda8dd3b49fa14af470f4854f5321de"
+    bytes: 212693
+  - path: "other-normals/normal-065.f32.gz"
+    sha256: "849bca88ab0feb6ff954a299e74bfcdf553131c027dc2a043796f548fad592f6"
+    bytes: 212582
+  - path: "other-normals/normal-066.f32.gz"
+    sha256: "cfdd599d816e3d31d275ba146658df7574459842e4119ec5a71fde53b9cf8ed2"
+    bytes: 212589
+  - path: "other-normals/normal-067.f32.gz"
+    sha256: "d420aeffc0ee9791cf84d4e26a53e7b8065255014ded6bb035b1a87934bb8a90"
+    bytes: 212550
+  - path: "other-normals/normal-068.f32.gz"
+    sha256: "69e228f40c8f3d319cc3890e964906e5d57498d7c3dab10f0a25099e4e642124"
+    bytes: 212626
+  - path: "other-normals/normal-069.f32.gz"
+    sha256: "2d2cd726f030336683b327ded9dc653be60ffe5f2701451b98a7b928e6a6de40"
+    bytes: 212754
+  - path: "other-normals/normal-070.f32.gz"
+    sha256: "8750aaf9ec29eddeed3a25101c458fd55f5588dc1ef591e93736d930d4ddcaec"
+    bytes: 212767
+  - path: "other-normals/normal-071.f32.gz"
+    sha256: "61502b945c1af9b4c397d3dbeff89a92961a85a542eb4199dd6fa0e8744f3af7"
+    bytes: 212640
+  - path: "other-normals/normal-072.f32.gz"
+    sha256: "0861e05f08ba7aec4689fb64304651776c42a36fe240b9669e2bffe2078ebd10"
+    bytes: 212778
+  - path: "other-normals/normal-073.f32.gz"
+    sha256: "8c6fd7821d1553e18829db6c03743b293e94a6941c7116b3bb31567dd88add12"
+    bytes: 212768
+  - path: "other-normals/normal-074.f32.gz"
+    sha256: "7291c2bf4c23981f378d6bfb472045c76165495923012d07be46834989e2fdff"
+    bytes: 212959
+  - path: "other-normals/normal-075.f32.gz"
+    sha256: "c88d07af8dd0cd5a7b04c5b9dd7cf5f873f85aa001d624632092a2cc42c64b35"
+    bytes: 212792
+  - path: "other-normals/normal-076.f32.gz"
+    sha256: "e425897f9ceea4c4cc7724cda4f24a4f73a2e9646f2c2a3a94accd042179e2fa"
+    bytes: 212882
+  - path: "other-normals/normal-077.f32.gz"
+    sha256: "ea6e0a2ce011b56f399e739dc58eb43fcb48c1d46ee69e202ec27d077ec43977"
+    bytes: 212723
+  - path: "other-normals/normal-078.f32.gz"
+    sha256: "8e1d28513063697114dac8879c62a9789052c45ba593b3a503029a5d7bb5262a"
+    bytes: 212661
+  - path: "other-normals/normal-079.f32.gz"
+    sha256: "003f260613ed6f8926f98b75a93adb262e2dfc111efeec32c9d9038016c2993e"
+    bytes: 212739
+  - path: "other-normals/normal-080.f32.gz"
+    sha256: "dceaf0caae32376d8f1fb40dfe895ca7b1760f9208767233101976ca5044eeb5"
+    bytes: 212760
+  - path: "other-normals/normal-081.f32.gz"
+    sha256: "1c6ffe46b5d5e463743e48179c1ee578051c4bcd2f05ae0e362dfd9c0b6fd6ed"
+    bytes: 212719
+  - path: "other-normals/normal-082.f32.gz"
+    sha256: "24a0c0fd7109c597419ef590e5a202862cadcb46fb608def39939cdaea0ab7a6"
+    bytes: 212717
+  - path: "other-normals/normal-083.f32.gz"
+    sha256: "48cbca177b667c16f64760adf6e2d24b8b14c37b6cb4efe470b35cdd40d10217"
+    bytes: 212640
+  - path: "other-normals/normal-084.f32.gz"
+    sha256: "2cfe9406d50734d0ae43f7dcf308ef08419220977a025e64fffbf4f295f85bf0"
+    bytes: 212731
+  - path: "other-normals/normal-085.f32.gz"
+    sha256: "9abcb4b4340c8f38f1c174015b8b06c15dad170e0d420db3f2ea4cbffc5ab071"
+    bytes: 212734
+  - path: "other-normals/normal-086.f32.gz"
+    sha256: "686bb0535eeb1c1935f7605c08e3d304d2091b50c8b8d4cf8cfc4331a0bf8e54"
+    bytes: 212628
+  - path: "other-normals/normal-087.f32.gz"
+    sha256: "efebf026500d03b633215cf7b4715ec9bf70c6b020cf7f1437cf479d63e97204"
+    bytes: 212704
+  - path: "other-normals/normal-088.f32.gz"
+    sha256: "1e7d979fe71fdc7e076154cc7323e9b30e32c2e90d61ca3b7b41f2a6b4c8afe6"
+    bytes: 212735
+  - path: "other-normals/normal-089.f32.gz"
+    sha256: "50ea3cacfcf59815cbf1bf001fb3b97ce15e7e5f1b2423c6865d0c1a869b01b8"
+    bytes: 212651
+  - path: "other-normals/normal-090.f32.gz"
+    sha256: "641d1c348e9aec3aa76ccf4e9194205d9d6c48d5415f0220a20a747b8fa87de6"
+    bytes: 212661
+  - path: "other-normals/normal-091.f32.gz"
+    sha256: "386f7e89f9540dd523ef55f31302efb2d212d46e5b0107960ea1c6cce80430a2"
+    bytes: 212590
+  - path: "other-normals/normal-092.f32.gz"
+    sha256: "4447ef885f87d0676ef283099c8dad2a9cb1e586680dace12827885a5be7193f"
+    bytes: 212660
+  - path: "other-normals/normal-093.f32.gz"
+    sha256: "b41e24dd98f1b5d9eec5049a712dc1ee86eace9a3d6bf8476dd16b835ea48a6a"
+    bytes: 212667
+  - path: "other-normals/normal-094.f32.gz"
+    sha256: "9c02c848cabb9a65ca4b2378518c43961f7400bdf179705107297a3372c7765c"
+    bytes: 212598
+  - path: "other-normals/normal-095.f32.gz"
+    sha256: "04c0b69b8aace0618a12a15b21d055164c33ac9c4ce62ae2ed26cddf5a9f7bff"
+    bytes: 212603
+  - path: "other-normals/normal-096.f32.gz"
+    sha256: "0a8e0e9c0ae4eda8b21323412de1458b85a3ab38f222411ec02dcb880b97be4c"
+    bytes: 212654
+  - path: "other-normals/normal-097.f32.gz"
+    sha256: "f31a763abdfd5b4eb8fc4d8fc3b98276786bee11baa32634e622170d4fbdcf25"
+    bytes: 212791
+  - path: "other-normals/normal-098.f32.gz"
+    sha256: "f4eb998d3fd53fa6a653cfae210934e509439c767fe4be354265b78988c5ac78"
+    bytes: 212678
+  - path: "other-normals/normal-099.f32.gz"
+    sha256: "c381379165e1b33acdda9b05a9e998488e372a0fde1f745c7112d278c08012e1"
+    bytes: 212703
+  - path: "other-normals/normal-100.f32.gz"
+    sha256: "ef9800711a53e9b17adbedb11698e1f3789b8f8e0840053d4313dfaa4e2cf53d"
+    bytes: 212777
+  - path: "other-normals/normal-101.f32.gz"
+    sha256: "99c0eda6cdfdd7dae7b1e2607bf4800ad5c973115eae121b2d46560b267cbdfb"
+    bytes: 212708
+  - path: "other-normals/normal-102.f32.gz"
+    sha256: "cb69b995a8849838316d9f0932cc218093a9877c4506148d106f784ffc63bb5d"
+    bytes: 212675
+  - path: "other-normals/normal-103.f32.gz"
+    sha256: "d6c0ff39c23b1bf1bea5d75c9578b20de4083e76c5be30a2785a4a665a7ad1ec"
+    bytes: 212746
+  - path: "other-normals/normal-104.f32.gz"
+    sha256: "6726b8c808f33d8f640848141509814b58ebc2464910cb491b895b299ad79683"
+    bytes: 212715
+  - path: "other-normals/normal-105.f32.gz"
+    sha256: "82d0c5b664d9e241e19ccf85bee74354fa77e480442f14133747acc5f602bc70"
+    bytes: 212755
+  - path: "other-normals/normal-106.f32.gz"
+    sha256: "bdeda46facee21804f3427358865201387c695518504f40e07717d6d45028d38"
+    bytes: 212669
+  - path: "other-normals/normal-107.f32.gz"
+    sha256: "c0aaa07f886cb5c64bb84c8dd32cdc3e01d5efac923b85374c935e3359bfc124"
+    bytes: 212738
+  - path: "other-normals/normal-108.f32.gz"
+    sha256: "1c9155fcd03444ae007758bcbe25b227e6a7e448c770f03928cc1384759ac102"
+    bytes: 212711
+  - path: "other-normals/normal-109.f32.gz"
+    sha256: "9f8c4639c7c70c0f0b1a170bb328d9ac80d10f43412eee48f3a3ba26b21150a5"
+    bytes: 212655
+  - path: "other-normals/normal-110.f32.gz"
+    sha256: "0982fdbefe882bb17da0d915e42cdc19318b1080003b938932d537941c1b91d2"
+    bytes: 212731
+  - path: "other-normals/normal-111.f32.gz"
+    sha256: "43faf8c1d4a8662027d0ab1eacda7d48afc8110f6d39386ef43787207099afb6"
+    bytes: 212720
+  - path: "other-normals/normal-112.f32.gz"
+    sha256: "d77762a1af727f404a73476f1fe0fc1724ef41f2931ddcc313cf9d7c0a51b17e"
+    bytes: 212781
+  - path: "other-normals/normal-113.f32.gz"
+    sha256: "1b96f2203ccdbb1846d6e749a4652bda56625a0f13683b293ebd91e9167c53eb"
+    bytes: 212757
+  - path: "other-normals/normal-114.f32.gz"
+    sha256: "04b8df7332747003e205dfd81582ce2f92573229a07a4a4793cac4051ef35253"
+    bytes: 212790
+  - path: "other-normals/normal-115.f32.gz"
+    sha256: "d6a48b344c2f9417e69f5205b1bd955cadf86502ac8d3f188c33c12b6b4f4d50"
+    bytes: 212760
+  - path: "other-normals/normal-116.f32.gz"
+    sha256: "441f399538921b842f3766b0591732753832ec6b2bc797f36c9179ca729d9b68"
+    bytes: 212748
+  - path: "other-normals/normal-117.f32.gz"
+    sha256: "97af4ecb9a0d3a2b9a7ce2c9925c8709b834533bde0662b2af8f0d3da9632d34"
+    bytes: 212749
+  - path: "other-normals/normal-118.f32.gz"
+    sha256: "429e9abfbf0a1a0affd252af42c7ce6ee8c0dfebb3a2e5853a9027bb552648da"
+    bytes: 212835
+  - path: "other-normals/normal-119.f32.gz"
+    sha256: "7a752f850ebbe9d67193ce68b3a4a87a54fbed4036c511e436df9f4e39ac7627"
+    bytes: 212785
+  bodyManifestSha256: "a1f99b7fba255f17ccb0d1850a458f35a67b4e14a2176c97915d701457c6f4f3"
+  triangleManifestSha256: "90d35f695fe6a212ac61ed4c7393b39414d5900b9d5c999c7557d1962b068874"
+  normalMapSha256: "a43ab9f7b5994918ddcfebef893544c912c087e76b7dd592d4de83b5814ba415"
+  normalFrameSha256:
+  - "8eea2b91e32f8288b8d59a4b92f69d9a649cbb1ae9b9116fa7c3e4c4b7c5e7f1"
+  - "0ee2d1c01fd8b3081c593e2d2dd6a34b4638ba5a9d70b6f96fe776ac4aae020d"
+  - "2d4593fe6627a4f40ab43dc76d248643bed0a0cbf5f07ac6dc226a5da94d1cf8"
+  - "041415beda27b24ac23b5dc089a058e93ac36146fae111214985b45bcd17e1cf"
+  - "152ecfdc95b442e00ec3802416751e3d605091c50abecd90144928007bfafa8f"
+  - "cb78c5b8f06ffc07d78563da5b470a26989e392a48e87c30f05f6e8c5e8391ad"
+  - "f4ff36d77c219248879f5095c79b6aa429f308be89ad57128f4598a40f07ad25"
+  - "7ba9058afe6392584055b911a669e281a13ed37ac13d896bb272a1e7aa79fad6"
+  - "5a04488efa099a270ca1d41125971b1b00175fb3332d568e1bacc4cdf82d6406"
+  - "4f103a6d59013b94e5cbf6120fa4cc5d90139126960961caa170b7faae7db266"
+  - "561386b5197a2711fc8c445f07e8c7ecdba57a49fd44c06d29fb8c0cf0601372"
+  - "e023f4bde638547c6956dd8f0b505d72b73c032fa80c0e8743959cf40b014a01"
+  - "d142e026702311ab8d1091f147cbb2332fb6587403128e7984df7c817f97f65f"
+  - "35f716a352c082b98d6405cc4df9155c264fcdde31c798c2373757732f8ad59a"
+  - "29999c931275d9cbef9d610f544a311e546076caac23ca9b90ac2f2a9dd0e9ac"
+  - "ee037cb0a12f425b9627ff71ea41973b8d419f1b5302288e7b3b89fb3c104c82"
+  - "3120632be6b34448c587891c64d9dfc670a019277b3db9e008fc524d877c1938"
+  - "db56c4b3a81311d952a10cd43ff6e7012b66693ee3801111d238eebfedff42b7"
+  - "fd0e0952018832ccd65e02f21374a637e4970c53093baef5ece09cfb099dd18a"
+  - "e7ec226ad88983d65c260b7546f94dd938132b3582888fe5129ada7fcbac9661"
+  - "f59f3ea806b87f72dfee620e915be8d44804791a94aed00d86dd389c6b369634"
+  - "e9c2aaebb7c762508346b60eeb0d757402d3e772ae211eb3b1623f9293adc1d9"
+  - "360eb0ffc1331e5bc4268296e348d6b20e6fa89b14980f5a3a79d6e24ddd08b7"
+  - "ab20b18fc71f29e3fd7343009cc5278aab89a49287154ffa6db747058091eb2b"
+  - "7587e4f0909ba8ea7347408c52b872c8c52f0f6dacd851173c630de4042114bb"
+  - "2bfba83f348a1639a8bf4501896dc94610c6e0f9b4169ecab32cfd5e9b71b1ac"
+  - "5f38c14d63a9e8f182cbf70de452b2f6a95dc8a793f66aceae745014767bec09"
+  - "b0f7f2567625512e10b8534285483a74d683fecb28bbe09c239b5f25b5e94205"
+  - "2120f410b22daa690940cfcf79ca0a808ee09b8bde9e1d65dc64bc1231e8f6a7"
+  - "475e699350e05a70d291965231ff07a81afb915b76636e0466bf8bbd2e95e76b"
+  - "89852cbfb448e557c2d97ba14b45c8e9e8150cfaed03ed64a1a4dc60b42b074c"
+  - "7bb3f9380f1cca6afb80be068d02ddb403f0b602960693b58cd272f5317574b6"
+  - "22b8d7675ad4c69aa95537ff14f6ba438eef6709868ad6971b743b54bc2114a9"
+  - "200823f3fb0a538122197388f9150259809b0b12cc91dd00ff0984894c29dbbf"
+  - "a66f207037124c4ddebd2539c2dbd630cfb8c88dc0f56acaa2068442b817f106"
+  - "fab559d928c3fc43a19f91a05a9ac149ed1291cd6038ce63803092273ed7d2bc"
+  - "622c52fc8230e5d07907b4b35b4d2553f75a23dfdd31358f8e9337d4c2e5eebd"
+  - "92ed24e1928392caf737b36e1160300fca6e614b84c7ac2d36e3a67416efdc06"
+  - "13584fde4451e3925abf0e3aa8fa90963dcea93ab2f5501af55ec25285e3309a"
+  - "8a11f638520c1966f885023a329911b645f38d33f36d0da5c5eabafdf9eced27"
+  - "427e07b9c426ea8cdeadbf88dcbcd764c092b6e9db92c82ec37f58b3f3525920"
+  - "cf0e187c696002c8c09b729b3728f97ce194f16ffd558b6370245c28ea6ccdae"
+  - "72168c8ef2161ba31e79c13bfa08de5939ffc8adfbaeaf96480a6b2ad2421b32"
+  - "814a11e46f69c563d0d235171cf20eec710d28a6a968a6a893d59dd830c97a84"
+  - "4c6c3f99f6c845f6117e691214514a1ed488f5c04fd8002d963d468bd5c42247"
+  - "8dc8e62eaf7e7de23848936973c9d97e1395d06e208b41d8cccf7bf2e3fa29a0"
+  - "95274ece4e68e60526478f0e1d8e15fc7118cf44622672068e3337bbb55026cf"
+  - "741d5ea035a494a5413f89c582eba6419fe64b360ace3ce99e031deddd35f6fd"
+  - "fd4bb95f53be9f910b9ecbcf2725cbe07b2aa1959351e0f877efa45b47eb2a29"
+  - "5df6df4cd70f5a889689dd7c13da036105711a80bd78db418e1c8c5eb34ffc55"
+  - "812b232b34fbcba5b82e8190d428e6e6ca1e359d6e26c96bb3db7f7f0c9381e6"
+  - "77cf078617f08b6b867a5eb919c9137756f2153d3169552a79124a95ab7863b3"
+  - "119ea4ba0131701a34073806f5f9b90e9e4d28474962b0f0ddd8c05b337950a5"
+  - "9d415b0223b2ebd4e9da5284cca7689823e49e1100d70820df037c9fcc0f833b"
+  - "df2a4da652be2a8435d741054ab88a70552b6910583365feb3a75b22b7f64cd1"
+  - "bf436a988017f42540543e7d092eb1ada52852b1dc766638d85e4b5a3b07d107"
+  - "9a5be09cd32c9fb70dc39d2d0f754f376673dca0a840fb52708b73210cbd05c3"
+  - "63f2534e0de694a070d4bd92b0215843504116b5014ec07f3723e84fe37d680d"
+  - "88eb2701a1c5c2cfead242b951fb200b3874ff491e8fe8f796f212d61bf9fb67"
+  - "8ed1c3bf92745de038dee48fcded2e38c0b2dde8b3fd7574bbcc123486d2d9ed"
+  - "9f66b234df9dbba772524e791df954064ee9065fdb6e6c8bec8b4473b3c0c75c"
+  - "ec0534697d2b2697c404944f172d845da3e67af396f0a2983de4750057c9168e"
+  - "20448ba09ce177d5bc986ec136192f587e255e4a648a6902612205619670c9d6"
+  - "a9f87504eb23014376beaec7bbdfb14d0468039c2154d15b2c3ae83232224a07"
+  - "f22f96db018f6e1e30ccae814c9117d364fac56246e0ee04a7d21088d6bf920b"
+  - "cfe75f8e0224e2286dd3564acebc30f5ae8c0bf0ca0e8832c33092eb4e90be6f"
+  - "3b0044bbb413ebcee3ab35eb2d9fd5f38df541c3d38dd7de3822f1a7aba74f55"
+  - "7d5a4a272c50f4ebe5a3f4984ea0fa614a1204637052ea83bddc5cd9a7c402db"
+  - "0202cca93d879d451e1b1a6c3086bff12b3cdeabce5b20d62519109adc364b18"
+  - "13e63bc00e8184cf564f5bb06282adb5c9603259b6ed3bd6155e6d3140c5d3ba"
+  - "38ef0feb4700900506285054ccd27232c9e110cb5a0901e4d5db7297f5514395"
+  - "2c127e2245fc51f64a665f05c1f0e42051ee3e4792b5adcb861226825c80d034"
+  - "513ca82e2765c5ce94196bc358a3b85f6c78014c984ea4f5ab27581042919344"
+  - "30de6aee49e383e25ec19182359f317474c2d63b6ba0f3bc6a454b1cd9caaaf2"
+  - "b5e3835492b9d2a7122af850c8b2a456b7d296ed734f8807c8d51afb76c05079"
+  - "a5895349ccf5864598503bb3ea156b0493dfeac77e374a69551a64c8fa39215b"
+  - "c42544a6432562654112f560e07d2d0ef84fef5fdf47f85e6ae1b81b35f7f7c2"
+  - "4b2730e92f079e8afb3158c93cb9c7820d301368ca9b394de9d6f5f9f414977a"
+  - "7726bf451f49fbc45c197a6cf16677c763af00afdc7306d5c2bd3c28c856543f"
+  - "c819a161da14395c845f71eab45f39b409fb3f0e90264784f3b595e549d6fde7"
+  - "e45b7f8928e8fd527de28fa7ed950924bad24a398395464b7d80fcd50daf9a74"
+  - "41adcfd5271b07f9cd0ade379c30095e9548ec763507687b05ea3957dbf442e4"
+  - "2e345fa77fb0673a4c877a73046e9c528e2db2f733d1f1f2807cc1ea2c7211bd"
+  - "4091dc9cbef67a7eb21c5c1cc2e9df83b50a829cd6bacfb53cca85f378892b1e"
+  - "40a45eddac6c3b1cda027d556318fa874e3a30951067a34be848bd297ff9bb96"
+  - "44246f5856864596513a6cd8ef53943669cbea5687fd55877f7e815cec9900c9"
+  - "9f9e57532136f390e1e30ed65b00e32d9f91c1d5b9b4bacf82877b048611d70c"
+  - "e80dc5d29d8ee59bd6c1d59964082d6c20e2da36acc41d3312bc256a43dc81b5"
+  - "de9f227dcac6ebc95752e562694c5e07c2476b979664ca445e00e0779b6f8326"
+  - "7f2986d4584c4f05389d5bf1f6cd256cdefd5f3f16dbf97ce7d4cb759ab07b4a"
+  - "0cba1461a8495c98293de8018561c81e380fc3c371b7aba4503856dfec23d042"
+  - "d661661349321d4965caa53c8c5f4a5a987356314d4db245109b91a1b00610c7"
+  - "540b86f9fd8ded5e6f5ae33dd958f5ecd33dbd6f6723e0fa583f2215af947936"
+  - "fb3ba40940a4a9bb3c68a07ba1d1a869d5004e996e469bb6526b4a1705e7358d"
+  - "d5e754ef35a1a10e18d3f0f750c6d0ee8c13acc36ab9da398587952702149da7"
+  - "7b248db213dbc73bc216139f89978058c71c9406ed7cf82192d4221e464d6647"
+  - "fff3a4b4b77674d245b9efc312595d94865ee6c3d5a4319df9eb7b6549623787"
+  - "1181e0180b3bdc3d314a36f4fedda948e32534734b3c3c5aecb0cf7d7210c301"
+  - "fc1a5455df8fb7358951455e337291f87ff5676fb3e3892d42670dd4b32e7ece"
+  - "726bc237ba34b2755bb26d9465cfb316f87d265b8f2bf24a220a3ec19ce28935"
+  - "ec847ae3de49260908713e5d4f3c3dc4c4d3adf275ede461d36dfd390da86c2b"
+  - "05c543b4cce55a7a09869c8892dbe21549e1a0b5765c94a32798aa390a50268d"
+  - "62e5616ca2748a495b51f91cea28ad2d7d52d68e78388f86c75d5861f22f41fc"
+  - "d47b2cb5f169478f3fb917c6062541a870484d51b850c699acd3c1c3314212ca"
+  - "69058841c8017a1aa40b26a51c21aefbf6556d25d426cc2905202f1fe0eac3e3"
+  - "6903a4df2a42edbb7eea35f5cd22bb1c066ec28bd60352643116cf0412dadd33"
+  - "c251d3f61588df363f2e85e4f3fd1ea9f21389f5f999f0ca09ffda0826d0e8bb"
+  - "33b22adaa8e394195034f808425d9b9aff77b51d047a1071d28f4734a0715f57"
+  - "731da22185d0ba7322475f2d61a4e96ec723518e87eb959d46bf264d6a741d72"
+  - "85fa19d1e63a7da71fcee863f2b0aed3767543a443e8ebdd74bed992f4654b28"
+  - "bab7e9cde79708e19584c1704c68aac25475540a56d9eb2e0436291190e17132"
+  - "ffb628e301042e08b25897e64cf1e6292524d09cc9b1fb4076ed809af8a5749a"
+  - "7d4bfa20ae7d44aaa2686b24d63c77e18e5b41ea6b50f07019387b25c1a18c31"
+  - "0bcb485c9087e7ae501d693b4acc1e909f6914fa4a8d580b6d49ceb292631b43"
+  - "3a9bdc77575b902c388e176307e1e7619e36c67a518c20257bc5e5c7af166e34"
+  - "bb3612c871ddea259381a728bb6ceb2391810b7ea3181c567edc37f85bf7c65f"
+  - "5ba2d07ecad53bfc610ee218f80b507e2d8af3d72628bedd15ab944e558fe0f3"
+  - "e9a6a3aedba96baaf1bdd5926d7c138166e391f1a125ad695a9cf8b33205311d"
+  - "6fe6fed5e238d01b5d70329a39947868de24a50222af5a3759ae4aa124e20c1d"
+  - "89ee74d4817b1e1661609e565930c65b460763a1edd11a54f8b64a3792f545e1"
+  normalVectorCount: 66823
+  otherNormalMapSha256: "b312b409235f738500cbab65fc081db4e1bc2bbbbfcfde0a76127a2721c1c3a8"
+  otherNormalFrameSha256:
+  - "b792f59e44e72a8a277e0f4e4f64874bf7ed24b715ac0793d541848de694c8a2"
+  - "7a752f850ebbe9d67193ce68b3a4a87a54fbed4036c511e436df9f4e39ac7627"
+  - "429e9abfbf0a1a0affd252af42c7ce6ee8c0dfebb3a2e5853a9027bb552648da"
+  - "97af4ecb9a0d3a2b9a7ce2c9925c8709b834533bde0662b2af8f0d3da9632d34"
+  - "441f399538921b842f3766b0591732753832ec6b2bc797f36c9179ca729d9b68"
+  - "d6a48b344c2f9417e69f5205b1bd955cadf86502ac8d3f188c33c12b6b4f4d50"
+  - "04b8df7332747003e205dfd81582ce2f92573229a07a4a4793cac4051ef35253"
+  - "1b96f2203ccdbb1846d6e749a4652bda56625a0f13683b293ebd91e9167c53eb"
+  - "d77762a1af727f404a73476f1fe0fc1724ef41f2931ddcc313cf9d7c0a51b17e"
+  - "43faf8c1d4a8662027d0ab1eacda7d48afc8110f6d39386ef43787207099afb6"
+  - "0982fdbefe882bb17da0d915e42cdc19318b1080003b938932d537941c1b91d2"
+  - "9f8c4639c7c70c0f0b1a170bb328d9ac80d10f43412eee48f3a3ba26b21150a5"
+  - "1c9155fcd03444ae007758bcbe25b227e6a7e448c770f03928cc1384759ac102"
+  - "4eba439b9ad0be7849a92b9e527f0914fd7354a9b291d4d8d43bfdf9728ddb5b"
+  - "9aba03beedcd38d7b3e81e30684aa28e14884fef5179e7bd08102149b178a726"
+  - "61fbdfc152e1d0e225a29195200507697d23f4550345ee63b3c035a878d05188"
+  - "2ac627ac5e81c9cc00b619f9817259128573469ac5a849c733c17e65145e35b0"
+  - "629cf8685eff17ec051432e93e8549a15dae5cbf9617e931d8861af298907665"
+  - "dd55abd483c1684e77b340a5f674d8d6b33982ad5e738f680a8278e7e6933c58"
+  - "ba0f03fc947b8dd62534838295977c2df9606a95d16bf8861472d3881df2f162"
+  - "67d6191ef1e7c8a1d9295c994254f0b74ecacded1017303a29f2faf535a10661"
+  - "4cfeda3c917bb9ed53e80e37363298c5d4f241975084ac1eb3c325664ad87240"
+  - "c4b48f5e9f16bdc16a0df4b3940f44edcaf7a34a1e8b5561321853365cc3d5a6"
+  - "4e48f1af2ed8262e04e84df628374a9812548df2d6c69e5c867bd88337543273"
+  - "bf1ec053609ea8697dce72508416c03306ae6a4e3ab73bb85dcbcde8a5716eda"
+  - "cd2589dc097014c8cf4d1d94000e640a90d453b19ba04ccfecef07cc4012565e"
+  - "1d7fbab2a1f6901d6ff4eb2be4b3aa8ab3b0979b3c524dc9922104849b1890e3"
+  - "771d98abf446ce752ffab5ed58051f2a5a4c5767ae715803a49b55cde85e873f"
+  - "b8f3277e59313938d9b99333ab8761fbcc8f62a785dcac40b45beaca9b6d24e8"
+  - "84e4e3c0cfef9ee15e9b7a37c7621e6e5c6c38657491ed81010245069eff698d"
+  - "a5b8c097d54a44067c5023171487a4079a174d31859de2e2f48c6f8364b9135c"
+  - "ecfc715bdd35dcd94bfbcb87e2a674c5267d311a00f954776bfd92484392af61"
+  - "59b2de2a029c02e65c14a6bdefbd3a485bb6ac8b2edca289127e64b4685816a9"
+  - "26187b1fcf062ff58a203a61d6a63e1cf95a52d947dca2e09ec880af649578ed"
+  - "de1ad3636ae11fe3651a238dbaacd564132083ae0e48f5a227918008c83de067"
+  - "a63239824681911fc879e711eecb7104fa35383e914b3e7c74d1be10ebaffba2"
+  - "06b8e4581e8cfaaa4c0e1fe72a7e570933f99ed39f66600fa6450ec6f2de452c"
+  - "ce61784161a47f6e416804cfefde8f4d951764b53642bd81863d124ef6659abe"
+  - "fe5ad5d6c7d50580170b1984ba1c30295de6bff8dde439d548d0988f049db3f8"
+  - "6a987af55c1b74d7c1fd1352b0d33acc28804ee45e4e5fb0a256405c231d776b"
+  - "12b4e4a1632c717fe16f945ab12731f2961b199a0a502fa5bbb70bff87be5fa7"
+  - "5b3d3a8fd8c696fa9adebdb1bfda5830a6e0ec3328685c7f2c5fd33fce209f9a"
+  - "79cd8a3d63b2744dd0b9ac09f8c733754640e61a5a84c3c1417173d6c62743f2"
+  - "f9182dd5c8c3d23a4d6c475b7fc58745591e9941b0198e2153048aaec167c694"
+  - "be0941fd60f40cc481fdf27d3355b19930d8fb2cfe4ab6483955087dac7e9481"
+  - "5f41cfce0e6a25f86c1a22cd08fa0b6888a599a8b78a5afe0421697fe8588fe1"
+  - "7185c567c80b37d63478bfbbc5c5a82712deb6bdbc80b372de3827709569fdda"
+  - "539fcc9fef92fd24f01585470bf4d7f834dd5faffe26c00ff9d57c78e51ae537"
+  - "3715e104c647fab9aaec87fddc46f0b3a01a285c2b970248984d6e4f0e9b2e4f"
+  - "d27df7e8d3605bce8029ad3e8d1316b2eb736c9b00935a406f7dfe17a4b554ec"
+  - "73b71386799ca20a8419554dfa920539ea32acd0f949657875f92b999780022e"
+  - "91c3342bd88f7975ada6943ddf6fc0e2ebb57c4bfc03023eb55160c7e7225674"
+  - "2e3f90e7c5070e59aad86bd5c338a8110deebbbad70b3f4f42686bda7b2e1aa3"
+  - "e434eef0a2c833157578691c84722582964695a423a934c198468c4321cc26ad"
+  - "f4f868b6bb4053b4c470544d62c229bf6c6673b3e6873a90ea9f3d20901ac6ba"
+  - "c6b2d46d9d40c0cd7f67d20e9020440f6e578a5ef17e851c72a5f0db9c5796b3"
+  - "fb3085f03f0557757bacb186da9c79d8c7ed1a36022e0933fd18184fd3875db3"
+  - "cb34d45162f0cdc2f8daa4254cb479d3f547d55a9cf9a25c5b30747771c7eebc"
+  - "e1cd6d02276342fd4eedf013cb3cb739b984b2ca1287de54a518e80639f7a97d"
+  - "c0ec65d2f3f808dcb659c1dcabff6b4d13c841e16e99ad11ce96c43b7511ec27"
+  - "e7faeba5a24d0b36ec358e813db823908bcbbbf87e710273f0b6283df4b12fec"
+  - "f442b5631eb9aca7ba83598698e442103bc7158dd26e2defa29c0e65119ac3db"
+  - "5ade8f059c650ec4dbf05236b5880e04a793dbb58153d60925b4d67ec2a126e9"
+  - "6dcf002849ea51eb8249c1085ea6c98c477dc0717496e8a788cd0e5997e8b73d"
+  - "22ddec8d0c558d7dfe50ded77d23070b3dda8dd3b49fa14af470f4854f5321de"
+  - "849bca88ab0feb6ff954a299e74bfcdf553131c027dc2a043796f548fad592f6"
+  - "cfdd599d816e3d31d275ba146658df7574459842e4119ec5a71fde53b9cf8ed2"
+  - "d420aeffc0ee9791cf84d4e26a53e7b8065255014ded6bb035b1a87934bb8a90"
+  - "69e228f40c8f3d319cc3890e964906e5d57498d7c3dab10f0a25099e4e642124"
+  - "2d2cd726f030336683b327ded9dc653be60ffe5f2701451b98a7b928e6a6de40"
+  - "8750aaf9ec29eddeed3a25101c458fd55f5588dc1ef591e93736d930d4ddcaec"
+  - "61502b945c1af9b4c397d3dbeff89a92961a85a542eb4199dd6fa0e8744f3af7"
+  - "0861e05f08ba7aec4689fb64304651776c42a36fe240b9669e2bffe2078ebd10"
+  - "8c6fd7821d1553e18829db6c03743b293e94a6941c7116b3bb31567dd88add12"
+  - "7291c2bf4c23981f378d6bfb472045c76165495923012d07be46834989e2fdff"
+  - "c88d07af8dd0cd5a7b04c5b9dd7cf5f873f85aa001d624632092a2cc42c64b35"
+  - "e425897f9ceea4c4cc7724cda4f24a4f73a2e9646f2c2a3a94accd042179e2fa"
+  - "ea6e0a2ce011b56f399e739dc58eb43fcb48c1d46ee69e202ec27d077ec43977"
+  - "8e1d28513063697114dac8879c62a9789052c45ba593b3a503029a5d7bb5262a"
+  - "003f260613ed6f8926f98b75a93adb262e2dfc111efeec32c9d9038016c2993e"
+  - "dceaf0caae32376d8f1fb40dfe895ca7b1760f9208767233101976ca5044eeb5"
+  - "1c6ffe46b5d5e463743e48179c1ee578051c4bcd2f05ae0e362dfd9c0b6fd6ed"
+  - "24a0c0fd7109c597419ef590e5a202862cadcb46fb608def39939cdaea0ab7a6"
+  - "48cbca177b667c16f64760adf6e2d24b8b14c37b6cb4efe470b35cdd40d10217"
+  - "2cfe9406d50734d0ae43f7dcf308ef08419220977a025e64fffbf4f295f85bf0"
+  - "9abcb4b4340c8f38f1c174015b8b06c15dad170e0d420db3f2ea4cbffc5ab071"
+  - "686bb0535eeb1c1935f7605c08e3d304d2091b50c8b8d4cf8cfc4331a0bf8e54"
+  - "efebf026500d03b633215cf7b4715ec9bf70c6b020cf7f1437cf479d63e97204"
+  - "1e7d979fe71fdc7e076154cc7323e9b30e32c2e90d61ca3b7b41f2a6b4c8afe6"
+  - "50ea3cacfcf59815cbf1bf001fb3b97ce15e7e5f1b2423c6865d0c1a869b01b8"
+  - "641d1c348e9aec3aa76ccf4e9194205d9d6c48d5415f0220a20a747b8fa87de6"
+  - "386f7e89f9540dd523ef55f31302efb2d212d46e5b0107960ea1c6cce80430a2"
+  - "4447ef885f87d0676ef283099c8dad2a9cb1e586680dace12827885a5be7193f"
+  - "b41e24dd98f1b5d9eec5049a712dc1ee86eace9a3d6bf8476dd16b835ea48a6a"
+  - "9c02c848cabb9a65ca4b2378518c43961f7400bdf179705107297a3372c7765c"
+  - "04c0b69b8aace0618a12a15b21d055164c33ac9c4ce62ae2ed26cddf5a9f7bff"
+  - "0a8e0e9c0ae4eda8b21323412de1458b85a3ab38f222411ec02dcb880b97be4c"
+  - "f31a763abdfd5b4eb8fc4d8fc3b98276786bee11baa32634e622170d4fbdcf25"
+  - "f4eb998d3fd53fa6a653cfae210934e509439c767fe4be354265b78988c5ac78"
+  - "c381379165e1b33acdda9b05a9e998488e372a0fde1f745c7112d278c08012e1"
+  - "ef9800711a53e9b17adbedb11698e1f3789b8f8e0840053d4313dfaa4e2cf53d"
+  - "99c0eda6cdfdd7dae7b1e2607bf4800ad5c973115eae121b2d46560b267cbdfb"
+  - "cb69b995a8849838316d9f0932cc218093a9877c4506148d106f784ffc63bb5d"
+  - "d6c0ff39c23b1bf1bea5d75c9578b20de4083e76c5be30a2785a4a665a7ad1ec"
+  - "6726b8c808f33d8f640848141509814b58ebc2464910cb491b895b299ad79683"
+  - "82d0c5b664d9e241e19ccf85bee74354fa77e480442f14133747acc5f602bc70"
+  - "bdeda46facee21804f3427358865201387c695518504f40e07717d6d45028d38"
+  - "c0aaa07f886cb5c64bb84c8dd32cdc3e01d5efac923b85374c935e3359bfc124"
+  - "1c9155fcd03444ae007758bcbe25b227e6a7e448c770f03928cc1384759ac102"
+  - "9f8c4639c7c70c0f0b1a170bb328d9ac80d10f43412eee48f3a3ba26b21150a5"
+  - "0982fdbefe882bb17da0d915e42cdc19318b1080003b938932d537941c1b91d2"
+  - "43faf8c1d4a8662027d0ab1eacda7d48afc8110f6d39386ef43787207099afb6"
+  - "d77762a1af727f404a73476f1fe0fc1724ef41f2931ddcc313cf9d7c0a51b17e"
+  - "1b96f2203ccdbb1846d6e749a4652bda56625a0f13683b293ebd91e9167c53eb"
+  - "04b8df7332747003e205dfd81582ce2f92573229a07a4a4793cac4051ef35253"
+  - "d6a48b344c2f9417e69f5205b1bd955cadf86502ac8d3f188c33c12b6b4f4d50"
+  - "441f399538921b842f3766b0591732753832ec6b2bc797f36c9179ca729d9b68"
+  - "97af4ecb9a0d3a2b9a7ce2c9925c8709b834533bde0662b2af8f0d3da9632d34"
+  - "429e9abfbf0a1a0affd252af42c7ce6ee8c0dfebb3a2e5853a9027bb552648da"
+  - "7a752f850ebbe9d67193ce68b3a4a87a54fbed4036c511e436df9f4e39ac7627"
+  otherNormalVectorCount: 47073
+  headBone: 24
+  hairRestInUnityStage:
+    e00: 0.9929070871537263
+    e01: 0.11889279969261712
+    e02: 1.952866081319927e-08
+    e03: 0.0003567557053157583
+    e10: -3.56041523611641e-08
+    e11: 1.9180083508311677e-07
+    e12: 0.9999999659347815
+    e13: 0.9460000227079234
+    e20: 0.11889269719924007
+    e21: -0.9929071593807542
+    e22: 1.5262000202908458e-07
+    e23: -0.002978676590620729
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  capturedBodyMeshWorld:
+    e00: 1.0000001192092896
+    e01: 1.4551915228366852e-10
+    e02: -2.5111690504786566e-08
+    e03: 8.602364687249064e-08
+    e10: -3.783490187814209e-10
+    e11: 1.0000001192092896
+    e12: 4.392188301949318e-08
+    e13: -1.1757945728163577e-08
+    e20: 1.7706101473891067e-08
+    e21: -4.372583006784225e-08
+    e22: 1.0000001192092896
+    e23: 4.3108698832838854e-08
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  otherCapturedMeshWorld:
+  - e00: 1.0000001192092896
+    e01: 1.4551915228366852e-10
+    e02: -2.5111690504786566e-08
+    e03: 8.602364687249064e-08
+    e10: -3.783490187814209e-10
+    e11: 1.0000001192092896
+    e12: 4.392188301949318e-08
+    e13: -1.1757945728163577e-08
+    e20: 1.7706101473891067e-08
+    e21: -4.372583006784225e-08
+    e22: 1.0000001192092896
+    e23: 4.3108698832838854e-08
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0000001192092896
+    e01: 1.4551915228366852e-10
+    e02: -2.5111690504786566e-08
+    e03: 8.602364687249064e-08
+    e10: -3.783490187814209e-10
+    e11: 1.0000001192092896
+    e12: 4.392188301949318e-08
+    e13: -1.1757945728163577e-08
+    e20: 1.7706101473891067e-08
+    e21: -4.372583006784225e-08
+    e22: 1.0000001192092896
+    e23: 4.3108698832838854e-08
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  - e00: 1.0
+    e01: 0.0
+    e02: 0.0
+    e03: 0.0
+    e10: 0.0
+    e11: 1.0
+    e12: 4.371138828673793e-08
+    e13: 0.0
+    e20: 0.0
+    e21: -4.371138828673793e-08
+    e22: 1.0
+    e23: 0.0
+    e30: 0.0
+    e31: 0.0
+    e32: 0.0
+    e33: 1.0
+  fullLoopBounds:
+    m_Center: {x: 0.015747629349588496, y: 0.5271955096688925, z: 0.022570751359948543}
+    m_Extent: {x: 0.18631906566450257, y: 0.537195584116597, z: 0.16611308274664435}
+  framingBounds:
+    m_Center: {x: 0.015747629349588496, y: 0.5271955096688925, z: 0.022570751359948543}
+    m_Extent: {x: 0.17631906566450256, y: 0.527195584116597, z: 0.15611308274664434}
+  viewDirection: {x: 0, y: 0, z: 1}
+  bodyMaterials:
+  - slots:
+    - {fileID: 2100000, guid: f6440ddf7fec5a0419c16a9c737841fc, type: 2}
+    - {fileID: 2100000, guid: 8e50e33ed3e80bb4c95b2c6d9b772fbb, type: 2}
+    - {fileID: 2100000, guid: 29ebc3790ebb5c14489273c1b9369a2c, type: 2}
+    - {fileID: 2100000, guid: 0a4835fe44d7a8548b7d3bb66397f819, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: 3d6f337950ca65244969eb3438b1f5af, type: 2}
+    - {fileID: 2100000, guid: 8e50e33ed3e80bb4c95b2c6d9b772fbb, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: 3d6f337950ca65244969eb3438b1f5af, type: 2}
+    - {fileID: 2100000, guid: 8e50e33ed3e80bb4c95b2c6d9b772fbb, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: 022bb980ef752d04bb3cbac2ed4a191b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: 4bb7bd221762e1b41baa45569bf2fc1b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: c442a61f681fde24ca45c680a9e52e53, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: c442a61f681fde24ca45c680a9e52e53, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  - slots:
+    - {fileID: 2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2}
+  canonicalHair: {fileID: 4300000, guid: fdaae2cade8ca534a9f2667c6ff2b6da, type: 2}
+  hairMaterials:
+  - {fileID: 2100000, guid: 75971a0599738b94d8a69e681a85dc0f, type: 2}
+  bodyShader: {fileID: 4800000, guid: 417bde0584bf5ce88ce80782ec903752, type: 3}
+  hairShader: {fileID: 4800000, guid: 42f58a7ffbd657768ab30e749c87aee2, type: 3}
+  diagnosticShader: {fileID: 4800000, guid: bb824df2f4f54a8a9bf7d1dd4c20ec98, type: 3}

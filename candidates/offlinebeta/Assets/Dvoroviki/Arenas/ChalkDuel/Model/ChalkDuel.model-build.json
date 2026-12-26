@@ -1,0 +1,600 @@
+{
+  "schema_version": 2,
+  "state": "materialized",
+  "archive_sha256": null,
+  "source_mode": "git_checkout",
+  "revision": "b16167a7a1ec03cb40ce290734bc8ecafc2ff141",
+  "repository_tree": "782bbef6586f0dbba1a940486c73b31469ee7fb7",
+  "model_tree": "cdf1e04331362e327c776a9a946c4d425d358ff4",
+  "input_roots": [
+    "domain/ChalkDuel",
+    "domain/global.json",
+    "domain/NuGet.Config",
+    "build-scripts/build-smoke.ps1",
+    "build-scripts/prepare-chalk-duel-model.ps1",
+    "build-scripts/chalk-duel",
+    "client/Assets/Dvoroviki/Arenas/ChalkDuel",
+    "client/Packages",
+    "client/ProjectSettings",
+    "toolchain-lock.json"
+  ],
+  "input_count": 112,
+  "inputs": [
+    {
+      "path": "build-scripts/build-smoke.ps1",
+      "git_blob": "5a1c5794a9dede75e2266a0bad3bec7c0014ec1a",
+      "sha256": "5ed3f963613a93d6a4fac2abc94ed09e2f84e75afc19b64a793a15a5535aa706"
+    },
+    {
+      "path": "build-scripts/chalk-duel/ChalkDuelBuildTools.psm1",
+      "git_blob": "ca663465e3217950813d6bdb92abb44e273ea883",
+      "sha256": "473d5f7db8f5e0f9dbddccfa6a075b5b9e4a843aa0d39cb5cd8e68842cb486ee"
+    },
+    {
+      "path": "build-scripts/chalk-duel/ChalkDuelSmokeTools.psm1",
+      "git_blob": "42542516900d4e70fafc8d4f2dfe3f00db2124c7",
+      "sha256": "d5393ebd0fdd80cd6fe70b2711830d1d664019b6f8506f1db0eefa4a9bdb1862"
+    },
+    {
+      "path": "build-scripts/chalk-duel/check-preparer-guards.ps1",
+      "git_blob": "b1bba32790f1a11edcb0845be7b05c0182dfadd5",
+      "sha256": "ba68f4d03eb1ef1d854499e0cc99865e7a6b2cc463816f70f78bc5598cbbf112"
+    },
+    {
+      "path": "build-scripts/chalk-duel/check-smoke-runner.ps1",
+      "git_blob": "6d21c4c75c6c704746f24166419d50ead89ccf7d",
+      "sha256": "12605ce710abbabae414e5ffb3055c2e7f8d5abf779704a5ea99a53b39f9ec8f"
+    },
+    {
+      "path": "build-scripts/chalk-duel/check-test-result-validator.ps1",
+      "git_blob": "97635307e4a33519cd388d2c8f16a625c1961df4",
+      "sha256": "c7a8226ebfb06c75d1ce8266f8647903efb9b24c457532f01b8a6c09eebc6ff8"
+    },
+    {
+      "path": "build-scripts/prepare-chalk-duel-model.ps1",
+      "git_blob": "737f547ef57c43db87d940f81812f6224c20c9f2",
+      "sha256": "41247c0972ec61d2428f0f638af86e9b5edf957454d55d749570b61280a5b2bc"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Dvoroviki.ChalkDuel.Client.asmdef",
+      "git_blob": "fa4c8255e01929c1f53021d476681397bb71140f",
+      "sha256": "ba156e58e2aa255e696aa1dc50f79df92cd796c121e42d1009d2ba7cb117c30d"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Dvoroviki.ChalkDuel.Client.asmdef.meta",
+      "git_blob": "323f738f89856719a60533c32e8e61ca7a538317",
+      "sha256": "272c0eb160744ba7f1f109ed531cdedade6da3a43315a90eb0f1d55559555e2d"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor.meta",
+      "git_blob": "d1d7ffa63efac6bf5beda0779385884cee1ef7af",
+      "sha256": "f272926581d80d871afae3f2e2687face7cd722f2e097b9e716cf6c2f90a7c67"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/ChalkDuelBuild.cs",
+      "git_blob": "cdea9bbf29ce11191c3b3699e15084de1647e3d2",
+      "sha256": "400275a0ff2bc115b8411bc65f2df4b547d7b4d28137a5724c5a44a4c4fbba0f"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/ChalkDuelBuild.cs.meta",
+      "git_blob": "41b7c0a2369882883aebaace564588a7dcbd6919",
+      "sha256": "8cd41962f2f3fd5fa9a9d40a0c869aaf49c698fea2dccc2c7a89870a2f3d2b05"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/ChalkDuelEvidenceCapture.cs",
+      "git_blob": "ee3f22e8c717ecc21c8186f806639bef629064f0",
+      "sha256": "8186d61a10ed662d1b61a08f64254aff53e6e94d975afd5253a87439a763d8c3"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/ChalkDuelEvidenceCapture.cs.meta",
+      "git_blob": "503da664ca495064aa261a00a2356d66ed4ac85e",
+      "sha256": "280803c2ded1e9aa4df58160a13051c18e5ad4e19a1b6f48158f967e0ac4dc61"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/ChalkDuelSceneBuilder.cs",
+      "git_blob": "9f068b2f18055955647ed68083dcb64466f40454",
+      "sha256": "95701e33378461794a9c84d8be08257df5b3d81cf3803202d56a1d73814a7d8d"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/ChalkDuelSceneBuilder.cs.meta",
+      "git_blob": "e742b39b3c081941a7648d06cdd64b6ca49d75db",
+      "sha256": "4e1ac917c13e2b14c8732d8ed83142bca149a69358398b5260be0a5d5ccb19d0"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Dvoroviki.ChalkDuel.Editor.asmdef",
+      "git_blob": "e50c8ffdad435508426dbe20bac5327fea756738",
+      "sha256": "53d6eb7574a5d3521209079fae46ed0e72aec9e9ef6f8619363aa4c125e6d940"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Dvoroviki.ChalkDuel.Editor.asmdef.meta",
+      "git_blob": "4305de2b4cc71a18bcd71d0cea13ca0e0a5ff06d",
+      "sha256": "381b6de14f3a29503c7d23dc93755f693617b02e8b9c5ac5db2db445b762045a"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Tests.meta",
+      "git_blob": "ea1acfb450cb19cdf7b1d7d42f3eb2931690bb8b",
+      "sha256": "35f9e23c49fdde918299aeacb7ed3e751e5119503db90c3786d96f36a5972f8c"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Tests/ChalkDuelSceneBuilderIsolationTests.cs",
+      "git_blob": "52b2ccb75b791f0b9da9a6e11e0b98c696b84c1c",
+      "sha256": "734ea8a1fc2cefb4bb44349ec6e1137a41c67233ff44a43a6e1cbd217ae9aeca"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Tests/ChalkDuelSceneBuilderIsolationTests.cs.meta",
+      "git_blob": "d7c27fe889b85483b336d2270c62698a0f8d2a2d",
+      "sha256": "f7477ef315e93af0de6ad42f49b03964813cbc1abaf14c33a13fbf282b0e3ed0"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Tests/Dvoroviki.ChalkDuel.SceneBuilder.EditorTests.asmdef",
+      "git_blob": "79e6f855502ec4ad7635b083450faf9bf3593b7e",
+      "sha256": "1cd986750b1e01e58ca781a1b8be0f5e49d95d3385bae3d0ab013ee56f453759"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Tests/Dvoroviki.ChalkDuel.SceneBuilder.EditorTests.asmdef.meta",
+      "git_blob": "331545dad3169e51f18da9e7dc3d821ba760ea98",
+      "sha256": "43616c32c813f64c1ad847c2e9dcc6447a2002c66a6aafdfed2d788539c11b25"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Tests/SceneBuilderSentinel.cs",
+      "git_blob": "5e58093dac549a0411a787d9ad0f63e40f3fc7a0",
+      "sha256": "ed387e63ee15cb2af1386c13c0339bf1868f25f665655d9cb5f3362ba5991f55"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Editor/Tests/SceneBuilderSentinel.cs.meta",
+      "git_blob": "4e61d2c067516e1ce84702bc1c886f7696a1a6d5",
+      "sha256": "dfe8880344290f73a5a40b89afa7e761efd0e4144499f1656c3eec4e61b101f9"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Model.meta",
+      "git_blob": "fa8fd96544e0c16e6f8ca7ddf2009b169d5b5232",
+      "sha256": "fb63ee6326db6f5a2f5574c281d59ecceea52bed51ade44325f8fb583d279641"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Model/.gitignore",
+      "git_blob": "7d112078b5624e1e55153e12d80f196de15d5781",
+      "sha256": "757b8bac83e57848a888dfdb0305ad3bedbb15cade1cb7999cdf232f0bb417c9"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence.meta",
+      "git_blob": "cdb241d08e30375cd6ac4963628da398e899b6b0",
+      "sha256": "b1df0a5535d4edc858576736e023a5d84868d217cf476ba389680d51509d475a"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/ChalkDuelPersistenceBehaviour.cs",
+      "git_blob": "aef3d85f44c4178e4453df6d63916c1091c19f62",
+      "sha256": "2ab4a1541cb269887093afb0f3a6c56c268f7ed759b9ba3a3af01d2926aae62a"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/ChalkDuelPersistenceBehaviour.cs.meta",
+      "git_blob": "ac2461c3ecea0a9c6a33624915edc15b0506c655",
+      "sha256": "c72098fbfdcb4d4c2110b883218793b28340a0a5466cfa2b19eabcdd6ea7318d"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/ChalkDuelSaveCodec.cs",
+      "git_blob": "5220947f05b5c8d478a54c97e29a7bfa4f17da45",
+      "sha256": "43154eea2a55db3b40654bee1dead465a29f3162625de9bfdf589c051291c99b"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/ChalkDuelSaveCodec.cs.meta",
+      "git_blob": "50f17f8faa43ff675928eb9386736871e23dc48c",
+      "sha256": "686f9f29356ec913dd33c203cb6856df3a496cc2c3b6ceda2ce6a76f6bbe0ffb"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/ChalkDuelSaveV1.cs",
+      "git_blob": "4c4b56e579348a343375b7c55ad45901ff86ee20",
+      "sha256": "530961bd4716d8490f69e6d5dd9075f89250a67e3a571ba7637da0f5f6ee3f03"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/ChalkDuelSaveV1.cs.meta",
+      "git_blob": "3dd7fc10de1e50de3b9fbe816ac0a64531809497",
+      "sha256": "ca12c44a2537b7f42c33bc9b2641b2567258e847ee4997251dc8d02cbb857077"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/ChalkDuelTrainingHost.cs",
+      "git_blob": "687ba06d6066006bac525df5439535d8899a0867",
+      "sha256": "cf64fa7a5bb0493160f86df6307c55e0827d9edb9798b4e25bcccb29e8029c0a"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/ChalkDuelTrainingHost.cs.meta",
+      "git_blob": "9b55e04b56918b7276667fb0baa4ac81bf626eda",
+      "sha256": "1f1389cabcf9cf64746d9c170f4049586453aba9880d97e41477584cdb9137f6"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/IChalkDuelSaveStore.cs",
+      "git_blob": "ddc9c71ac90afd8e6f9d523e03012d3ef12f361c",
+      "sha256": "0e090a899f3733c01b664694c138823bb55fb914e7ab658fc18b6c1ba0dab4e4"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/IChalkDuelSaveStore.cs.meta",
+      "git_blob": "25e607a823119110a72fa97272c3a344ac4ab434",
+      "sha256": "981060c0c040afb2a5ce0116cbff98ba9b86d9e04b31bbcb4f23b2b80c5d2119"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/PlayerPrefsChalkDuelSaveStore.cs",
+      "git_blob": "de6fd5a5d13e6a0ff52acb08bc271cee0c31c17f",
+      "sha256": "fd4f0c16343c7fba0aed4a6b24a04e6cfe1f367ef6db6c1921305881bc1a31f5"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/PlayerPrefsChalkDuelSaveStore.cs.meta",
+      "git_blob": "701474d77b9279cdb6c464009b1d501be348336f",
+      "sha256": "c0dccf22e1a90ec32d5b86e4f005a32c86297239262a1cc9483788f37830644c"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/RequiredJsonShape.cs",
+      "git_blob": "bca7303cf5534a5350908b2eae9ff027154e35a1",
+      "sha256": "de7820921350238e1c1ea6978e9a1a7340987516b101157d8e9919ac5e7826ad"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Persistence/RequiredJsonShape.cs.meta",
+      "git_blob": "7cbdbd54f7cd10f82f2422e2f756637e26d388e7",
+      "sha256": "ddee5865afdf2679be135a88e9ef06fbb807a3b8b2661097840fe2ef1d31ff7e"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation.meta",
+      "git_blob": "52bbf551eeecfb116647657983d16ab973af0642",
+      "sha256": "55721dcae7c7b81a7ec13bfa2f7583bf34fc4e76f0146e29f007fec96beccef1"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation/ChalkDuelCellView.cs",
+      "git_blob": "8d7251a2a36ac2cc85c9b1ebd4b36a4939141f7a",
+      "sha256": "b1597e71b08ee4fd168f67de6885535f98b0a04ce1196523b9762faabb893d65"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation/ChalkDuelCellView.cs.meta",
+      "git_blob": "b1867f80b32cbf641cf241857cec120d0cbfb44a",
+      "sha256": "104d4c27db78f7c9ac0a8bc31f7656209c0cb044f399410ba938f20b5d0d33bd"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation/ChalkDuelLayout.cs",
+      "git_blob": "aebdea195535dff24ad57dd7032471caf820b5e9",
+      "sha256": "48a34d1f79fe14805d3dedbcef70776bc236caa3d6d33563653d1327e1dbdda3"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation/ChalkDuelLayout.cs.meta",
+      "git_blob": "f55c6ced80274a6649004fcfe2045dfff19405b2",
+      "sha256": "6a9fb467d3f8bd6e56cc159c4815e51909e1f5885ddc6ad747abe00d08830d37"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation/ChalkDuelPresenter.cs",
+      "git_blob": "edba3e02009c08f0fc9462c7854481c3613c7c16",
+      "sha256": "c6823fe656fff3756652bf2480ff29d50980ff7fa480f2b35f040de16f0afc07"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation/ChalkDuelPresenter.cs.meta",
+      "git_blob": "9ac536fe215c789f24ede5a1d0dfc840453454e7",
+      "sha256": "7d631658b911785ce0ee10ffbbfd3390e58de60ac4119aa0dd51bc3a83794b38"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation/ChalkDuelTechnicalView.cs",
+      "git_blob": "5e5559de1868beec11939ea8a714cb07e64fcb4d",
+      "sha256": "13ea508cd975f0a6a149100cbc527bb1ad8c2c1b48c9b8f7945038c40cbdadd3"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Presentation/ChalkDuelTechnicalView.cs.meta",
+      "git_blob": "6cbf7318e69eb06139ae974cecf0b57f0ac1961c",
+      "sha256": "bc1d6b7865d8fc406a5fb78d02e93afb879c38e56d268aceb67c7ee204aa464a"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Runtime.meta",
+      "git_blob": "1d97f20e0f1ea1bc522719526de599f8ae49c481",
+      "sha256": "c38c74d926315d345d40a943d261ccd3f0749af69455069d136139949bd9bc13"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Runtime/ChalkDuelSessionContracts.cs",
+      "git_blob": "66629eda7f713fec1ed668a64e1fa97b8fbd1046",
+      "sha256": "ee5b9552d87a0df2ec294f82bcf2ab1b8e6bd24108278a73ed806c0b41279604"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Runtime/ChalkDuelSessionContracts.cs.meta",
+      "git_blob": "610e966147e534421dfddbcff034dd7c761f2497",
+      "sha256": "9783dd5cc171663d46766201ad0247aa5da49e8b04c34360a7d3e891195ddd18"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Runtime/ChalkDuelTrainingSession.cs",
+      "git_blob": "a3fc00259fd87ac3b80b7fcb0b7ca63a0f8edb03",
+      "sha256": "df588440ba28af136abc905cdb0e28295b681705c69c41d045432114dade171b"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Runtime/ChalkDuelTrainingSession.cs.meta",
+      "git_blob": "d0b8e7eede4194b9a5d13e7eea7532d846169669",
+      "sha256": "057de0a1d2c7607e922ccb14ce0c7f3a7f1c944e137409d9afd44356e619f400"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Scenes.meta",
+      "git_blob": "330655f97069c19a2d84b30a9b83af33098c9346",
+      "sha256": "0fc7306a32ce5756ed17e601441ac7c3ec5674aad4489ebc599e1783ff95da7d"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Scenes/ChalkDuelTechnical.unity",
+      "git_blob": "b3a768c1c792150100247667086f4c4c9089bcef",
+      "sha256": "9109cae2b4579fa5512074a47b5510ed955c64775787523400c6e37743f85d23"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Scenes/ChalkDuelTechnical.unity.meta",
+      "git_blob": "83e9840e0804730cac449becb6e7472a635337cd",
+      "sha256": "1de3bac8aab1ed303db3e41b515742d0f382061f6e3732f695b5fb878b61bb00"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests.meta",
+      "git_blob": "76ba30f74b804d4fb74b5d3be4b82100aec19d79",
+      "sha256": "e700b9ac3007e359b23e47a3216d855300d7bc4d62b1eed92664f1c4d5206916"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor.meta",
+      "git_blob": "8ff008ef11a7f5675cf5d12a8fc4bde653e140c3",
+      "sha256": "7664b2d3aeaf0abd2e093af4d310ab73f50433ed3a8339de512b397faa81ab5b"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ChalkDuelBuildContractTests.cs",
+      "git_blob": "972ff88c9073f94fd2645aa1daa60b2d62570329",
+      "sha256": "b4f4e10aae7d717e7699210003ea058d53d8e3dbe7097593365467ae8b1a22f2"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ChalkDuelBuildContractTests.cs.meta",
+      "git_blob": "ac17958af590f5a5efe30b20d29dd98b3af9a7de",
+      "sha256": "2745f28605abb6903b74a6d7b9973281244dc6b783565c9d96a7e69674590d47"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ChalkDuelSaveReplayTests.cs",
+      "git_blob": "7f0fcd1961f42910476675d52ef4b6599aa55bed",
+      "sha256": "ef9fdfc8b1aa789e08eef84e4e64ae40ccd828bf47f3558a5456bc232b0b8875"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ChalkDuelSaveReplayTests.cs.meta",
+      "git_blob": "34e01a0388a1ec7bbd70f2ac4fa26d79c99fc588",
+      "sha256": "a76ab8a61e275eecd6016fb75918b61f67568a9874fa4c6944ac427466511884"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ChalkDuelTrainingSessionTests.cs",
+      "git_blob": "5a448fa1b9d61346b67a5d4af700cdd1f00e35c3",
+      "sha256": "77aa46711b6c59d2ba4bebb7a821e42b5b296303442ad5b2a6763bb0df9443c5"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ChalkDuelTrainingSessionTests.cs.meta",
+      "git_blob": "bc52d5f08615d27c9745ce1b32a168cc3fc3119d",
+      "sha256": "e3f957c25ea91069dabca353070ca15df2d3de3e703b656b275eab76765ef8a7"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ClientAssemblyBoundaryTests.cs",
+      "git_blob": "db1fd5082954e2ec51136c10fa20eba87e757763",
+      "sha256": "2cc660bf95bf6e00d8d184e26280428723148ae6d009fb3379e0c80b1ec05cc8"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ClientAssemblyBoundaryTests.cs.meta",
+      "git_blob": "04f7552785ac9cb2cd8eecb8a27691e936558052",
+      "sha256": "0c60f4a6fc76cdc86cf17618be057071ee5969ce79b677155991b2966d00e0e4"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/Dvoroviki.ChalkDuel.Tests.Editor.asmdef",
+      "git_blob": "aa275270b09336a49f6b45048bf78d9d857aaf6a",
+      "sha256": "10e39b9f8bde9ffb96a7b9bd3c8275e9b0803b09622bd042bf629b165440f78a"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/Dvoroviki.ChalkDuel.Tests.Editor.asmdef.meta",
+      "git_blob": "22fee6c8dddb763973ec65f97294150f7ba780d6",
+      "sha256": "7a66b80a6c62cdde9236e25ca10d563a4545bcdc5dc1f9972000286f6a00feec"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ModelPluginContractTests.cs",
+      "git_blob": "fa0590408957d3d08241499bb01702c57c53b7ea",
+      "sha256": "b71f94df6da79de32e717f18c5ad60871e35c7573fe27e81866e73a3dadf5162"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/Editor/ModelPluginContractTests.cs.meta",
+      "git_blob": "ba4245915634469b6e2e975a2dbad413cdb2db31",
+      "sha256": "caf06f016d4819eaf28f4ad1fa9b1473b60c446b555b1f08393601cb1c74a1ea"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/PlayMode.meta",
+      "git_blob": "018368ff1fc709ef03d597cd8e33940a18297939",
+      "sha256": "856194f9a566d204fcef85c04122753d10c0f810e2a7ddc30829f0a8bbb6850a"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/PlayMode/ChalkDuelPersistenceLifecycleTests.cs",
+      "git_blob": "86bda1ce31e3fc2d9924bbdc5ee853b2cf3ace83",
+      "sha256": "d30a7930b2df1561d78cd287f3af1e53de724595d4e96c10714d42a880d0c3d0"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/PlayMode/ChalkDuelPersistenceLifecycleTests.cs.meta",
+      "git_blob": "1745e98e404b9ae0e203c17e94f75f2928513412",
+      "sha256": "8e422e7f23b2615158ed3fbca7a0f46f0f27c83725a0fdaf200a32eea6a62afd"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/PlayMode/ChalkDuelTechnicalSceneTests.cs",
+      "git_blob": "be2c817286c534d895f1aa3069fd7ce085a7b993",
+      "sha256": "671ebe8f43c7fca2e254b0af1ef99acd34d38edafbf4e75d3f2f9e1483594705"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/PlayMode/ChalkDuelTechnicalSceneTests.cs.meta",
+      "git_blob": "95102127bbae6225b4d8f6a2db13f9062f81e169",
+      "sha256": "5f59d9e5ef3cc9cd43204d8e8672969366f4384c8ff6160abdda63363531bce8"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/PlayMode/Dvoroviki.ChalkDuel.Tests.PlayMode.asmdef",
+      "git_blob": "c76f67259180fa14c2aa75a11e2ff273240a0256",
+      "sha256": "e197f4e1316981ed94e09d4689765ed1bf2c4a201db421ad4925ac132f1b7feb"
+    },
+    {
+      "path": "client/Assets/Dvoroviki/Arenas/ChalkDuel/Tests/PlayMode/Dvoroviki.ChalkDuel.Tests.PlayMode.asmdef.meta",
+      "git_blob": "9b3ba2494165b5405a85d104305bcabd6c786193",
+      "sha256": "2858c2e0d9af78c19ac922d24644e369980dbfb43dd833882bce7189c613f05b"
+    },
+    {
+      "path": "client/Packages/manifest.json",
+      "git_blob": "b2c8a5803413c0197019e71761fb03762d78d2f7",
+      "sha256": "3bd9a7304b0219ee358640635121419943d4b6daa1fc443258c3ec1ebb8bb983"
+    },
+    {
+      "path": "client/Packages/packages-lock.json",
+      "git_blob": "31f5c94e14940c81671b4bcfb4878899537eddc4",
+      "sha256": "3ae763e0deb4b4828a51e2d53ae4913321ea51abd5ea15c597c4723d8a48e7f9"
+    },
+    {
+      "path": "client/ProjectSettings/AudioManager.asset",
+      "git_blob": "50b4625b0374d5aa81daeb6320a5f4443d5efc9a",
+      "sha256": "9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729"
+    },
+    {
+      "path": "client/ProjectSettings/ClusterInputManager.asset",
+      "git_blob": "e7886b266a005f4d9d80f2fef8d1649dcfd3ed2b",
+      "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+    },
+    {
+      "path": "client/ProjectSettings/DynamicsManager.asset",
+      "git_blob": "3b4c3e626364203ab6402418c69abf3e12b097db",
+      "sha256": "d102dd312ef330f5e5ca255c070fb34f68f59ec633d1e9fd67e2f2f6f88f66c8"
+    },
+    {
+      "path": "client/ProjectSettings/EditorBuildSettings.asset",
+      "git_blob": "acfcd6b46fdd6e0494b63e9b17faea37d1b10f33",
+      "sha256": "9ceee97edd87564a537b8e2feb456ff3d8b694bde9b59574d9af4aafa8e44e6d"
+    },
+    {
+      "path": "client/ProjectSettings/EditorSettings.asset",
+      "git_blob": "c3aef211464513ab6f43e5a904ef67bfb3445f0b",
+      "sha256": "4a87c54b3541c7bd242aad68c3fc28661083db1117ec56149694ee592156415e"
+    },
+    {
+      "path": "client/ProjectSettings/GraphicsSettings.asset",
+      "git_blob": "ff374753ed665ae6dec7250759fa2e4bc90b74c1",
+      "sha256": "59a5a46897b4a7fc75e3a98fbb3b5dc5fe87e0ab13ee31feb207fbeee7bc99a4"
+    },
+    {
+      "path": "client/ProjectSettings/InputManager.asset",
+      "git_blob": "6a65192d0db6bb1b18f85ee2cdb43f8dd7005e81",
+      "sha256": "60c83ae48e29a782141f99032eb38e803d18475124ff5224fbd1fd81b233f051"
+    },
+    {
+      "path": "client/ProjectSettings/MemorySettings.asset",
+      "git_blob": "4e5dae711c87877bee1a55160eb7916b29750a68",
+      "sha256": "2c9e2339b4fa50f4782840d37dde021508d411b99278614cba335d206edb1738"
+    },
+    {
+      "path": "client/ProjectSettings/MultiplayerManager.asset",
+      "git_blob": "c19bcd739da8e3b9c9ac37f7890c2db649ee2069",
+      "sha256": "ce4075d7a7dd8ac7ffe55de2427692c63f90dae398208bd80cec0f27cbe09f4b"
+    },
+    {
+      "path": "client/ProjectSettings/NavMeshAreas.asset",
+      "git_blob": "2e2e36968e36401ed2c4cf0f4d545e3d38ad25e9",
+      "sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658"
+    },
+    {
+      "path": "client/ProjectSettings/Physics2DSettings.asset",
+      "git_blob": "14f419f848295ffdd17e5907883c0c833486285c",
+      "sha256": "1cfc0c8fbceec604fd7cd2a06c04ff05dddee6335b75c92b0f5715ad80ba9490"
+    },
+    {
+      "path": "client/ProjectSettings/PresetManager.asset",
+      "git_blob": "67a94daefe2e6bce3ec73546ad7cda94f702ad22",
+      "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+    },
+    {
+      "path": "client/ProjectSettings/ProjectSettings.asset",
+      "git_blob": "89eaf0227d9c0fdbbccb2a7fb93fe213077fcc98",
+      "sha256": "81ae4aaf75464df6d184f2fde20be87ac2ffdb77510a6698860b8f76d6fe6ed4"
+    },
+    {
+      "path": "client/ProjectSettings/ProjectVersion.txt",
+      "git_blob": "d670d0dc927e27dfee1fa8a4fb46a29d656df006",
+      "sha256": "7a43a06dfe51c4e3933c5a7848320925ce96e667f8c7736557d13a02007e9860"
+    },
+    {
+      "path": "client/ProjectSettings/QualitySettings.asset",
+      "git_blob": "415220b4827118f17d4454f10d05090fe9811496",
+      "sha256": "c722b796fdf27e58f1a446d122399147153550feb9cc9f929e1ad7e94f5dc1ef"
+    },
+    {
+      "path": "client/ProjectSettings/SceneTemplateSettings.json",
+      "git_blob": "ede5887b3a3e5e7ce4e90f0d893a1e4cdb2c7451",
+      "sha256": "bb9098b3bfcde78d93e264b96f7b77b5430e64e8c57a7aad7f5a5d9c3945e16a"
+    },
+    {
+      "path": "client/ProjectSettings/ShaderGraphSettings.asset",
+      "git_blob": "e33ca2483e09575b650732f828e146bd5e000234",
+      "sha256": "6fead5a816c4eed70f224d5472340ecf1ea0b4de4f87d5926bb17fa10ffb3dc9"
+    },
+    {
+      "path": "client/ProjectSettings/TagManager.asset",
+      "git_blob": "eb5d9aedd6beff2e01cfe698f77e7cfb33afc3ba",
+      "sha256": "da4b5eefc927f8b91bcf9e56a186d2b852f49d9cbe91d466638d26c79d6a83ce"
+    },
+    {
+      "path": "client/ProjectSettings/TimeManager.asset",
+      "git_blob": "2e23a1f42187cc2b6b25e899a7caaede6e8a0bd1",
+      "sha256": "3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287"
+    },
+    {
+      "path": "client/ProjectSettings/UnityConnectSettings.asset",
+      "git_blob": "5ef56984d721f3673bc862fc972f5ea9c06132d4",
+      "sha256": "11251dae0356b6f43dd2c67bb511f6b7ecda4e5de425186bba3297e6f3dc1c6f"
+    },
+    {
+      "path": "client/ProjectSettings/VersionControlSettings.asset",
+      "git_blob": "979fd8eca84fae8dac89c1021ef6049be95ee5f6",
+      "sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b"
+    },
+    {
+      "path": "client/ProjectSettings/VFXManager.asset",
+      "git_blob": "56783bbf189349f69ba739d235355a5c2ae8ca42",
+      "sha256": "2973a6af930e142f62cde00076beda8a3cc3a66d9bfcde7a58ba7d4be2251c26"
+    },
+    {
+      "path": "domain/ChalkDuel/ChalkDuel.csproj",
+      "git_blob": "53cfd857ae81964b863368e1cc73d5ada862dc3e",
+      "sha256": "f9e91f06188173a1d4a3955584a2cbd2cd876c831332c4cbcb952b0e90e61195"
+    },
+    {
+      "path": "domain/ChalkDuel/Contracts.cs",
+      "git_blob": "2ea5d56766628779cf9ff8c0638ba97cf842aa08",
+      "sha256": "4beda1caf133376efac2a2b6492931a922deae480a7a6cedcd6ae01407956781"
+    },
+    {
+      "path": "domain/ChalkDuel/Game.cs",
+      "git_blob": "ef9687e98221c3b47b37f5fac6968325b0170b20",
+      "sha256": "5afef0004680a968cde78c44c57e04d4c311f091839500f7ab98a33f09f65f64"
+    },
+    {
+      "path": "domain/ChalkDuel/Replay.cs",
+      "git_blob": "368fa44ba459a7bc19af6d2fbc1f492647be0102",
+      "sha256": "01b846897107382d88d46f9c46bfb7e08dbbaf962e6627270cd1a3b44aeeca73"
+    },
+    {
+      "path": "domain/ChalkDuel/TeachingBot.cs",
+      "git_blob": "7e77a8f63fe8393d383108387332f26de39d8847",
+      "sha256": "6375f37292abf7e66f769aed46f4a791c8a1ffaecad02802e3600946cb346144"
+    },
+    {
+      "path": "domain/global.json",
+      "git_blob": "1769bc165d048c16924465fd1f3c67fa4f5f6944",
+      "sha256": "4e7d5022b2a5a8d02bb951bb264a4c8613eabc332572a0af5f9743d23f23d84e"
+    },
+    {
+      "path": "domain/NuGet.Config",
+      "git_blob": "a3f3aea61c8f0a0b796eb417dc4ed9a056934afb",
+      "sha256": "5256a7e3e07d2c5c94f7a1e6c45f39aab011c659c5e2d53e452dea525ce04575"
+    },
+    {
+      "path": "toolchain-lock.json",
+      "git_blob": "e4d2587639f51112d566d2511d1de48e61118565",
+      "sha256": "f35982433eab4a7148737cc7c108a99b5e4f56436f8482d22aeafcd48de12b4d"
+    }
+  ],
+  "source_evidence_sha256": null,
+  "sdk": "10.0.401",
+  "rules_version": "chalk-duel-0.1.0",
+  "bot_policy_version": "teaching-bot-0.1.0",
+  "dll_path": "X:\\Workspace\\Project\\Sources\\dv-android001-build\\client\\Assets\\Dvoroviki\\Arenas\\ChalkDuel\\Model\\ChalkDuel.dll",
+  "dll_size_bytes": 10752,
+  "dll_sha256": "0b3ed2c74115c00882b5ba2914e86eec355d3c6e7974532d2afb2a01f7422632",
+  "pdb_path": "X:\\Workspace\\Project\\Sources\\dv-android001-build\\client\\Assets\\Dvoroviki\\Arenas\\ChalkDuel\\Model\\ChalkDuel.pdb",
+  "pdb_sha256": "f90755d53ca8f2071a606cecec9737ad29ff0c52b3ea2264ad48808326028eb9",
+  "product_version": "1.0.0+b16167a7a1ec03cb40ce290734bc8ecafc2ff141",
+  "assembly_references": [
+    "netstandard"
+  ],
+  "generated_meta_guid": "8c2f9db4898a4a6c9fd34c56e923711b",
+  "build_root": "X:\\Workspace\\Project\\Sources\\dv-android001-build\\builds\\DV-T011-CORE\\model-build\\b16167a7-7368-639251649757132429",
+  "generated_at_utc": "2026-09-16T14:16:17.9627019Z"
+}

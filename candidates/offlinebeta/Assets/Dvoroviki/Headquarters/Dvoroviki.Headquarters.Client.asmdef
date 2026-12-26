@@ -1,0 +1,21 @@
+{
+  "name": "Dvoroviki.Headquarters.Client",
+  "rootNamespace": "Dvoroviki.Headquarters.Client",
+  "references": [
+    "Unity.ugui",
+    "Dvoroviki.ImpulseRuntime.Client",
+    "Dvoroviki.StoriesPuzzles.Client"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Headquarters.dll",
+    "Progression.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

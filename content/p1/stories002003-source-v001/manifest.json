@@ -1,0 +1,93 @@
+{
+  "manifest_kind": "local_story_sources_manifest",
+  "manifest_version": 1,
+  "schema_version": 1,
+  "fixture_kind": "local_story_content",
+  "editorial_source": "editorial-v001",
+  "locale": "ru",
+  "status": "draft",
+  "editorial_status": "not_approved",
+  "rights_status": "rights_review_pending",
+  "runtime_schema": false,
+  "server_content_version": "OPEN",
+  "age_variants_approved": false,
+  "files": [
+    {
+      "path": "content/p1/stories002003-source-v001/SCHEMA.md",
+      "bytes": 7362,
+      "sha256": "950cfd2bc468f7b57401a166c1b73832413372775283e734bc1cd12f8e9028e1"
+    },
+    {
+      "path": "content/p1/stories002003-source-v001/story002.json",
+      "bytes": 5172,
+      "sha256": "e368cdb6dfd4c49c028535fff7427aa95faf545891b46a0b324cda4beab15e45"
+    },
+    {
+      "path": "content/p1/stories002003-source-v001/story003.json",
+      "bytes": 4803,
+      "sha256": "3a5cae385043d15bb75e2df0965a9ce34aa0d83de8106ee51bc651ffccb8e590"
+    }
+  ],
+  "source_inputs": [
+    {
+      "path": "content/p1/editorial-v001/STORIES.md",
+      "bytes": 23360,
+      "sha256": "b951d2aa46d4564427c24f749b237502c85da0e8f764abbed969e8ee96719398"
+    },
+    {
+      "path": "docs/17_prototype_content.md",
+      "bytes": 13184,
+      "sha256": "b10f9101ee9fd1d406c0821d3f9fb450842cf8ad122abb7622322b4addd1ad60"
+    },
+    {
+      "path": "content/p1/story001-source-v001/SCHEMA.md",
+      "bytes": 8579,
+      "sha256": "37fc15872b8e6b9b14b980324344095b6d64f21a32d11e26ad4e8fd4ca5d4fe0"
+    },
+    {
+      "path": "coordination/DV-CONTENT004_STORY001_SOURCE_REVIEW.md",
+      "bytes": 4093,
+      "sha256": "0aafbe359015f78c13f44082d9fe12751eee01635b9d009454b45d6ff6f25220"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "STORY-002",
+      "content_id": "story_lights",
+      "story_family": "story_lights",
+      "path": "content/p1/stories002003-source-v001/story002.json",
+      "page_count": 6,
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "story_id": "STORY-003",
+      "content_id": "story_second",
+      "story_family": "story_second",
+      "path": "content/p1/stories002003-source-v001/story003.json",
+      "page_count": 5,
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    }
+  ],
+  "scope": {
+    "payload_count": 2,
+    "page_counts": [6, 5],
+    "factual_option_ids": ["A", "B", "C"],
+    "open_question_optional": true,
+    "open_question_skippable": true,
+    "answer_storage": "none",
+    "new_text": false,
+    "reward_fields": false,
+    "runtime_implemented": false
+  },
+  "open_contracts": [
+    "server_content_id_and_version_mapping",
+    "story_completed_ticket_and_receipt",
+    "UX-08_navigation_and_catalog_readiness",
+    "page_position_storage_and_completion_runtime",
+    "age_editorial_rights_owner_acceptance"
+  ]
+}

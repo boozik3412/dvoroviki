@@ -1,0 +1,23 @@
+{
+  "name": "Dvoroviki.Headquarters.Bridge.PlayModeTests",
+  "rootNamespace": "Dvoroviki.Headquarters.Client.Tests.PlayMode",
+  "references": [
+    "Dvoroviki.Headquarters.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Headquarters.dll",
+    "Progression.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

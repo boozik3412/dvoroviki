@@ -1,0 +1,15 @@
+{
+  "name": "Dvoroviki.ImpulseMotion.EditorTests",
+  "rootNamespace": "Dvoroviki.ImpulseMotion.Tests.Editor",
+  "references": ["Dvoroviki.ImpulseMotion.Client"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

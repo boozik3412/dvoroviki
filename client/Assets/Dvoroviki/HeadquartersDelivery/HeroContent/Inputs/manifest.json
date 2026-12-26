@@ -1,0 +1,1124 @@
+{
+  "schema": "B1_HERO_PBR_PACKAGE_1",
+  "state": "READY_DATA_FOR_UNITY_SHOW_NOT_OWNER_ACCEPTED",
+  "textures": [
+    {
+      "path": "skin2_albedo.png",
+      "bytes": 2149954,
+      "sha256": "a9a224412d9a6636135e54b1433be5dd695b87b247f004c6926a865c7b4e0a73",
+      "semantic": "albedo",
+      "color_space": "sRGB",
+      "width": 2048,
+      "height": 2048,
+      "channels": "RGB8",
+      "uv_channel": 0,
+      "max_dimension": 2048
+    },
+    {
+      "path": "skin2_roughness.png",
+      "bytes": 1185399,
+      "sha256": "901cb5df5d82a3bfca72cd1836f813239a689cfc10efe4bbcbed1b1368e8118c",
+      "semantic": "roughness",
+      "color_space": "Linear",
+      "width": 2048,
+      "height": 2048,
+      "channels": "RGB8",
+      "uv_channel": 0,
+      "max_dimension": 2048
+    },
+    {
+      "path": "skin2_mask.png",
+      "bytes": 252350,
+      "sha256": "365749ba5bd1883723e6099a017f3bd30e7792b9404c63ad2ee75f57589b4af3",
+      "semantic": "mask",
+      "color_space": "Linear",
+      "width": 2048,
+      "height": 2048,
+      "channels": "RGB8",
+      "uv_channel": 0,
+      "max_dimension": 2048
+    }
+  ],
+  "material_change": {
+    "source_object": "Impulse_Base",
+    "unity_object": "Neutral_Impulse_Base",
+    "material_slot": 0,
+    "uv_channel": 0,
+    "source_uv_hashes": {
+      "uv:ART023_ExportUV": "e8da3a25dd95f997d6edb29c8743917b82490bb8b9fe550673410fcd294bdffb"
+    },
+    "original_material": "ART023_Impulse_Base_Skin_And_Neutral_Underlayer",
+    "new_material": "B1_Impulse_Skin2_Composite",
+    "action": "Clone body material; replace base color and roughness only. Preserve every other slot/object. Do not update shared original material on EyeSurface_L/R.",
+    "albedo": "skin2_albedo.png",
+    "roughness": "skin2_roughness.png",
+    "skin_mask": "skin2_mask.png",
+    "normal_field": "unchanged; no normal map supplied",
+    "subsurface": "not supplied; Blender source SSS remains0",
+    "alpha": "opaque1; PNG does not replace opacity",
+    "microtexture": "small albedo/roughness variation only"
+  },
+  "full_hero_reuse": {
+    "acceptance": {
+      "path": "X:\\Workspace\\Project\\coordination\\DV-M1_IMPULSE_NEUTRAL001_ACCEPTANCE.json",
+      "bytes": 89170,
+      "sha256": "2b84003932f412ac896692dd7705b51a0c47b47d85507c4adaa7b8406fde148a",
+      "state": "ACCEPTED_SOURCE_EDITOR_STATIC_PREVIEW_SCOPED",
+      "source": "d19534c9b6f309ca0f0a1842feea6fbbb2454437",
+      "qa_commit": "4ec7e181165e0f0fad93d44afe4f84ba8afc4631",
+      "not_accepted": [
+        "owner_visual",
+        "dynamicnormal_law_DQ_animation",
+        "hairphysics",
+        "mobileLOD_performance_device",
+        "fullM1_MVP"
+      ]
+    },
+    "prefab": {
+      "bytes": 73383,
+      "sha256": "767db6213d63e8cc84a66875957296b6bbc02923f680f5fd4e90abf872d4dcf6"
+    },
+    "prefab_path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Impulse_Neutral_Production.prefab",
+    "body_mesh_count": 25,
+    "hair_mesh_count": 1,
+    "body_triangles": 140681,
+    "hair_triangles": 1431666,
+    "objects": [
+      {
+        "object": "Neutral_Impulse_WideLowerTooth_1_2",
+        "mesh": "4300000, guid: 2c8172b0c3c947043b6cfe1b2a8ed667, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_WideLowerTooth_-1_3",
+        "mesh": "4300000, guid: fc6ed49cc9ba53f4bbc122e3e80bf176, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperTooth_-1_2",
+        "mesh": "4300000, guid: e99bc4d73092154478df6a3fdb2c1f85, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_WideLowerGum",
+        "mesh": "4300000, guid: bd28e0ff96974d540b31d10225706109, type: 2",
+        "material_slots": [
+          "2100000, guid: c442a61f681fde24ca45c680a9e52e53, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_Tongue",
+        "mesh": "4300000, guid: 51b858a5775c70d49952c6fbb9f57921, type: 2",
+        "material_slots": [
+          "2100000, guid: 4bb7bd221762e1b41baa45569bf2fc1b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_EyeSurface_L",
+        "mesh": "4300000, guid: 9db41dbff8d1eb7498983ce55584ed7c, type: 2",
+        "material_slots": [
+          "2100000, guid: 3d6f337950ca65244969eb3438b1f5af, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_Base",
+        "mesh": "4300000, guid: dbaafde4715fb394bba721d5d4f66494, type: 2",
+        "material_slots": [
+          "2100000, guid: 3d6f337950ca65244969eb3438b1f5af, type: 2",
+          "2100000, guid: 8e50e33ed3e80bb4c95b2c6d9b772fbb, type: 2",
+          "2100000, guid: 0a4835fe44d7a8548b7d3bb66397f819, type: 2",
+          "2100000, guid: 29ebc3790ebb5c14489273c1b9369a2c, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperTooth_1_3",
+        "mesh": "4300000, guid: 4929b76b7111d704a95a460558cc3a89, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperTooth_1_2",
+        "mesh": "4300000, guid: 6e5ef66da50f86740800a125024b1f3f, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperTooth_-1_3",
+        "mesh": "4300000, guid: e2920a48eb53cae499a0ea29898c956d, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_WideLowerTooth_-1_2",
+        "mesh": "4300000, guid: 745b1c701f1880b439c9e734ef103fa7, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_WideLowerTooth_1_0",
+        "mesh": "4300000, guid: dc279ad3f087fd448a94cdf71ec89c51, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_WideLowerTooth_-1_0",
+        "mesh": "4300000, guid: 31baccd1dc15f934684d83178a091ec0, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_WideLowerTooth_1_1",
+        "mesh": "4300000, guid: 2c723b9b944de1848ba61918d8a4d481, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_Mouth_Cavity",
+        "mesh": "4300000, guid: c2b2e6ab290866a49ae2b523f48b323a, type: 2",
+        "material_slots": [
+          "2100000, guid: 022bb980ef752d04bb3cbac2ed4a191b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_WideLowerTooth_-1_1",
+        "mesh": "4300000, guid: c1f2b10e5cb43c64ebb11244d693db3d, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_EyeSurface_R",
+        "mesh": "4300000, guid: aba312e2d42a4cf4c8dae92375928a21, type: 2",
+        "material_slots": [
+          "2100000, guid: 3d6f337950ca65244969eb3438b1f5af, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperGum",
+        "mesh": "4300000, guid: 4da82ac5b6095b5479ae1cf0748078e6, type: 2",
+        "material_slots": [
+          "2100000, guid: c442a61f681fde24ca45c680a9e52e53, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperTooth_-1_1",
+        "mesh": "4300000, guid: b77515fa563e2fa498da4e43d3de291a, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperTooth_1_1",
+        "mesh": "4300000, guid: a1afa81c752148342a176e28cfaac5f3, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_WideLowerTooth_1_3",
+        "mesh": "4300000, guid: 220d2a9102fd0ed46a835ea26cee4b60, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperTooth_-1_0",
+        "mesh": "4300000, guid: ea94caa4424d9df44894aa507108783e, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_RefUpperPosterior_1",
+        "mesh": "4300000, guid: 4f90bf18711e20c4c8cf69618a57b72b, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_HAIR_Reference_Mesh",
+        "mesh": "4300000, guid: fdaae2cade8ca534a9f2667c6ff2b6da, type: 2",
+        "material_slots": [
+          "2100000, guid: 75971a0599738b94d8a69e681a85dc0f, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_UpperTooth_1_0",
+        "mesh": "4300000, guid: 7e7d957096e8f644ba79267eff283563, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      },
+      {
+        "object": "Neutral_Impulse_RefUpperPosterior_-1",
+        "mesh": "4300000, guid: dc0aaf318a34efc45bf5638643b289cb, type: 2",
+        "material_slots": [
+          "2100000, guid: f5478294d3721e145883178695ab7a6b, type: 2"
+        ]
+      }
+    ],
+    "exact_accepted_art_files": [
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/.gitattributes",
+        "bytes": 52,
+        "sha256": "667aa88347dc31f2066e6a1293772aa55d329ab7b4f8636e97c2c3553fe6b1cc",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived.meta",
+        "bytes": 172,
+        "sha256": "81541ec85ef684571314c419b794611a09a5d17f998519e5c5ca93292ae5aac5",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Impulse_Neutral_Binding.asset",
+        "bytes": 761,
+        "sha256": "3e757bbd01baba2cd6b3ec5844cf773812ff03088b9e7eb683c9e37bf11c3a1e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Impulse_Neutral_Binding.asset.meta",
+        "bytes": 189,
+        "sha256": "cb6dfe2cf8687864970ecfcbd2f03b96b08a184ece80e9df6c530f4d8e8a7eb1",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Impulse_Neutral_Production.prefab",
+        "bytes": 73383,
+        "sha256": "767db6213d63e8cc84a66875957296b6bbc02923f680f5fd4e90abf872d4dcf6",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Impulse_Neutral_Production.prefab.meta",
+        "bytes": 154,
+        "sha256": "d27fda6835ea34cea2feb07b6c80dc2593aee40a06a13489c09c27446f5f677e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials.meta",
+        "bytes": 172,
+        "sha256": "fcb304cb50aa4c6f418b0d4422f60455906d76b66cfcf79ac2166e3035945c9e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_ART019_OralInner_Derived.mat",
+        "bytes": 1640,
+        "sha256": "9101b4757fc8b8079cd1beb3e04eb5447e01e9a7f3f000b4fa4ef6e06f32873f",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_ART019_OralInner_Derived.mat.meta",
+        "bytes": 188,
+        "sha256": "a49fdbc9210e03e79ec9207da32503bdf86080b1e7909cedafec838e53c6b458",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_ART019_OralSkin_Derived.mat",
+        "bytes": 1639,
+        "sha256": "d882e2356cb33c94a9154f6f27b0ca1ccaa7160742e71855cf1d300af19de398",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_ART019_OralSkin_Derived.mat.meta",
+        "bytes": 188,
+        "sha256": "ddf6970d87954b42c2c6e00f1a4941e492900c0a8d2de53d31d7bc592fd6e66f",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_ART021_Tongue.mat",
+        "bytes": 1530,
+        "sha256": "03c8eae215c76e8e4b1c1c7952de550f4f8f72aaf8c51674a064080411652b1e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_ART021_Tongue.mat.meta",
+        "bytes": 188,
+        "sha256": "a4b3979433b3dfea90ccdc1e80b3e8a1c78ee8e6d78ebfaa08a126a695f02b66",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Base_Skin_And_Neutral_Underlayer.mat",
+        "bytes": 1648,
+        "sha256": "afeff1d624134b59e84978437f8dbff53baf74d2d6646d215ec4a42866f38c66",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Base_Skin_And_Neutral_Underlayer.mat.meta",
+        "bytes": 188,
+        "sha256": "25024578c9369bc886762739b63e6f499da38a71599054123704b7e6ae7692b0",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Oral_Cavity.mat",
+        "bytes": 1530,
+        "sha256": "90136294938a13903d6e83a5859e91f4dd7129652b2afabc48f1f45f3b75738e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Oral_Cavity.mat.meta",
+        "bytes": 188,
+        "sha256": "f4c68f7a5817f5aa7563fe7d5da038700aec2c166336a67a0ae26b01eddead64",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Oral_Gum.mat",
+        "bytes": 1525,
+        "sha256": "4b8866fb9e4894aa3ac100deb99fb2564a3afeb3cde005d4bf8000106ab85aec",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Oral_Gum.mat.meta",
+        "bytes": 188,
+        "sha256": "ab462a808cb5088742c150329445c019c0e11cf43dae4537c281a7ae20eb24f9",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Oral_Inner_Surface.mat",
+        "bytes": 1634,
+        "sha256": "f385440caa3a55c7feb077d6f9a69df3559a8b780bfd137ce9ec5a1d59b1e0fb",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Oral_Inner_Surface.mat.meta",
+        "bytes": 188,
+        "sha256": "2cc1e2d81bafda0d0ea3fa4c488bafc81dba8120dc6cb091b8a9d8a8db61ae25",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Teeth_Ivory.mat",
+        "bytes": 1529,
+        "sha256": "2a0d8384792d47a467df1f4be2ef92d6df15553b5606c30b47f0397984075334",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_ART023_Impulse_Teeth_Ivory.mat.meta",
+        "bytes": 188,
+        "sha256": "c51dac539fe6b4e48aad83237f54a52dac1ba70cb8b83ffc492a805c66b9964f",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_Impulse_Hair_Reference_PBR.mat",
+        "bytes": 1682,
+        "sha256": "7d4f3d329470d0d3dfa2997f5d939a328a629c3f167e4ef5cd09eaca17f67929",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Materials/Neutral_Impulse_Hair_Reference_PBR.mat.meta",
+        "bytes": 188,
+        "sha256": "67df8f301ac8de4216c1826ce199ea0b1f401626be43793fee391855264f4fb2",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes.meta",
+        "bytes": 172,
+        "sha256": "56ce73e6334dbf521effa9602a3624b835c06a80578a5e38a647d8ebc0728b3a",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_HAIR_Reference_Mesh.asset",
+        "bytes": 120315640,
+        "sha256": "ce2dbfa01e4939b182b5a4916608b3ba73667be9e198df96f13279cc4b59e405",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_HAIR_Reference_Mesh.asset.meta",
+        "bytes": 188,
+        "sha256": "c5a86e270b1e80c18c1b99a54da849dab473e26d33b75d7728411cc087262a9e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_Base.asset",
+        "bytes": 11140353,
+        "sha256": "06c80a58ef673ff1a1c468a39f67e068fde539cf8809243154b245269556e9c4",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_Base.asset.meta",
+        "bytes": 188,
+        "sha256": "22d252e980f28f2682fd4e474d8fb1c50f4bc1e98f180a6a2a7858e6c9ef363f",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_EyeSurface_L.asset",
+        "bytes": 472560,
+        "sha256": "4662f52e141004ae2e9c8ff9a239eeadbee395d5dda63a8433d815e001122d9a",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_EyeSurface_L.asset.meta",
+        "bytes": 188,
+        "sha256": "fc93484eab12ca64a0a3eed2c397aed65c81781aabf170eadd98b743e23434f7",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_EyeSurface_R.asset",
+        "bytes": 473879,
+        "sha256": "bc08616127905d6c9e8c54d3c27188e1e85a76c098d51520bce46575f99c8bd4",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_EyeSurface_R.asset.meta",
+        "bytes": 188,
+        "sha256": "7c9e86653ced2d911153416780107dc644532bf58fdc6d461ba6e76dfea5ae7a",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_Mouth_Cavity.asset",
+        "bytes": 80192,
+        "sha256": "e76f149dac27141a22b88c4524c33860ec6573b0e58c6bc6e5dcf1f764b2565e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_Mouth_Cavity.asset.meta",
+        "bytes": 188,
+        "sha256": "920df2bb78e9dafc63c478feb15a49494eeb1814f2664900bcf2f344b666ea56",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_RefUpperPosterior_-1.asset",
+        "bytes": 30187,
+        "sha256": "20372454903016a2b9b3ebd69287a8e4147b6d081271d4b3243af853750fd478",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_RefUpperPosterior_-1.asset.meta",
+        "bytes": 188,
+        "sha256": "24adf54dd41abdcf025465d1745b8f83e5b58f1c663fac7465a48db2529f13d3",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_RefUpperPosterior_1.asset",
+        "bytes": 30184,
+        "sha256": "84e8398ffac66c34fd752d3d7bcb2c607b94f9dca47c81dc7eac072e00a9f4e2",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_RefUpperPosterior_1.asset.meta",
+        "bytes": 188,
+        "sha256": "791893d7b38bfab243a075fe18af03886001982417dc7cb7cb06b24a98fbf59b",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_Tongue.asset",
+        "bytes": 145855,
+        "sha256": "5f207b3d10fbbcf22cd2e94c547531195213f7e45b7b3071208dc4e4a41df216",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_Tongue.asset.meta",
+        "bytes": 188,
+        "sha256": "b08b1f5e6d952f55d6ea186a503832b3e36f6b65292710ade36d92bd3a67a75e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperGum.asset",
+        "bytes": 19110,
+        "sha256": "3deddfd65bea37d04605202219daa25afe3f4a12664133660b8f4641a21f5266",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperGum.asset.meta",
+        "bytes": 188,
+        "sha256": "671c0b6168ea633c2eb960ffb6d682a96b3164668b4ba7377c4b3885a157a486",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_-1_0.asset",
+        "bytes": 32769,
+        "sha256": "826dc7fd4a690de29e6199cefaca2caab8a18403393686352830a701f19f07a4",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_-1_0.asset.meta",
+        "bytes": 188,
+        "sha256": "94d971ad3973e9a3df35bb3388a8a0af45e722668c2f4fc90b403f9fbf3a8b6e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_-1_1.asset",
+        "bytes": 32768,
+        "sha256": "dc60dff0d8012d0ea6521be9b9fc72f395716829da5597e6d6055e247c9e8002",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_-1_1.asset.meta",
+        "bytes": 188,
+        "sha256": "21fce2690ae6a2b7612f1a5ac4f9421205feb5199018d7d41a12333c2fddd288",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_-1_2.asset",
+        "bytes": 32770,
+        "sha256": "f06cf21df7fe5d54acc0e9042c80dc35d19f2333a20a274c3d3a111c2deaf04d",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_-1_2.asset.meta",
+        "bytes": 188,
+        "sha256": "ca8d1b46d2271cc58c69a4e4e3a4974f3c37bb43438f3abe17ba338d7225998f",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_-1_3.asset",
+        "bytes": 32768,
+        "sha256": "6c440e6f2d9af6a20edc706bd21abb47508d33b3bd6165b7eae6d2216f0d0846",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_-1_3.asset.meta",
+        "bytes": 188,
+        "sha256": "ce92d21ed5bd5b62720bdff3221acc4216514509e421b40e7102ea83ecbf1a77",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_1_0.asset",
+        "bytes": 32764,
+        "sha256": "c42e8014f97f6f44e7c4222f1b6531d230415126f7004d6ceb6e36e15bee6a63",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_1_0.asset.meta",
+        "bytes": 188,
+        "sha256": "7a05b2c3a0e986c90d5bc1c3b131552b36eedcbd23b69b3ee3f72ce6006a85b5",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_1_1.asset",
+        "bytes": 32768,
+        "sha256": "ce25e0f55d276415a994b08d5d3e6aeb282b5220f57181c8e5a474321aa377b0",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_1_1.asset.meta",
+        "bytes": 188,
+        "sha256": "4fe46dfab6cc15e0615efe19a066b70693c0bec3a301fe8fb35457c784de3666",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_1_2.asset",
+        "bytes": 32770,
+        "sha256": "9e2bf53b68d711c716a588eb549cfd6c4d22a70f839432c1074d96ef1b59eb67",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_1_2.asset.meta",
+        "bytes": 188,
+        "sha256": "a095261fda351b08a1a4377b81c6fef463138af22eef1715a653ac9f428a7c11",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_1_3.asset",
+        "bytes": 32768,
+        "sha256": "40349a2bafe5e45754e90e0132dd267054e941294a91b0cd783b4da23dde6f37",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_UpperTooth_1_3.asset.meta",
+        "bytes": 188,
+        "sha256": "39843fa6e169dac6a7bbcaa6ec0093c5b9ededa5500ac1d866e825323a6a5896",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerGum.asset",
+        "bytes": 41100,
+        "sha256": "b3ad11a501af46b73ec81929ef63f228389a87a1e787350339aa2e744efaa01d",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerGum.asset.meta",
+        "bytes": 188,
+        "sha256": "34f3515cd66869749160d24e67dd5856fbc39d157649c27f3b97a30961819a38",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_-1_0.asset",
+        "bytes": 32766,
+        "sha256": "276fe3671267bba00cd2605a64a2dd0005d2306fa154f1acd884e013c528436c",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_-1_0.asset.meta",
+        "bytes": 188,
+        "sha256": "361681a8e2c3ec3cbfb787c8584feb46f1d00a9a0b44828cacd7b71699a25051",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_-1_1.asset",
+        "bytes": 32773,
+        "sha256": "a62d460fc02efc896dc723b9e9efc8a1be272f496e8a62b699639b5451c84430",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_-1_1.asset.meta",
+        "bytes": 188,
+        "sha256": "e2e99a58665c1e466532708304f72cac64476a0de486ef32ac3a7278d338c7df",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_-1_2.asset",
+        "bytes": 32762,
+        "sha256": "faeb89e070fb5494d537040d53f7fc42195ffd7f401c371ac92b0f83bf32f01f",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_-1_2.asset.meta",
+        "bytes": 188,
+        "sha256": "1974a4c5fcbc95bc2c0ec78215c5796f8a522e8705e7fbb062dac1e7afd12875",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_-1_3.asset",
+        "bytes": 32767,
+        "sha256": "812729493685a7a996c92e40a7778deab2e8a52fe6a5cfc1ca9e762dfcba90d6",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_-1_3.asset.meta",
+        "bytes": 188,
+        "sha256": "9a82e3934939eba5b81e6faed3cc7c574cb19cdcf483861c3a2f6b397ee6c11d",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_1_0.asset",
+        "bytes": 32766,
+        "sha256": "8be82ad14bd48a5c04fc53a85fba9db2b4f1db3f6bb29b060ff67ae206e5149c",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_1_0.asset.meta",
+        "bytes": 188,
+        "sha256": "aaecb1b576b556c23a6d23f88470d18c8d60776aaec0c0662d98a0c7c5c1998c",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_1_1.asset",
+        "bytes": 32773,
+        "sha256": "8ffb19528568e2929d2f5f39519962fdede87d414cebd86954cdb190a1d8db94",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_1_1.asset.meta",
+        "bytes": 188,
+        "sha256": "cb97a9cda60437abd926d1bc73fafff43314ea4590880bf00cf104a5c0eeb90a",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_1_2.asset",
+        "bytes": 32762,
+        "sha256": "89ac37ca44be19c4939f144ce76c4185d0dd0d7f8a0bf86d4d92e3ea761c555b",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_1_2.asset.meta",
+        "bytes": 188,
+        "sha256": "0a82f8325153362b20005b7ac383af7c001ff43b3163dc0aeb0ad917770989ef",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_1_3.asset",
+        "bytes": 32767,
+        "sha256": "d0db06fdcd1c404ca528a40bea84692a0f60c0a10d1fbe01cb361fd934e34643",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Derived/Meshes/Neutral_Impulse_WideLowerTooth_1_3.asset.meta",
+        "bytes": 188,
+        "sha256": "2a887ced1c11e815fc3b2299d74e46102ff19ec42969af14602682839a4d64d9",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Impulse_Neutral.fbx",
+        "bytes": 101150316,
+        "sha256": "e727fea223506682bc6ecfe3e6522467eb2a5dcda058338b4a387128ef9874eb",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/Impulse_Neutral.fbx.meta",
+        "bytes": 2891,
+        "sha256": "727c823663f20aebd0fba425ef9391220471ebd1a60d21910ffa15fac406ac32",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/corner_normals.f32",
+        "bytes": 56355108,
+        "sha256": "78cc50c5230d0f9f779be9c34aa648198aa890840d2ed1126633a8b802faf5cf",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/corner_normals.f32.meta",
+        "bytes": 155,
+        "sha256": "eee389fdee499f997967b053a94a3adc26c5518b6de3284ab663167c35c4789d",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/import_requirements.json",
+        "bytes": 655,
+        "sha256": "7d16d2d96e052ec17ba6e381533b0f463d62c6caa43618cc1c7703ddcaabbbad",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/import_requirements.json.meta",
+        "bytes": 158,
+        "sha256": "01d7682b1d17351fe98ebdf46d5ad2a600cc9690eef772f8cb9afdede99f8a54",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/materials.json",
+        "bytes": 60821,
+        "sha256": "ca7a544cc7211b187a34a027828c79c1b76f65e411503171648208f370e7cb9f",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/materials.json.meta",
+        "bytes": 158,
+        "sha256": "44cbd4713ea783b1aa3cb5188274be702914d7b030fb3b8ab1f6cfe0d93d9f5e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/mesh_manifest.json",
+        "bytes": 60675,
+        "sha256": "bf992a9a1e5b3c404b485c7264a3d1435d75af0c6c6863571abae865e47414b1",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/mesh_manifest.json.meta",
+        "bytes": 158,
+        "sha256": "ff50467aaae8105e9b69efb472263e4974b1f6aba6239077f06cb49d08875794",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/neutral_manifest.json",
+        "bytes": 5283,
+        "sha256": "740c5439cdc74761847188a9e9234d97fbc0b9966df017ee1d2a4a7f2f1c9df3",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/neutral_manifest.json.meta",
+        "bytes": 158,
+        "sha256": "061e89941e3e934cde73908071223eea5b2d1ad76dd16897242191e031c34887",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/normal_stream.json",
+        "bytes": 11635,
+        "sha256": "3b76437888940be76099f214cdd82516f81937f45b37a308cb6a89dc83302bfc",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/normal_stream.json.meta",
+        "bytes": 158,
+        "sha256": "85e5e9887bae1ed20c55c1466f6ff3d8212c79833757f62ffdd0a87e4e07addf",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/review_settings.json",
+        "bytes": 3000,
+        "sha256": "8d36840003cda88b778b27aedb4269d4fb95871758129813abdbf894bd9a92ac",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/review_settings.json.meta",
+        "bytes": 158,
+        "sha256": "34c3d093cf686c0b1745d6f5942397924bf2c722dcfd8f47d2bc68109cadcd5c",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures.meta",
+        "bytes": 169,
+        "sha256": "ce41dae9b0a0cdf10aa086cb00e90efebb25cfd2d7a397e2f59d337c616f634b",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/Color_07f59ce418c1_c7c781d4cb.jpg",
+        "bytes": 8447091,
+        "sha256": "c7c781d4cb8a3514cce9680037f959ea558b6b82f5a9d3d481d600b671a72ce3",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/Color_07f59ce418c1_c7c781d4cb.jpg.meta",
+        "bytes": 3009,
+        "sha256": "b63b763c33d8b8e70a2b45ff1da32271e48b5c7b92c581507f213c94af1ffd17",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/NormalGL_07f59ce418c1_df1d4d0d32.png",
+        "bytes": 2738857,
+        "sha256": "df1d4d0d32770fef0d7c1806fe0cd18f7448da066a05ee9a20d7436fff25e685",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/NormalGL_07f59ce418c1_df1d4d0d32.png.meta",
+        "bytes": 3009,
+        "sha256": "b2270bf51ef54eb21e326e49c8fc0825d02cca91675851138f7d842cd42bcdd7",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/ORM_07f59ce418c1_401c8bcbe6.jpg",
+        "bytes": 1636018,
+        "sha256": "401c8bcbe6756d90e26d208490c6c8adb7c5a966999a78b02e242ecfc31d9593",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/ORM_07f59ce418c1_401c8bcbe6.jpg.meta",
+        "bytes": 3009,
+        "sha256": "95d9b4047e9d97a1a776c73191b31f74f48045c6c0074e711c0f8157b3df4661",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/inner_albedo_000.png_3841c10a4f.png",
+        "bytes": 681597,
+        "sha256": "3841c10a4fc426863e4c0cc88d6790a7a2ba5567bc01c54c862ee49e439c7922",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/inner_albedo_000.png_3841c10a4f.png.meta",
+        "bytes": 3009,
+        "sha256": "4ae8b85222e4158e982912957fcf371b6766eeec1db59729273c2d09a4688560",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/inner_albedo_025.png_3841c10a4f.png",
+        "bytes": 681597,
+        "sha256": "3841c10a4fc426863e4c0cc88d6790a7a2ba5567bc01c54c862ee49e439c7922",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/inner_albedo_025.png_3841c10a4f.png.meta",
+        "bytes": 3009,
+        "sha256": "b03406dc1eb0e1718c1dbe7681c677b924e5102c8e0ef436f4a62c471c5a15ef",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/inner_roughness_000.png_e5e8d95a5e.png",
+        "bytes": 32045,
+        "sha256": "e5e8d95a5e8aaf4ffbd4165acba61a77dc8152d42c7c0ca517df857e488e6f6d",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/inner_roughness_000.png_e5e8d95a5e.png.meta",
+        "bytes": 3009,
+        "sha256": "558b1a7b9c2c71a4ea2ae5ac2608fb58ea959772387f0a9d196b1b451f9f75f1",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_albedo_000.png_54b3e3da47.png",
+        "bytes": 181363,
+        "sha256": "54b3e3da47af71b0ef097e91a210b91bd4ee646d9f186e2f1f99a9705dee7f18",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_albedo_000.png_54b3e3da47.png.meta",
+        "bytes": 3009,
+        "sha256": "610ed625d8cb482607b9bfcf8a051f676a57a5f2ca227b5df122844c1b57bf4c",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_inner_albedo_000.png_4434bf66ca.png",
+        "bytes": 20929,
+        "sha256": "4434bf66ca22b165d4044c074cd961df0b9a7f93985fabeb10d14f393255e077",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_inner_albedo_000.png_4434bf66ca.png.meta",
+        "bytes": 3009,
+        "sha256": "77081680d51b06e2cd642fce919c0dd41db740a43c81d9b381e64ba89aad1e91",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_inner_albedo_025.png_b375c7ab0e.png",
+        "bytes": 21231,
+        "sha256": "b375c7ab0eb4f8c90a77b502a6cab6ea2481147893b95e373c1bd6958d73ed3e",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_inner_albedo_025.png_b375c7ab0e.png.meta",
+        "bytes": 3009,
+        "sha256": "3545b8cf9d31d3b49a5e23fdda916d02576111da3ce7e8ebddb72a51b72e9d94",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_inner_roughness_000.png_ae271f49fa.png",
+        "bytes": 7124,
+        "sha256": "ae271f49fa9e8d75600880aec9f85477ad6098e41e973c97a6c8bc32b5b52fbf",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_inner_roughness_000.png_ae271f49fa.png.meta",
+        "bytes": 3009,
+        "sha256": "1e793a4c65686382ce84b1530c7b8fe00d987cc90b5683d7537b6c4479d2a6e4",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_roughness_000.png_376e5b0d43.png",
+        "bytes": 51031,
+        "sha256": "376e5b0d437d58dad05244b41e57733243dff99bac02756077890b1db8d64ebe",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/lip_roughness_000.png_376e5b0d43.png.meta",
+        "bytes": 3009,
+        "sha256": "f3372bf2e694e653353805b7226c469036964e3bbce4d35eff2d63fdf1a73c9a",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/skin_albedo_000.png_68ff1f4cb4.png",
+        "bytes": 2326629,
+        "sha256": "68ff1f4cb46f5d0e003da2cbaa1b8497e56993ec07edb5465056e83f340f15e3",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/skin_albedo_000.png_68ff1f4cb4.png.meta",
+        "bytes": 3009,
+        "sha256": "6d836a2dc115399e2f9e5cfd25cc80a4655c534fb438733ea123c4b595478bd5",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/skin_roughness_000.png_cb74d3cb71.png",
+        "bytes": 700771,
+        "sha256": "cb74d3cb71c520b49f86da6203110f25767b4b8cc6d118f31ddedf7247a6b128",
+        "matches_scoped_acceptance": true
+      },
+      {
+        "path": "client/Assets/Dvoroviki/ImpulseRuntime/Art/textures/skin_roughness_000.png_cb74d3cb71.png.meta",
+        "bytes": 3009,
+        "sha256": "1e05e408cc8d25d5734ea2ea1b481b21d3f01c199f80eb4f06052cdab9c2d780",
+        "matches_scoped_acceptance": true
+      }
+    ],
+    "policy": "Use existing accepted static prefab and its26 meshes unchanged. No dependency on old NOT_READY neutral_manifest status; scoped acceptance and exact file pins are binding."
+  },
+  "hair": {
+    "canonical_source": {
+      "path": "art/impulse_model_v001/character_prep_v001/hair_tripo_v004/Impulse_Hair_Reference_Asset.blend",
+      "bytes": 81174568,
+      "sha256": "df987efb6d34394981489d585ef185697860b9a3e02c315231a0e0d14c302610"
+    },
+    "attachment": {
+      "head_to_control": [
+        [
+          -0.9999998807907104,
+          -3.814231968135573e-05,
+          -0.00046460761222988367,
+          0.0035529218148440123
+        ],
+        [
+          -0.00046617051702924073,
+          0.08214333653450012,
+          0.9966206550598145,
+          0.12258365005254745
+        ],
+        [
+          1.5099882944014098e-07,
+          0.9966205954551697,
+          -0.0821433812379837,
+          -0.016983062028884888
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "control_to_hair": [
+        [
+          1.0,
+          6.874182280802894e-15,
+          -9.454666460547226e-16,
+          3.3306690738754696e-16
+        ],
+        [
+          1.3022144770651316e-15,
+          1.0,
+          -2.03391118305655e-15,
+          1.861620926857377e-11
+        ],
+        [
+          9.49789478701035e-16,
+          -7.042059128751013e-15,
+          1.0,
+          -4.470354086905104e-10
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "source_hair_co_sha256": "9cb46e8ae71a91e21337d246ca71ab10d34687da2ca00917ef8bce5aa079845c",
+      "main_color": [
+        0.08,
+        0.028,
+        0.01,
+        1.0
+      ],
+      "accent_color": [
+        0.018,
+        0.45,
+        0.65,
+        1.0
+      ]
+    },
+    "blender_preview_texture_caps": [
+      {
+        "source_image": "Color_07f59ce418c1",
+        "original_size": [
+          8192,
+          8192
+        ],
+        "derived_size": [
+          4096,
+          4096
+        ],
+        "reason": "New output texture cap4096; canonical image/file untouched; geometry not reduced"
+      }
+    ],
+    "unity_hair_policy": "Keep accepted existing mesh, UV, normal field, materials and attachment unchanged; no new hair payload or recolor",
+    "physics": "NOT_IMPLEMENTED_THIS_BLOCK"
+  },
+  "source_pins": [
+    {
+      "path": "art/impulse_model_v001/character_prep_v001/fidelity_restore_v008/Impulse_Master.blend",
+      "bytes": 37522899,
+      "sha256": "58c650983c3b6f437c8edeac3b9b10fb96992382f1c7ef614a4479955f84be64"
+    },
+    {
+      "path": "art/impulse_model_v001/character_prep_v001/hair_tripo_v004/Impulse_Hair_Reference_Asset.blend",
+      "bytes": 81174568,
+      "sha256": "df987efb6d34394981489d585ef185697860b9a3e02c315231a0e0d14c302610"
+    },
+    {
+      "path": "art/impulse_model_v001/character_prep_v001/skin_realism_v001/references/skin_02.png",
+      "bytes": 1700856,
+      "sha256": "969252aeba969ba4392c92f9da8925ecd5c2ca9f7ec6a8cded63f5678993ed17"
+    }
+  ],
+  "portable_files_only": [
+    "skin2_albedo.png",
+    "skin2_roughness.png",
+    "skin2_mask.png",
+    "manifest.json"
+  ],
+  "limitations": [
+    "Skin2 transfer requires owner review in real Unity show",
+    "Blender and Unity BRDF/lighting are not proven identical",
+    "No new subsurface scattering or micro-normal map; preserve canonical normal field",
+    "Not an animation/device/mobile performance acceptance",
+    "Blender previews use copied4K hair albedo to obey output cap; canonical8K hair source untouched",
+    "Freckles/cheek warmth are subtler than chosen skin2reference; density/contrast remains visual-review item"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "contract_version": "r1-wire-1.3.0",
+  "contract_revision": "r1-wire-1.3.0-e02.2-team-loadout01",
+  "file": "contract-v1.3-e02-loadout02.json",
+  "sha256": "a7fd5fe9faa613a98bf0e6d4b2e701a894b7bde4432fecea30e31510e11d74d3",
+  "source_baseline": "7e3482374025e5bff0387bc92ec80bd03c522c94",
+  "source_assignment": "DV-TEAM-LOADOUT01-SERVER-20261107",
+  "self_contained": true,
+  "required_extensions": [],
+  "proposals_active": false,
+  "owner_rules_active": "E01 owner21October rules preserved; E02 delivered25/34 implements existing GDD03/07 rules",
+  "runtime_acceptance": "SOURCE_TEAM_LOADOUT01_ONLY_NATIVE_BUILD_TEST_DEPLOYMENT_NOT_RUN",
+  "endpoint": {
+    "server_fixture": "http://127.0.0.1:18202",
+    "postgres_fixture": "127.0.0.1:18203"
+  },
+  "previous": [
+    {
+      "file": "contract-v1.3-e02-loadout01.json",
+      "sha256": "8faa7108a2a9697f8ad3204e96db5fc1ffa50452c943bd29308acf58abf5a627",
+      "status": "PRESERVED_NEGATIVE_INTERNAL_REVISION_E02_1_MISMATCHES_DTO_E02_2"
+    },
+    {
+      "file": "contract-v1.3-e02.json",
+      "sha256": "4ebeb96ee40dee7cc7ad711e58d6314f21bbb9255f620a4faebfea79703916e6",
+      "contract_revision": "r1-wire-1.3.0-e02.1"
+    },
+    {
+      "file": "contract-v1.3-e01-r3.json",
+      "sha256": "91c6ba25940b1e538eedaabf3056809592060daaa8458ff95c7e8848a55987e5",
+      "commit": "a249541f80200dd7595ed444f8aa2e79759e41ad"
+    },
+    {
+      "file": "contract-v1.3-e01.json",
+      "sha256": "a2bf290d30483d286bb6edaafe2c9f974b4fd3ded89bfe3a500e18a222e43a32",
+      "commit": "5dad267c437fdd93e9283843af5ce32f9f3f7288"
+    },
+    {
+      "file": "contract-v1.2-cf06.json",
+      "sha256": "7539ddbb54164d65c9c570b36969fc13f2a16816478cd9a6b08d06998ad22ee0"
+    },
+    {
+      "file": "contract-v1.2.json",
+      "sha256": "699c112340e790fbf3fa5eb6e971df53fead378b597a91b4f2ef28841eace4dc"
+    },
+    {
+      "file": "contract-v1.1.json",
+      "sha256": "f456d7ef1aac377d3b633742ea08952cf8bf2b7095bcf8dba14a46d99483cf7d"
+    },
+    {
+      "file": "contract-v1.json",
+      "sha256": "b30088be2e74342ddeec7264512953bb0758170936380130a1ea25287ceae839"
+    }
+  ],
+  "status": "SOURCE_PAIRED_PROFILE_EQUIPMENT_READBACK"
+}

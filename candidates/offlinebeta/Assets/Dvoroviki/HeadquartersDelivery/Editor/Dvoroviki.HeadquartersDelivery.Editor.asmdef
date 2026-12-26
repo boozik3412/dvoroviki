@@ -1,0 +1,20 @@
+{
+  "name": "Dvoroviki.HeadquartersDelivery.Editor",
+  "rootNamespace": "Dvoroviki.HeadquartersDelivery.Client.Editor",
+  "references": [
+    "Dvoroviki.HeadquartersDelivery.Client",
+    "Dvoroviki.WalkConsumer.Client",
+    "Dvoroviki.Headquarters.Client",
+    "Dvoroviki.Headquarters.Editor",
+    "Dvoroviki.ImpulseRuntime.Client"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Headquarters.dll", "Progression.dll"],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

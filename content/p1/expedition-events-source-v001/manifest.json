@@ -1,0 +1,132 @@
+{
+  "manifest_kind": "local_expedition_event_sources",
+  "manifest_version": 1,
+  "schema_version": 1,
+  "fixture_kind": "local_expedition_event",
+  "created_on": "2026-10-07",
+  "runtime_schema": false,
+  "region_label": "Меловые кварталы",
+  "region_id": null,
+  "statuses": {
+    "content_status": "draft",
+    "editorial_status": "editorial_pending",
+    "rights_status": "rights_review_pending",
+    "owner_status": "owner_acceptance_pending",
+    "runtime_status": "NOT_RUN"
+  },
+  "source_contract": {
+    "checked_main": "ccacb96f31457bac6ab0bb9d22553a50ccf4d6d1",
+    "packet_sha256": "3629bb668a4cd1eaeb1487239087aafd95047e7ece6442d8d5eddaad3e2e3292",
+    "inputs_manifest_sha256": "9a02745f27df4a7de607aa6413b3ff160b4037eca0dd946de08e46ec516216b1"
+  },
+  "files": [
+    {
+      "path": "content/p1/expedition-events-source-v001/SCHEMA.md",
+      "bytes": 9233,
+      "sha256": "f6e61235cdf0ca51fc7eeec02bb3dad4d9e7603ff6792818288b4846de33080e"
+    },
+    {
+      "path": "content/p1/expedition-events-source-v001/event500.json",
+      "bytes": 2032,
+      "sha256": "2124cc39b77e783e22e683c6c2d0aa555a5eaf6d3d5e5fa9c8c99e343598e031"
+    },
+    {
+      "path": "content/p1/expedition-events-source-v001/event1500.json",
+      "bytes": 3901,
+      "sha256": "f90fd38a263f8c2061395ce5023f33f1b3e49daaae624f5ab71f5f1dc72da033"
+    },
+    {
+      "path": "content/p1/expedition-events-source-v001/event3000.json",
+      "bytes": 3734,
+      "sha256": "572b0b6c78a1ea8fb2ab62151d198d93815c12099b165d93c25a6f889f2b1e2c"
+    },
+    {
+      "path": "content/p1/expedition-events-source-v001/event5000.json",
+      "bytes": 4386,
+      "sha256": "0ca9ca66ab85801866c62c5de9e6e40faffc9aa0737cb90c8822e7aa6735b3f0"
+    }
+  ],
+  "source_inputs": [
+    {
+      "path": "content/p1/expedition-editorial-v001/EVENTS.md",
+      "bytes": 17186,
+      "sha256": "ed1458584ee33ea53a0cf5fc6eb0bde9e1edf321764e795f161e72be5eccbae2"
+    },
+    {
+      "path": "content/p1/expedition-editorial-v001/MANIFEST.json",
+      "bytes": 5501,
+      "sha256": "984ebf177918e55bcafbee92c095072c84d293e1cbd5cdc117c0af08b64f5827"
+    },
+    {
+      "path": "docs/17_prototype_content.md",
+      "bytes": 13184,
+      "sha256": "b10f9101ee9fd1d406c0821d3f9fb450842cf8ad122abb7622322b4addd1ad60"
+    },
+    {
+      "path": "docs/03_activity_expeditions.md",
+      "bytes": 13640,
+      "sha256": "ad0cc1ce9edf2a434bcf7d7c2f937f8866feb22897c9c50042722fac8dfb53e1"
+    },
+    {
+      "path": "reports/DV-CONTENT003-HANDOFF/HANDOFF.md",
+      "bytes": 15817,
+      "sha256": "1263b1ac0b7d2312e297abf576f587bc1dd10ad18fb8c87764d27ecd5610d257"
+    }
+  ],
+  "events": [
+    {
+      "source_id": "EVENT-001",
+      "path": "content/p1/expedition-events-source-v001/event500.json",
+      "node_order": 1,
+      "threshold": 500,
+      "runtime_event_id": null,
+      "guaranteed_categories": ["Наклейка в журнал"]
+    },
+    {
+      "source_id": "DV-CONTENT002-E1500",
+      "path": "content/p1/expedition-events-source-v001/event1500.json",
+      "node_order": 2,
+      "threshold": 1500,
+      "runtime_event_id": null,
+      "guaranteed_categories": ["Предмет для комнаты"]
+    },
+    {
+      "source_id": "DV-CONTENT002-E3000",
+      "path": "content/p1/expedition-events-source-v001/event3000.json",
+      "node_order": 3,
+      "threshold": 3000,
+      "runtime_event_id": null,
+      "guaranteed_categories": ["Модуль боковой специализации"]
+    },
+    {
+      "source_id": "DV-CONTENT002-E5000",
+      "path": "content/p1/expedition-events-source-v001/event5000.json",
+      "node_order": 4,
+      "threshold": 5000,
+      "runtime_event_id": null,
+      "guaranteed_categories": ["Фрагмент истории", "региональный сувенир"],
+      "story_fragment_available_for_both_replies": true
+    }
+  ],
+  "scope": {
+    "event_count": 4,
+    "panel_count": 12,
+    "reply_count": 8,
+    "threshold_unit": "accumulated_weighted_expedition_progress",
+    "progress_resets_between_days": false,
+    "progress_resets_between_nodes": false,
+    "additional_xp": 0,
+    "additional_sparks": 0,
+    "new_canonical_ids": 0,
+    "new_text": false,
+    "runtime_implemented": false
+  },
+  "open_contracts": [
+    "runtime_event_and_region_id_mapping",
+    "canonical_item_ids_and_art",
+    "module_effect_and_parameters",
+    "server_receipt_and_profile_region_node_grant",
+    "client_panels_replies_and_fragment_display",
+    "age_rights_owner_art_and_user_acceptance"
+  ]
+}

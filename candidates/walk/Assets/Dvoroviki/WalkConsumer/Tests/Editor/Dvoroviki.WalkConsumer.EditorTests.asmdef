@@ -1,0 +1,22 @@
+{
+  "name": "Dvoroviki.WalkConsumer.EditorTests",
+  "rootNamespace": "Dvoroviki.WalkConsumer.Client.Tests.Editor",
+  "references": [
+    "Dvoroviki.WalkConsumer.Client",
+    "Dvoroviki.WalkConsumer.Editor",
+    "Dvoroviki.Headquarters.Client",
+    "Dvoroviki.Activity.Client",
+    "Dvoroviki.ActivityDelivery.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Headquarters.dll", "Progression.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

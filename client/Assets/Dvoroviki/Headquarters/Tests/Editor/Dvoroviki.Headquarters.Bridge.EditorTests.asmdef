@@ -1,0 +1,25 @@
+{
+  "name": "Dvoroviki.Headquarters.Bridge.EditorTests",
+  "rootNamespace": "Dvoroviki.Headquarters.Client.Tests.Editor",
+  "references": [
+    "Dvoroviki.Headquarters.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Headquarters.dll",
+    "Progression.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

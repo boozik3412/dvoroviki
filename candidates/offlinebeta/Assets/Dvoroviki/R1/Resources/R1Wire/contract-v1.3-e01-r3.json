@@ -1,0 +1,6624 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Дворовики R1 approved two-arena server contract E01",
+  "contract_version": "r1-wire-1.3.0",
+  "status": "FROZEN_WIRE_CHECKPOINT_NOT_RUNTIME_ACCEPTANCE",
+  "encoding": "UTF-8 JSON, snake_case, UTC RFC3339, UUID, nonnegative integer revisions and rewards",
+  "http_base": "/v1",
+  "fixture_endpoint": "http://127.0.0.1:18197",
+  "http": [
+    {
+      "method": "GET",
+      "path": "/health/live",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "none",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/capabilities",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/Capabilities"
+      },
+      "auth": "none",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/auth/challenges",
+      "request": {
+        "$ref": "#/$defs/ChallengeRequest"
+      },
+      "response": {
+        "$ref": "#/$defs/Challenge"
+      },
+      "auth": "none",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/auth/sessions",
+      "request": {
+        "$ref": "#/$defs/SessionRequest"
+      },
+      "response": {
+        "$ref": "#/$defs/Session"
+      },
+      "auth": "none",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/auth/recovery",
+      "request": {
+        "$ref": "#/$defs/RecoveryRequest"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "recovery_code",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/auth/recovery-kit",
+      "request": {
+        "$ref": "#/$defs/Empty"
+      },
+      "response": {
+        "$ref": "#/$defs/RecoveryKit"
+      },
+      "auth": "account_manage_recent",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/auth/revoke",
+      "request": {
+        "$ref": "#/$defs/Empty"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/account/profiles",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/ProfileList"
+      },
+      "auth": "account_manage_recent",
+      "query": {
+        "$ref": "#/$defs/ProfileListQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/account/profiles",
+      "request": {
+        "$ref": "#/$defs/ProfileCreate"
+      },
+      "response": {
+        "$ref": "#/$defs/ProfileSummary"
+      },
+      "auth": "account_manage_recent",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/v1/account",
+      "request": {
+        "$ref": "#/$defs/Empty"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "account_manage_recent",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/profile",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/ProfileState"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/v1/profile",
+      "request": {
+        "$ref": "#/$defs/Empty"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "account_manage_recent",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/profile/loadout",
+      "request": {
+        "$ref": "#/$defs/Loadout"
+      },
+      "response": {
+        "$ref": "#/$defs/ProfileState"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/profile/care",
+      "request": {
+        "$ref": "#/$defs/Care"
+      },
+      "response": {
+        "$ref": "#/$defs/Receipt"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/tickets",
+      "request": {
+        "$ref": "#/$defs/TicketRequest"
+      },
+      "response": {
+        "$ref": "#/$defs/Ticket"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/completions",
+      "request": {
+        "$ref": "#/$defs/Completion"
+      },
+      "response": {
+        "$ref": "#/$defs/Receipt"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/receipts/{receipt_id}",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/Receipt"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "receipt_id"
+        ],
+        "properties": {
+          "receipt_id": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/outbox",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/ProfileState"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/outbox/ack",
+      "request": {
+        "$ref": "#/$defs/OutboxAck"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/activity/start",
+      "request": {
+        "$ref": "#/$defs/ActivityStart"
+      },
+      "response": {
+        "$ref": "#/$defs/ActivityLease"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/activity/finish",
+      "request": {
+        "$ref": "#/$defs/ActivityFinish"
+      },
+      "response": {
+        "$ref": "#/$defs/Receipt"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/profile/import-mvp",
+      "request": {
+        "$ref": "#/$defs/Migration"
+      },
+      "response": {
+        "$ref": "#/$defs/ProfileState"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/matches",
+      "request": {
+        "$ref": "#/$defs/MatchJoin"
+      },
+      "response": {
+        "$ref": "#/$defs/MatchReference"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/matches/{match_id}/connect-ticket",
+      "request": {
+        "$ref": "#/$defs/Empty"
+      },
+      "response": {
+        "$ref": "#/$defs/ConnectTicket"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "match_id"
+        ],
+        "properties": {
+          "match_id": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/matches/{match_id}",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/MatchSnapshot"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "match_id"
+        ],
+        "properties": {
+          "match_id": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/matches/{match_id}/result",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/MatchSnapshot"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "match_id"
+        ],
+        "properties": {
+          "match_id": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/communities",
+      "request": {
+        "$ref": "#/$defs/CommunityCreate"
+      },
+      "response": {
+        "$ref": "#/$defs/Membership"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/invites",
+      "request": {
+        "$ref": "#/$defs/InviteRequest"
+      },
+      "response": {
+        "$ref": "#/$defs/Invite"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/memberships",
+      "request": {
+        "$ref": "#/$defs/MembershipRequest"
+      },
+      "response": {
+        "$ref": "#/$defs/Membership"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/v1/memberships/{membership_key}",
+      "request": {
+        "$ref": "#/$defs/Empty"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "membership_key"
+        ],
+        "properties": {
+          "membership_key": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/leaderboards",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/Leaderboard"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/LeaderboardQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/blocks",
+      "request": {
+        "$ref": "#/$defs/Block"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reports",
+      "request": {
+        "$ref": "#/$defs/Report"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/shared-events",
+      "request": {
+        "$ref": "#/$defs/Share"
+      },
+      "response": {
+        "$ref": "#/$defs/ShareResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/content/manifest",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/ContentManifest"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/purchases/verify",
+      "request": {
+        "$ref": "#/$defs/PurchaseVerify"
+      },
+      "response": {
+        "$ref": "#/$defs/Entitlement"
+      },
+      "auth": "account_manage_recent",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/purchases/restore",
+      "request": {
+        "$ref": "#/$defs/Empty"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "account_manage_recent",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/profile/care-state",
+      "response": {
+        "$ref": "#/$defs/CareState"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "request": null,
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/profile/redraw",
+      "request": {
+        "$ref": "#/$defs/HeroChoice"
+      },
+      "response": {
+        "$ref": "#/$defs/ProfileState"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/profile/recruit",
+      "request": {
+        "$ref": "#/$defs/HeroChoice"
+      },
+      "response": {
+        "$ref": "#/$defs/ProfileState"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/nearby/complete",
+      "request": {
+        "$ref": "#/$defs/NearbyCompletion"
+      },
+      "response": {
+        "$ref": "#/$defs/NearbyResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/localities",
+      "response": {
+        "$ref": "#/$defs/Localities"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "request": null,
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/memberships",
+      "response": {
+        "$ref": "#/$defs/MembershipList"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "request": null,
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/communities/{community_id}",
+      "response": {
+        "$ref": "#/$defs/GroupView"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "community_id"
+        ],
+        "properties": {
+          "community_id": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "request": null,
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/invites/preview",
+      "request": {
+        "$ref": "#/$defs/InvitePreviewRequest"
+      },
+      "response": {
+        "$ref": "#/$defs/GroupView"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/profile/invitations",
+      "request": {
+        "$ref": "#/$defs/InvitationPreference"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/families",
+      "request": {
+        "$ref": "#/$defs/FamilyCreate"
+      },
+      "response": {
+        "$ref": "#/$defs/FamilyMembership"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/families/invites",
+      "request": {
+        "$ref": "#/$defs/InviteRequest"
+      },
+      "response": {
+        "$ref": "#/$defs/FamilyInvite"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/v1/families/join",
+      "request": {
+        "$ref": "#/$defs/FamilyJoin"
+      },
+      "response": {
+        "$ref": "#/$defs/FamilyMembership"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/shared-events",
+      "response": {
+        "$ref": "#/$defs/SharedFeed"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/SharedFeedQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "request": null,
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/v1/shared-events/{shared_event_id}",
+      "request": {
+        "$ref": "#/$defs/Empty"
+      },
+      "response": {
+        "$ref": "#/$defs/MutationResult"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "shared_event_id"
+        ],
+        "properties": {
+          "shared_event_id": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/purchases",
+      "response": {
+        "$ref": "#/$defs/EntitlementList"
+      },
+      "auth": "account_manage_recent",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "query_encoding": "RFC3986 URL-encoded single string value per parameter; unknown/duplicate keys rejected",
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [],
+        "properties": {}
+      },
+      "request": null,
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/matches/{match_id}/replay",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/MatchReplay"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "match_id"
+        ],
+        "properties": {
+          "match_id": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/activity/leases/{lease_id}",
+      "request": null,
+      "response": {
+        "$ref": "#/$defs/LeaseStatus"
+      },
+      "auth": "profile_session",
+      "query": {
+        "$ref": "#/$defs/EmptyQuery"
+      },
+      "path_parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "lease_id"
+        ],
+        "properties": {
+          "lease_id": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      },
+      "success_status": 200,
+      "error_response": {
+        "$ref": "#/$defs/Error"
+      }
+    }
+  ],
+  "websocket": {
+    "path": "/v1/ws",
+    "subprotocol": "dvoroviki.r1.v1",
+    "first_frame": {
+      "$ref": "#/$defs/ConnectFrame"
+    },
+    "client_frame": {
+      "$ref": "#/$defs/MatchCommand"
+    },
+    "server_frames": [
+      {
+        "$ref": "#/$defs/MatchSnapshot"
+      },
+      {
+        "$ref": "#/$defs/MatchReply"
+      },
+      {
+        "$ref": "#/$defs/Error"
+      },
+      {
+        "$ref": "#/$defs/Legacy12MatchReply"
+      },
+      {
+        "$ref": "#/$defs/Legacy11MatchReply"
+      }
+    ],
+    "first_frame_timeout_ms": 5000,
+    "ticket_ttl_seconds": 30,
+    "max_frame_bytes": 16384,
+    "max_inputs_per_second": 20,
+    "one_connection_per_profile_match": true,
+    "live_opponent_never_replaced_by_bot": true,
+    "error_semantics": "MatchCommand with valid identity/id yields MatchReply ack/error; invalid envelope/rate/session/preconnect may yield standalone Error without recipient snapshot.",
+    "replay_only_client_frames": [
+      {
+        "$ref": "#/$defs/Legacy12MatchCommand"
+      },
+      {
+        "$ref": "#/$defs/Legacy11MatchCommand"
+      }
+    ],
+    "legacy_replay_semantics": "Connect only with current1.3 envelope. A1.2/1.1 command may ONLY replay an exact existing authenticated actor+command_id+canonical route/body hash. Old ACK/error and nested old snapshot remain byte-semantically unchanged; no new legacy command or timer is executed. Changed payload=>duplicate_payload; unknown=>unsupported_wire_version. Consumers must accept the typed legacy reply schemas only for their own saved legacy command."
+  },
+  "auth": {
+    "profile_selection": "Signed challenge pins optional private profile_key; default profile created on first valid device proof. account_manage requires fresh signed challenge, never family membership.",
+    "signing_text": "DV-R1-AUTH-V1\\n{challenge_id}\\n{client_nonce}\\n{challenge}",
+    "signature": "ECDSA NIST P-256 + SHA-256, SPKI DER public key, 64byte IEEE-P1363 signature",
+    "bearer": "Opaque random session, server stores hash. No X-Profile test header. No profile_id in game mutation payloads.",
+    "production": "Real channel/age/consent/provider policy unconfigured => real-users/social/purchase gates closed. Unknown age never grants online rights; internal synthetic fixture explicit."
+  },
+  "idempotency": {
+    "key": "authenticated subject + command_id (event_id/ticket/lease/match source also unique)",
+    "same_payload": "same stored reply, no second mutation/reward",
+    "changed_payload": "409 duplicate_payload",
+    "revision": "409 stale_revision + current_revision and authorized snapshot; no client merge",
+    "server_only_result": "Client cannot submit match_settled, winner, XP, scores or replacement board."
+  },
+  "errors": {
+    "http": {
+      "schema": 400,
+      "credential": 401,
+      "forbidden": 403,
+      "not_found": 404,
+      "state_conflict": 409,
+      "rate_limit": 429,
+      "unconfigured_or_temporarily_unavailable": 503
+    },
+    "codes": [
+      "invalid_schema",
+      "credential_invalid",
+      "challenge_invalid",
+      "session_expired",
+      "session_revoked",
+      "reauthentication_required",
+      "forbidden",
+      "not_found",
+      "duplicate_payload",
+      "stale_revision",
+      "already_in_match",
+      "wrong_turn",
+      "occupied",
+      "out_of_bounds",
+      "invalid_action",
+      "invalid_role",
+      "rate_limited",
+      "policy_required",
+      "age_policy_required",
+      "provider_unavailable",
+      "content_unavailable",
+      "upgrade_required",
+      "active_lease",
+      "capability_unavailable",
+      "overlap",
+      "ticket_expired",
+      "answer_invalid",
+      "membership_conflict",
+      "invite_invalid",
+      "switch_cooldown",
+      "not_settled"
+    ],
+    "schema": {
+      "$ref": "#/$defs/Error"
+    }
+  },
+  "session_states": [
+    "created",
+    "waiting",
+    "ready",
+    "running",
+    "resolving",
+    "settled",
+    "cancelled",
+    "interrupted"
+  ],
+  "rules": {
+    "chalk": {
+      "version": "chalk-duel-0.1.0",
+      "size": 5,
+      "line_length": 4,
+      "player_clock_ms": 60000,
+      "reconnect_grace_ms": 15000,
+      "event_priority": [
+        "already_terminal",
+        "current_clock_expiry",
+        "reconnect_deadline",
+        "new_command"
+      ],
+      "starter": "random first pair; alternate on rematch",
+      "draw_xp": 0,
+      "loss_xp": 0
+    },
+    "varezhka": {
+      "version": "varezhka-r1-1",
+      "participants": [
+        2,
+        3,
+        4
+      ],
+      "rounds": 3,
+      "round_ms": 30000,
+      "steps_per_round": 6,
+      "success_crossings": 2,
+      "roles": "executor i mod N, observer(i+1) mod N, support others; disconnected role transfer after10s, fewer than2 connected =>interrupted/no reward",
+      "private_hint": "Only current observer receives private_clue. No all-role sequence/seed/player profile identifiers in snapshots.",
+      "messages": [
+        "left",
+        "center",
+        "right",
+        "thanks",
+        "good_luck",
+        "well_done"
+      ]
+    },
+    "nearby_guest": "2–6 without guest accounts; manual result grants0XP/steps/currency/season score",
+    "automatics": {
+      "version": "automatics-r1-20261021.1",
+      "owner_approved": true,
+      "field": [
+        7,
+        5
+      ],
+      "start_positions": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "hp": 12,
+      "energy": 3,
+      "energy_max": 6,
+      "refill": 1,
+      "budget": 10,
+      "max_modules": 4,
+      "mandatory_modules": [
+        "move",
+        "impulse"
+      ],
+      "module_budget_cost": {
+        "move": 2,
+        "impulse": 3,
+        "shield": 2,
+        "repair": 3,
+        "dash": 3
+      },
+      "energy_cost": {
+        "move": 1,
+        "impulse": 2,
+        "shield": 2,
+        "repair": 3,
+        "dash": 2
+      },
+      "tick_ms": 500,
+      "ticks": 60,
+      "ordered_cards": 2,
+      "first_true_only": true,
+      "no_failed_action_fallthrough": true,
+      "simultaneous": true,
+      "shield_block": 2,
+      "impulse_damage": 2,
+      "impulse_manhattan_range": 2,
+      "repair_hp": 2,
+      "terminal": "BothKOdraw;oneKOotherwins;tick60higherHPelse draw. No ID/energy tie-break.",
+      "waiting_seconds": 120,
+      "disconnect": "Afterbothreadyprogramsimmutable;simulationcontinues;reconnectsamehistory/result;neverbotreplacement."
+    },
+    "rewards": {
+      "version": "r1-rewards-20261021.1",
+      "owner_approved": true,
+      "eligible_pvp_win_xp": 30,
+      "eligible_coop_success_xp": 30,
+      "draw_loss_incomplete_xp": 0,
+      "sparks": 0,
+      "positive_shared_daily": 5,
+      "auto_inside_shared": 2,
+      "coop_inside_shared": 2,
+      "first_settled_pair_or_composition": 2,
+      "practice_bot_cancel_interrupted_xp": 0,
+      "source_day": "UTC source start; activity is proved firstnativeintervalday; membership/squad/version fixed atleaseauthorization"
+    },
+    "hero_unlocks": {
+      "version": "r1-hero-unlocks-20261021.1",
+      "owner_approved": true,
+      "second_level": 4,
+      "third_level": 6,
+      "meaningful_days": 7,
+      "nonconsecutive": true,
+      "arena_day": false,
+      "reset": false
+    },
+    "seasons": {
+      "version": "r1-seasons-20261021.1",
+      "owner_approved": true,
+      "categories": [
+        "chalk",
+        "automatics",
+        "varezhka",
+        "adventure"
+      ],
+      "scopes": [
+        "home",
+        "yard",
+        "school",
+        "district",
+        "city",
+        "country"
+      ],
+      "days": 28,
+      "pvp": {
+        "win": 10,
+        "draw": 5,
+        "loss": 0,
+        "settled_daily": 5,
+        "auto_inside": 2,
+        "pair_first": 2
+      },
+      "varezhka": {
+        "success": 10,
+        "success_daily": 2,
+        "composition_first": 2
+      },
+      "adventure": {
+        "weighted_walk_max": 30,
+        "first_free_story": 10,
+        "first_new_puzzle": 10,
+        "max": 50
+      },
+      "publication": "D00UTCcutoff;accepted<cutoff/source_day<cutoff;delay1day;closedseasononelatecorrectionafter72h",
+      "privacy": {
+        "public_min": 20,
+        "closed_min": 3,
+        "round_to": 10,
+        "no_profile_links": true,
+        "common_avatars": true
+      }
+    }
+  },
+  "privacy": {
+    "scopes": [
+      "home",
+      "yard",
+      "school",
+      "district",
+      "city",
+      "country"
+    ],
+    "season_days": 28,
+    "public_min_cohort": 20,
+    "closed_min_cohort": 3,
+    "score_rounding": 10,
+    "publication": "daily, next UTC day; never fabricate small cohorts",
+    "pseudonym": "Independent per community/scope/season, common avatar catalogue; no cross-table profile identifiers",
+    "snapshots": "Only participant own match view; private_clue only observer; session/profile/receipt private to owner; memberships/block/invite/revoke checked at read and write"
+  },
+  "policy_gates": [
+    "real_users_age_consent_channel",
+    "production_content_approval",
+    "store_provider",
+    "pilot_acceptance"
+  ],
+  "$defs": {
+    "Error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "message_key",
+        "retryable",
+        "request_id"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "message_key": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "retryable": {
+          "type": "boolean"
+        },
+        "request_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "current_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "snapshot": {
+          "$ref": "#/$defs/MatchSnapshot"
+        }
+      }
+    },
+    "ChallengeRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "public_key_spki_base64",
+        "client_nonce",
+        "purpose"
+      ],
+      "properties": {
+        "public_key_spki_base64": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "client_nonce": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "purpose": {
+          "type": "string",
+          "enum": [
+            "profile_login",
+            "account_manage"
+          ]
+        },
+        "profile_key": {
+          "type": "string",
+          "format": "uuid"
+        }
+      }
+    },
+    "Challenge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "challenge_id",
+        "challenge",
+        "client_nonce",
+        "expires_utc",
+        "algorithm",
+        "signing_text"
+      ],
+      "properties": {
+        "challenge_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "challenge": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "client_nonce": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "expires_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "algorithm": {
+          "type": "string",
+          "enum": [
+            "ES256-SPKI-P1363"
+          ]
+        },
+        "signing_text": {
+          "type": "string",
+          "maxLength": 2048
+        }
+      }
+    },
+    "SessionRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "challenge_id",
+        "signature_base64"
+      ],
+      "properties": {
+        "challenge_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "signature_base64": {
+          "type": "string",
+          "maxLength": 256
+        }
+      }
+    },
+    "Session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "access_token",
+        "token_type",
+        "expires_utc",
+        "purpose",
+        "fixture_only",
+        "age_policy_state"
+      ],
+      "properties": {
+        "access_token": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "token_type": {
+          "type": "string",
+          "enum": [
+            "Bearer"
+          ]
+        },
+        "expires_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "purpose": {
+          "type": "string",
+          "enum": [
+            "profile_login",
+            "account_manage"
+          ]
+        },
+        "profile_key": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "fixture_only": {
+          "type": "boolean"
+        },
+        "age_policy_state": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "reviewed"
+          ]
+        }
+      }
+    },
+    "RecoveryRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recovery_code",
+        "new_public_key_spki_base64"
+      ],
+      "properties": {
+        "recovery_code": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "new_public_key_spki_base64": {
+          "type": "string",
+          "maxLength": 512
+        }
+      }
+    },
+    "RecoveryKit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recovery_code",
+        "one_time"
+      ],
+      "properties": {
+        "recovery_code": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "one_time": {
+          "type": "boolean"
+        }
+      }
+    },
+    "ProfileCreate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "alias_id",
+        "age_band"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "alias_id": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "age_band": {
+          "type": "string",
+          "enum": [
+            "child_7_9",
+            "child_10_12",
+            "older",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "ProfileSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profile_key",
+        "alias_id",
+        "revision",
+        "deletion_state"
+      ],
+      "properties": {
+        "profile_key": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "alias_id": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "deletion_state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "deleted"
+          ]
+        }
+      }
+    },
+    "ProfileList": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profiles"
+      ],
+      "properties": {
+        "profiles": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "$ref": "#/$defs/ProfileSummary"
+          }
+        }
+      }
+    },
+    "Hero": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hero_id",
+        "archetype",
+        "xp",
+        "level",
+        "stage",
+        "trust"
+      ],
+      "properties": {
+        "hero_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "archetype": {
+          "type": "string",
+          "enum": [
+            "impulse",
+            "bastion",
+            "glyph"
+          ]
+        },
+        "xp": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "stage": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "trust": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "ProfileState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "profile_key",
+        "heroes",
+        "active_hero_id",
+        "sparks",
+        "meaningful_days",
+        "inventory",
+        "pending_receipts",
+        "policy_gates"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "profile_key": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "heroes": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/Hero"
+          }
+        },
+        "active_hero_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "sparks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "meaningful_days": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "inventory": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        },
+        "pending_receipts": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/Receipt"
+          }
+        },
+        "policy_gates": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        },
+        "migration": {
+          "$ref": "#/$defs/MigrationBinding"
+        }
+      }
+    },
+    "Loadout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "hero_ids",
+        "active_hero_id",
+        "equipped_item_ids"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "hero_ids": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "format": "uuid"
+          }
+        },
+        "active_hero_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "equipped_item_ids": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        }
+      }
+    },
+    "Care": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "event_id",
+        "action"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "feed",
+            "wash",
+            "play",
+            "rest"
+          ]
+        }
+      }
+    },
+    "TicketRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "kind",
+        "content_id",
+        "content_version"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "story",
+            "puzzle"
+          ]
+        },
+        "content_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "content_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "presentation": {
+          "type": "string",
+          "enum": [
+            "7_9",
+            "10_12"
+          ]
+        }
+      }
+    },
+    "Ticket": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ticket_id",
+        "kind",
+        "content_id",
+        "content_version",
+        "rules_version",
+        "issued_utc",
+        "expires_utc",
+        "day_key",
+        "revision"
+      ],
+      "properties": {
+        "ticket_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "story",
+            "puzzle"
+          ]
+        },
+        "content_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "content_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "issued_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "expires_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "day_key": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "Cell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "row",
+        "column"
+      ],
+      "properties": {
+        "row": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "Edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "to"
+      ],
+      "properties": {
+        "from": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "to": {
+          "type": "string",
+          "maxLength": 64
+        }
+      }
+    },
+    "StoryAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "answer_id",
+        "presented_page_ids"
+      ],
+      "properties": {
+        "answer_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "presented_page_ids": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "RouteAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path"
+      ],
+      "properties": {
+        "path": {
+          "type": "array",
+          "maxItems": 1024,
+          "items": {
+            "$ref": "#/$defs/Cell"
+          }
+        }
+      }
+    },
+    "EnergyAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "selected_edges"
+      ],
+      "properties": {
+        "selected_edges": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "$ref": "#/$defs/Edge"
+          }
+        }
+      }
+    },
+    "SequenceAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order"
+      ],
+      "properties": {
+        "order": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        }
+      }
+    },
+    "Completion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "event_id",
+        "ticket_id",
+        "kind",
+        "answer"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "ticket_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "story",
+            "puzzle"
+          ]
+        },
+        "occurred_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "answer": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/StoryAnswer"
+            },
+            {
+              "$ref": "#/$defs/RouteAnswer"
+            },
+            {
+              "$ref": "#/$defs/RouteCommandsAnswer"
+            },
+            {
+              "$ref": "#/$defs/EnergyAnswer"
+            },
+            {
+              "$ref": "#/$defs/EnergyPairsAnswer"
+            },
+            {
+              "$ref": "#/$defs/SequenceAnswer"
+            }
+          ]
+        }
+      }
+    },
+    "Receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "receipt_id",
+        "event_id",
+        "status",
+        "xp_delta",
+        "sparks_delta",
+        "expedition_delta",
+        "trust_delta",
+        "reasons",
+        "rules_version",
+        "revision",
+        "reward_state",
+        "hero_xp"
+      ],
+      "properties": {
+        "receipt_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "accepted",
+            "partial",
+            "pending_review",
+            "rejected"
+          ]
+        },
+        "xp_delta": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "sparks_delta": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "expedition_delta": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "trust_delta": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "reasons": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        },
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "reward_state": {
+          "type": "string",
+          "enum": [
+            "granted",
+            "zero",
+            "pending_policy"
+          ]
+        },
+        "hero_xp": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "hero_id",
+              "xp"
+            ],
+            "properties": {
+              "hero_id": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "xp": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              }
+            }
+          }
+        },
+        "reward_policy_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "score_policy_version": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "ActivityStart": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "device_key",
+        "region_id",
+        "capability"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "device_key": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "region_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "capability": {
+          "type": "string",
+          "enum": [
+            "android.step_counter.ready",
+            "unavailable"
+          ]
+        }
+      }
+    },
+    "ActivityLease": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lease_id",
+        "issued_utc",
+        "expires_utc",
+        "delivery_until_utc",
+        "rules_version",
+        "revision"
+      ],
+      "properties": {
+        "lease_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "issued_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "expires_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "delivery_until_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "Checkpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "counter",
+        "event_elapsed_nanos",
+        "observed_elapsed_nanos",
+        "observed_utc_ms"
+      ],
+      "properties": {
+        "counter": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "event_elapsed_nanos": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "observed_elapsed_nanos": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "observed_utc_ms": {
+          "type": "integer"
+        }
+      }
+    },
+    "Segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "segment_id",
+        "source",
+        "boot_id",
+        "phase",
+        "gap_reason",
+        "start_utc_ms",
+        "end_utc_ms",
+        "measured_steps",
+        "unattributed_steps",
+        "checkpoints"
+      ],
+      "properties": {
+        "segment_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "android.step_counter"
+          ]
+        },
+        "boot_id": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "measured",
+            "gap"
+          ]
+        },
+        "gap_reason": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "start_utc_ms": {
+          "type": "integer"
+        },
+        "end_utc_ms": {
+          "type": "integer"
+        },
+        "measured_steps": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "unattributed_steps": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "checkpoints": {
+          "type": "array",
+          "maxItems": 5000,
+          "items": {
+            "$ref": "#/$defs/Checkpoint"
+          }
+        }
+      }
+    },
+    "ActivityFinish": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "event_id",
+        "lease_id",
+        "segments"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "lease_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "segments": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "$ref": "#/$defs/Segment"
+          }
+        }
+      }
+    },
+    "MatchJoin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "mode",
+        "participants",
+        "rules_version"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "chalk",
+            "varezhka",
+            "automatics"
+          ]
+        },
+        "participants": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 4
+        },
+        "room_code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "practice": {
+          "type": "boolean"
+        }
+      }
+    },
+    "MatchReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "match_id",
+        "state",
+        "revision",
+        "seat",
+        "rules_version"
+      ],
+      "properties": {
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "created",
+            "waiting",
+            "ready",
+            "running",
+            "resolving",
+            "settled",
+            "cancelled",
+            "interrupted"
+          ]
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "room_code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "ConnectTicket": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "connect_ticket",
+        "expires_utc",
+        "match_id",
+        "protocol"
+      ],
+      "properties": {
+        "connect_ticket": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "expires_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "protocol": {
+          "type": "string",
+          "enum": [
+            "dvoroviki.r1.v1"
+          ]
+        }
+      }
+    },
+    "ConnectFrame": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "contract_version",
+        "connect_ticket"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "connect"
+          ]
+        },
+        "contract_version": {
+          "type": "string",
+          "enum": [
+            "r1-wire-1.3.0"
+          ]
+        },
+        "connect_ticket": {
+          "type": "string",
+          "maxLength": 128
+        }
+      }
+    },
+    "ChalkMove": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "row",
+        "column"
+      ],
+      "properties": {
+        "row": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        }
+      }
+    },
+    "Direction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        }
+      }
+    },
+    "Preset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "preset"
+      ],
+      "properties": {
+        "preset": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "thanks",
+            "good_luck",
+            "well_done"
+          ]
+        }
+      }
+    },
+    "AutomaticSubmission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rules_version",
+        "blueprint_sha256",
+        "blueprint"
+      ],
+      "properties": {
+        "rules_version": {
+          "const": "automatics-r1-20261021.1"
+        },
+        "blueprint_sha256": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "blueprint": {
+          "$ref": "#/$defs/AutomaticsBlueprint"
+        }
+      }
+    },
+    "MatchCommand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "contract_version",
+        "match_id",
+        "command_id",
+        "expected_revision",
+        "action",
+        "payload"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "command"
+          ]
+        },
+        "contract_version": {
+          "type": "string",
+          "enum": [
+            "r1-wire-1.3.0"
+          ]
+        },
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "chalk.move",
+            "varezhka.signal",
+            "varezhka.choose",
+            "support",
+            "cancel",
+            "automatics.submit"
+          ]
+        },
+        "payload": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [],
+              "properties": {}
+            },
+            {
+              "$ref": "#/$defs/ChalkMove"
+            },
+            {
+              "$ref": "#/$defs/Direction"
+            },
+            {
+              "$ref": "#/$defs/Preset"
+            },
+            {
+              "$ref": "#/$defs/AutomaticSubmission"
+            }
+          ]
+        }
+      }
+    },
+    "Seat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seat",
+        "alias",
+        "connected",
+        "ready",
+        "role"
+      ],
+      "properties": {
+        "seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "alias": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "connected": {
+          "type": "boolean"
+        },
+        "ready": {
+          "type": "boolean"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "x",
+            "o",
+            "executor",
+            "observer",
+            "support",
+            "waiting",
+            "robot"
+          ]
+        }
+      }
+    },
+    "MatchResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "outcome",
+        "reason",
+        "winner_seat",
+        "receipt_id",
+        "reward_state"
+      ],
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "win",
+            "loss",
+            "draw",
+            "success",
+            "incomplete",
+            "cancelled",
+            "interrupted"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "winner_seat": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "receipt_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid"
+        },
+        "reward_state": {
+          "type": "string",
+          "enum": [
+            "granted",
+            "zero",
+            "pending_policy",
+            "ineligible"
+          ]
+        }
+      }
+    },
+    "ChalkView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "size",
+        "line_length",
+        "board",
+        "current_seat",
+        "clocks_ms",
+        "winning_line"
+      ],
+      "properties": {
+        "size": {
+          "const": 5
+        },
+        "line_length": {
+          "const": 4
+        },
+        "board": {
+          "type": "array",
+          "maxItems": 25,
+          "items": {
+            "type": "string",
+            "enum": [
+              "empty",
+              "x",
+              "o"
+            ]
+          }
+        },
+        "current_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "clocks_ms": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "winning_line": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/Cell"
+          }
+        }
+      }
+    },
+    "VarezhkaView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "round_index",
+        "step_index",
+        "round_remaining_ms",
+        "completed_crossings",
+        "executor_seat",
+        "observer_seat",
+        "last_message"
+      ],
+      "properties": {
+        "round_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "step_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "round_remaining_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "completed_crossings": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "executor_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "observer_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "last_message": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "PrivateClue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        }
+      }
+    },
+    "MatchSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "contract_version",
+        "match_id",
+        "mode",
+        "state",
+        "revision",
+        "server_time",
+        "self_seat",
+        "seats"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "snapshot"
+          ]
+        },
+        "contract_version": {
+          "type": "string",
+          "enum": [
+            "r1-wire-1.3.0"
+          ]
+        },
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "chalk",
+            "varezhka",
+            "automatics"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "created",
+            "waiting",
+            "ready",
+            "running",
+            "resolving",
+            "settled",
+            "cancelled",
+            "interrupted"
+          ]
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "server_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "self_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "seats": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/Seat"
+          }
+        },
+        "chalk": {
+          "$ref": "#/$defs/ChalkView"
+        },
+        "varezhka": {
+          "$ref": "#/$defs/VarezhkaView"
+        },
+        "private_clue": {
+          "$ref": "#/$defs/PrivateClue"
+        },
+        "result": {
+          "$ref": "#/$defs/MatchResult"
+        },
+        "automatics": {
+          "$ref": "#/$defs/AutomaticsView"
+        }
+      }
+    },
+    "MatchReply": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "command_id",
+        "accepted",
+        "snapshot"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "ack",
+            "error"
+          ]
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "accepted": {
+          "type": "boolean"
+        },
+        "error": {
+          "$ref": "#/$defs/Error"
+        },
+        "snapshot": {
+          "$ref": "#/$defs/MatchSnapshot"
+        }
+      }
+    },
+    "MembershipRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "scope"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "home",
+            "yard",
+            "school",
+            "district",
+            "city",
+            "country"
+          ]
+        },
+        "invite_code": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "locality_id": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "InviteRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "community_id",
+        "role"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "community_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "member"
+          ]
+        }
+      }
+    },
+    "Invite": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "invite_code",
+        "expires_utc",
+        "scope"
+      ],
+      "properties": {
+        "invite_code": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "expires_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "home",
+            "yard",
+            "school",
+            "district",
+            "city",
+            "country"
+          ]
+        }
+      }
+    },
+    "CommunityCreate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "scope",
+        "catalog_name_id"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "home",
+            "yard",
+            "school",
+            "district",
+            "city",
+            "country"
+          ]
+        },
+        "catalog_name_id": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Membership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "membership_key",
+        "community_id",
+        "scope",
+        "state"
+      ],
+      "properties": {
+        "membership_key": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "community_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "home",
+            "yard",
+            "school",
+            "district",
+            "city",
+            "country"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "revoked",
+            "left"
+          ]
+        }
+      }
+    },
+    "LeaderboardRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alias",
+        "avatar_id",
+        "score_rounded",
+        "rank"
+      ],
+      "properties": {
+        "alias": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "avatar_id": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "score_rounded": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "rank": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "Leaderboard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "season_id",
+        "state",
+        "published_day",
+        "rows"
+      ],
+      "properties": {
+        "scope": {
+          "type": "string",
+          "enum": [
+            "home",
+            "yard",
+            "school",
+            "district",
+            "city",
+            "country"
+          ]
+        },
+        "season_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "published",
+            "small_sample",
+            "policy_pending",
+            "not_published"
+          ]
+        },
+        "published_day": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "rows": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "$ref": "#/$defs/LeaderboardRow"
+          }
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "chalk",
+            "automatics",
+            "varezhka",
+            "adventure"
+          ]
+        },
+        "score_policy_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "cutoff_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "publication_revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2
+        },
+        "self_score_exact": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "group_score_rounded": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "context_id": {
+          "type": "string",
+          "maxLength": 128
+        }
+      }
+    },
+    "Block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "target_alias",
+        "context_id"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "target_alias": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "context_id": {
+          "type": "string",
+          "maxLength": 128
+        }
+      }
+    },
+    "Report": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "target_alias",
+        "context_id",
+        "reason"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "target_alias": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "context_id": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "reason": {
+          "type": "string",
+          "enum": [
+            "unsafe",
+            "unfair",
+            "spam",
+            "other"
+          ]
+        }
+      }
+    },
+    "Share": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "receipt_id",
+        "community_id"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "receipt_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "community_id": {
+          "type": "string",
+          "format": "uuid"
+        }
+      }
+    },
+    "OutboxAck": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "receipt_ids"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "receipt_ids": {
+          "type": "array",
+          "maxItems": 500,
+          "items": {
+            "type": "string",
+            "format": "uuid"
+          }
+        }
+      }
+    },
+    "Migration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "migration_id",
+        "format",
+        "profile_slot",
+        "local_payload_base64",
+        "sha256"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "migration_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "mvp002-v2"
+          ]
+        },
+        "profile_slot": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B"
+          ]
+        },
+        "local_payload_base64": {
+          "type": "string",
+          "maxLength": 1048576
+        },
+        "sha256": {
+          "type": "string",
+          "maxLength": 64
+        }
+      }
+    },
+    "PurchaseVerify": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "provider",
+        "receipt_ref",
+        "product_id"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "provider": {
+          "type": "string",
+          "enum": [
+            "fixture",
+            "google_play",
+            "rustore"
+          ]
+        },
+        "receipt_ref": {
+          "type": "string",
+          "maxLength": 1024
+        },
+        "product_id": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Entitlement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entitlement_id",
+        "product_id",
+        "state",
+        "effect"
+      ],
+      "properties": {
+        "entitlement_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "product_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "refunded",
+            "revoked"
+          ]
+        },
+        "effect": {
+          "type": "string",
+          "enum": [
+            "cosmetic",
+            "story"
+          ]
+        }
+      }
+    },
+    "ContentManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "content_version",
+        "files",
+        "production_usable"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "content_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "files": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "path",
+              "sha256",
+              "status",
+              "rights_state"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "maxLength": 160
+              },
+              "sha256": {
+                "type": "string",
+                "maxLength": 64
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "draft",
+                  "approved",
+                  "revoked"
+                ]
+              },
+              "rights_state": {
+                "type": "string",
+                "maxLength": 80
+              }
+            }
+          }
+        },
+        "production_usable": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract_version",
+        "fixture_only",
+        "real_users_enabled",
+        "policy_gates",
+        "modes"
+      ],
+      "properties": {
+        "contract_version": {
+          "type": "string",
+          "enum": [
+            "r1-wire-1.3.0"
+          ]
+        },
+        "fixture_only": {
+          "type": "boolean"
+        },
+        "real_users_enabled": {
+          "type": "boolean"
+        },
+        "policy_gates": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        },
+        "modes": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "enum": [
+              "chalk",
+              "varezhka",
+              "automatics"
+            ]
+          }
+        }
+      }
+    },
+    "Empty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {}
+    },
+    "MutationResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "status"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "RouteCommandsAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "commands"
+      ],
+      "properties": {
+        "commands": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "enum": [
+              "U",
+              "R",
+              "D",
+              "L"
+            ]
+          }
+        }
+      }
+    },
+    "EnergyPairsAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "edges"
+      ],
+      "properties": {
+        "edges": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "maxLength": 80
+            }
+          }
+        }
+      }
+    },
+    "MvpNeeds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "satiety",
+        "energy",
+        "mood"
+      ],
+      "properties": {
+        "satiety": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "energy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "mood": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "MvpCareReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "reaction",
+        "needs",
+        "trustDelta",
+        "xpDelta",
+        "sparksDelta",
+        "expeditionProgressDelta",
+        "appliedRevision"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "Feed",
+            "PlayWithHero",
+            "Clean",
+            "Rest"
+          ]
+        },
+        "reaction": {
+          "type": "string",
+          "enum": [
+            "Fed",
+            "Played",
+            "Cleaned",
+            "Rested",
+            "RepeatAcknowledged"
+          ]
+        },
+        "needs": {
+          "$ref": "#/$defs/MvpNeeds"
+        },
+        "trustDelta": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "xpDelta": {
+          "const": 0
+        },
+        "sparksDelta": {
+          "const": 0
+        },
+        "expeditionProgressDelta": {
+          "const": 0
+        },
+        "appliedRevision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "MvpCareEvent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profileId",
+        "heroId",
+        "eventId",
+        "kind",
+        "occurredAtUtc",
+        "receipt"
+      ],
+      "properties": {
+        "profileId": {
+          "type": "string",
+          "maxLength": 1024
+        },
+        "heroId": {
+          "type": "string",
+          "maxLength": 1024
+        },
+        "eventId": {
+          "type": "string",
+          "maxLength": 1024
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "Feed",
+            "PlayWithHero",
+            "Clean",
+            "Rest"
+          ]
+        },
+        "occurredAtUtc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "receipt": {
+          "$ref": "#/$defs/MvpCareReceipt"
+        }
+      }
+    },
+    "MvpDailyCounter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profileId",
+        "day",
+        "careTrustAwarded",
+        "totalSyntheticTrustAwarded",
+        "paidCareKinds"
+      ],
+      "properties": {
+        "profileId": {
+          "type": "string",
+          "maxLength": 1024
+        },
+        "day": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "careTrustAwarded": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "totalSyntheticTrustAwarded": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "paidCareKinds": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "string",
+            "enum": [
+              "Feed",
+              "PlayWithHero",
+              "Clean",
+              "Rest"
+            ]
+          }
+        }
+      }
+    },
+    "MvpSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "profileId",
+        "assignmentId",
+        "heroId",
+        "archetype",
+        "bondState",
+        "totalXp",
+        "level",
+        "heroTrust",
+        "walletSparks",
+        "cosmeticIds",
+        "needs",
+        "revision",
+        "lastObservedAtUtc",
+        "eventLedger",
+        "dailyCounters",
+        "careEventCount",
+        "observationCount",
+        "decayAnchorUtc"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 2
+        },
+        "profileId": {
+          "type": "string",
+          "enum": [
+            "internal-hq-demo-a",
+            "internal-hq-demo-b"
+          ]
+        },
+        "assignmentId": {
+          "type": "string",
+          "enum": [
+            "internal-hq-assignment-a",
+            "internal-hq-assignment-b"
+          ]
+        },
+        "heroId": {
+          "type": "string",
+          "enum": [
+            "internal-impulse-a",
+            "internal-impulse-b"
+          ]
+        },
+        "archetype": {
+          "const": "Impulse"
+        },
+        "bondState": {
+          "type": "string",
+          "enum": [
+            "Revealed",
+            "Provisional",
+            "Bonded"
+          ]
+        },
+        "totalXp": {
+          "const": 0
+        },
+        "level": {
+          "const": 1
+        },
+        "heroTrust": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        },
+        "walletSparks": {
+          "const": 0
+        },
+        "cosmeticIds": {
+          "type": "array",
+          "maxItems": 0,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        },
+        "needs": {
+          "$ref": "#/$defs/MvpNeeds"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "lastObservedAtUtc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "eventLedger": {
+          "type": "array",
+          "maxItems": 50000,
+          "items": {
+            "$ref": "#/$defs/MvpCareEvent"
+          }
+        },
+        "dailyCounters": {
+          "type": "array",
+          "maxItems": 50000,
+          "items": {
+            "$ref": "#/$defs/MvpDailyCounter"
+          }
+        },
+        "careEventCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "observationCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "decayAnchorUtc": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "MigrationBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "migration_id",
+        "profile_slot",
+        "source_profile_id",
+        "source_assignment_id",
+        "source_hero_id",
+        "server_hero_id",
+        "source_sha256",
+        "synthetic_only"
+      ],
+      "properties": {
+        "migration_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "profile_slot": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B"
+          ]
+        },
+        "source_profile_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "source_assignment_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "source_hero_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "server_hero_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "source_sha256": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "synthetic_only": {
+          "const": true
+        }
+      }
+    },
+    "HeroChoice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "archetype"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "archetype": {
+          "type": "string",
+          "enum": [
+            "impulse",
+            "bastion",
+            "glyph"
+          ]
+        }
+      }
+    },
+    "NearbyCompletion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "participants",
+        "outcome"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "participants": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 6
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "success",
+            "incomplete",
+            "cancelled"
+          ]
+        }
+      }
+    },
+    "FamilyCreate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "catalog_name_id"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "catalog_name_id": {
+          "type": "string",
+          "enum": [
+            "family.corner",
+            "family.sun"
+          ]
+        }
+      }
+    },
+    "FamilyJoin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "invite_code"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "invite_code": {
+          "type": "string",
+          "maxLength": 128
+        }
+      }
+    },
+    "InvitationPreference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command_id",
+        "expected_revision",
+        "enabled"
+      ],
+      "properties": {
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "enabled": {
+          "type": "boolean"
+        }
+      }
+    },
+    "InvitePreviewRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "invite_code"
+      ],
+      "properties": {
+        "invite_code": {
+          "type": "string",
+          "maxLength": 128
+        }
+      }
+    },
+    "FamilyMembership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "membership_key",
+        "group_id",
+        "state"
+      ],
+      "properties": {
+        "membership_key": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "group_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "left",
+            "revoked"
+          ]
+        }
+      }
+    },
+    "FamilyInvite": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "invite_code",
+        "expires_utc",
+        "group_id"
+      ],
+      "properties": {
+        "invite_code": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "expires_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "group_id": {
+          "type": "string",
+          "format": "uuid"
+        }
+      }
+    },
+    "GroupMember": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alias",
+        "avatar_id",
+        "role"
+      ],
+      "properties": {
+        "alias": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "avatar_id": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "organizer",
+            "member"
+          ]
+        },
+        "membership_key": {
+          "type": "string",
+          "format": "uuid"
+        }
+      }
+    },
+    "GroupView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "community_id",
+        "scope",
+        "catalog_name_id",
+        "organizer_verified",
+        "members",
+        "private_group"
+      ],
+      "properties": {
+        "community_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "home",
+            "yard",
+            "school",
+            "district",
+            "city",
+            "country",
+            "family"
+          ]
+        },
+        "catalog_name_id": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "organizer_verified": {
+          "type": "boolean"
+        },
+        "members": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/GroupMember"
+          }
+        },
+        "private_group": {
+          "type": "boolean"
+        },
+        "visibility_notice": {
+          "type": "string",
+          "maxLength": 512
+        }
+      }
+    },
+    "MembershipList": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "memberships"
+      ],
+      "properties": {
+        "memberships": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/Membership"
+              },
+              {
+                "$ref": "#/$defs/FamilyMembership"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "Localities": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fixture_only",
+        "country_id",
+        "districts"
+      ],
+      "properties": {
+        "fixture_only": {
+          "const": true
+        },
+        "country_id": {
+          "const": "ru"
+        },
+        "districts": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "locality_id",
+              "city_id"
+            ],
+            "properties": {
+              "locality_id": {
+                "type": "string",
+                "maxLength": 80
+              },
+              "city_id": {
+                "type": "string",
+                "maxLength": 80
+              }
+            }
+          }
+        }
+      }
+    },
+    "SharedCard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shared_event_id",
+        "author_alias",
+        "kind",
+        "avatar_id"
+      ],
+      "properties": {
+        "shared_event_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "author_alias": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "story",
+            "puzzle",
+            "activity"
+          ]
+        },
+        "avatar_id": {
+          "type": "string",
+          "maxLength": 64
+        }
+      }
+    },
+    "SharedFeed": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cards"
+      ],
+      "properties": {
+        "cards": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "$ref": "#/$defs/SharedCard"
+          }
+        }
+      }
+    },
+    "ShareResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "status",
+        "shared_event_id"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "shared_event_id": {
+          "type": "string",
+          "format": "uuid"
+        }
+      }
+    },
+    "EntitlementList": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entitlements"
+      ],
+      "properties": {
+        "entitlements": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/Entitlement"
+          }
+        }
+      }
+    },
+    "CareState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "hunger",
+        "energy",
+        "mood",
+        "bond_state",
+        "redraw_available"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "hunger": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "energy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "mood": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "bond_state": {
+          "type": "string",
+          "enum": [
+            "provisional",
+            "bonded"
+          ]
+        },
+        "redraw_available": {
+          "type": "boolean"
+        }
+      }
+    },
+    "NearbyResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "status",
+        "xp_delta",
+        "sparks_delta",
+        "steps_delta",
+        "season_delta"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "status": {
+          "const": "manual_guest_no_progress"
+        },
+        "xp_delta": {
+          "const": 0
+        },
+        "sparks_delta": {
+          "const": 0
+        },
+        "steps_delta": {
+          "const": 0
+        },
+        "season_delta": {
+          "const": 0
+        }
+      }
+    },
+    "EmptyQuery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {}
+    },
+    "ProfileListQuery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "after": {
+          "type": "string",
+          "format": "uuid"
+        }
+      }
+    },
+    "LeaderboardQuery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "community_id",
+        "category"
+      ],
+      "properties": {
+        "scope": {
+          "type": "string",
+          "enum": [
+            "home",
+            "yard",
+            "school",
+            "district",
+            "city",
+            "country"
+          ]
+        },
+        "community_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "chalk",
+            "automatics",
+            "varezhka",
+            "adventure"
+          ]
+        },
+        "season_id": {
+          "type": "string",
+          "maxLength": 7
+        }
+      }
+    },
+    "SharedFeedQuery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "community_id"
+      ],
+      "properties": {
+        "community_id": {
+          "type": "string",
+          "format": "uuid"
+        }
+      }
+    },
+    "AutomaticsCard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "condition",
+        "threshold",
+        "action"
+      ],
+      "properties": {
+        "condition": {
+          "type": "string",
+          "enum": [
+            "always",
+            "hp_at_most",
+            "enemy_within2",
+            "energy_at_least"
+          ]
+        },
+        "threshold": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "move",
+            "impulse",
+            "shield",
+            "repair",
+            "dash"
+          ]
+        }
+      }
+    },
+    "AutomaticsBlueprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modules",
+        "cards"
+      ],
+      "properties": {
+        "modules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "move",
+              "impulse",
+              "shield",
+              "repair",
+              "dash"
+            ]
+          },
+          "maxItems": 4,
+          "minItems": 2
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AutomaticsCard"
+          },
+          "maxItems": 2,
+          "minItems": 2
+        }
+      }
+    },
+    "RobotState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hp",
+        "energy",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "hp": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "energy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "x": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        }
+      }
+    },
+    "AutomaticsView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rules_version",
+        "tick",
+        "robots",
+        "blueprint_hashes"
+      ],
+      "properties": {
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "tick": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "robots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RobotState"
+          },
+          "maxItems": 2,
+          "minItems": 0
+        },
+        "self_blueprint": {
+          "$ref": "#/$defs/AutomaticsBlueprint"
+        },
+        "blueprint_hashes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "maxItems": 2,
+          "minItems": 0
+        }
+      }
+    },
+    "RobotTick": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hp_before",
+        "refilled_energy",
+        "selected_card",
+        "action",
+        "reason",
+        "hp_after",
+        "energy_after",
+        "x",
+        "y",
+        "shield",
+        "repair",
+        "incoming_damage",
+        "blocked_damage"
+      ],
+      "properties": {
+        "hp_before": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "refilled_energy": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "selected_card": {
+          "type": "integer",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "move",
+            "impulse",
+            "shield",
+            "repair",
+            "dash",
+            "wait"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "hp_after": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "energy_after": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "x": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "shield": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "repair": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "incoming_damage": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "blocked_damage": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        }
+      }
+    },
+    "AutomaticsTick": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tick",
+        "robots"
+      ],
+      "properties": {
+        "tick": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 60
+        },
+        "robots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RobotTick"
+          },
+          "maxItems": 2,
+          "minItems": 2
+        }
+      }
+    },
+    "MatchReplay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "match_id",
+        "rules_version",
+        "state",
+        "ticks",
+        "programs",
+        "moves",
+        "initial_state"
+      ],
+      "properties": {
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "created",
+            "waiting",
+            "ready",
+            "running",
+            "resolving",
+            "settled",
+            "cancelled",
+            "interrupted"
+          ]
+        },
+        "ticks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AutomaticsTick"
+          },
+          "maxItems": 60,
+          "minItems": 0
+        },
+        "programs": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "seat",
+              "blueprint_sha256",
+              "blueprint"
+            ],
+            "properties": {
+              "seat": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "blueprint_sha256": {
+                "type": "string",
+                "maxLength": 64
+              },
+              "blueprint": {
+                "$ref": "#/$defs/AutomaticsBlueprint"
+              }
+            }
+          }
+        },
+        "moves": {
+          "type": "array",
+          "maxItems": 25,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "seat",
+              "row",
+              "column"
+            ],
+            "properties": {
+              "seat": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "row": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              },
+              "column": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              }
+            }
+          }
+        },
+        "initial_state": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/AutomaticsState"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "winner_seat": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "result_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        }
+      }
+    },
+    "LeaseStatus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lease_id",
+        "revision",
+        "start_revision",
+        "state",
+        "issued_utc",
+        "expires_utc",
+        "receipt_id",
+        "rules_version"
+      ],
+      "properties": {
+        "lease_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "start_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "active",
+            "completed",
+            "expired"
+          ]
+        },
+        "issued_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "expires_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "receipt_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid"
+        },
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Legacy12MatchReply": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "command_id",
+        "accepted",
+        "snapshot"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "ack",
+            "error"
+          ]
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "accepted": {
+          "type": "boolean"
+        },
+        "error": {
+          "$ref": "#/$defs/Legacy12Error"
+        },
+        "snapshot": {
+          "$ref": "#/$defs/Legacy12MatchSnapshot"
+        }
+      }
+    },
+    "Legacy12Error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "message_key",
+        "retryable",
+        "request_id"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "message_key": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "retryable": {
+          "type": "boolean"
+        },
+        "request_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "current_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "snapshot": {
+          "$ref": "#/$defs/Legacy12MatchSnapshot"
+        }
+      }
+    },
+    "Legacy12MatchSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "contract_version",
+        "match_id",
+        "mode",
+        "state",
+        "revision",
+        "server_time",
+        "self_seat",
+        "seats"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "snapshot"
+          ]
+        },
+        "contract_version": {
+          "type": "string",
+          "enum": [
+            "r1-wire-1.2.0"
+          ]
+        },
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "chalk",
+            "varezhka",
+            "automatics"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "created",
+            "waiting",
+            "ready",
+            "running",
+            "resolving",
+            "settled",
+            "cancelled",
+            "interrupted"
+          ]
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "server_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "self_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "seats": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/Legacy12Seat"
+          }
+        },
+        "chalk": {
+          "$ref": "#/$defs/Legacy12ChalkView"
+        },
+        "varezhka": {
+          "$ref": "#/$defs/Legacy12VarezhkaView"
+        },
+        "private_clue": {
+          "$ref": "#/$defs/Legacy12PrivateClue"
+        },
+        "result": {
+          "$ref": "#/$defs/Legacy12MatchResult"
+        }
+      }
+    },
+    "Legacy12Seat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seat",
+        "alias",
+        "connected",
+        "ready",
+        "role"
+      ],
+      "properties": {
+        "seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "alias": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "connected": {
+          "type": "boolean"
+        },
+        "ready": {
+          "type": "boolean"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "x",
+            "o",
+            "executor",
+            "observer",
+            "support",
+            "waiting"
+          ]
+        }
+      }
+    },
+    "Legacy12ChalkView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "size",
+        "line_length",
+        "board",
+        "current_seat",
+        "clocks_ms",
+        "winning_line"
+      ],
+      "properties": {
+        "size": {
+          "const": 5
+        },
+        "line_length": {
+          "const": 4
+        },
+        "board": {
+          "type": "array",
+          "maxItems": 25,
+          "items": {
+            "type": "string",
+            "enum": [
+              "empty",
+              "x",
+              "o"
+            ]
+          }
+        },
+        "current_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "clocks_ms": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "winning_line": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/Legacy12Cell"
+          }
+        }
+      }
+    },
+    "Legacy12Cell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "row",
+        "column"
+      ],
+      "properties": {
+        "row": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "Legacy12VarezhkaView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "round_index",
+        "step_index",
+        "round_remaining_ms",
+        "completed_crossings",
+        "executor_seat",
+        "observer_seat",
+        "last_message"
+      ],
+      "properties": {
+        "round_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "step_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "round_remaining_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "completed_crossings": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "executor_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "observer_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "last_message": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "Legacy12PrivateClue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        }
+      }
+    },
+    "Legacy12MatchResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "outcome",
+        "reason",
+        "winner_seat",
+        "receipt_id",
+        "reward_state"
+      ],
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "win",
+            "loss",
+            "draw",
+            "success",
+            "incomplete",
+            "cancelled",
+            "interrupted"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "winner_seat": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "receipt_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid"
+        },
+        "reward_state": {
+          "type": "string",
+          "enum": [
+            "granted",
+            "zero",
+            "pending_policy",
+            "ineligible"
+          ]
+        }
+      }
+    },
+    "Legacy12MatchCommand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "contract_version",
+        "match_id",
+        "command_id",
+        "expected_revision",
+        "action",
+        "payload"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "command"
+          ]
+        },
+        "contract_version": {
+          "type": "string",
+          "enum": [
+            "r1-wire-1.2.0"
+          ]
+        },
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "chalk.move",
+            "varezhka.signal",
+            "varezhka.choose",
+            "support",
+            "cancel",
+            "automatics.submit"
+          ]
+        },
+        "payload": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [],
+              "properties": {}
+            },
+            {
+              "$ref": "#/$defs/Legacy12ChalkMove"
+            },
+            {
+              "$ref": "#/$defs/Legacy12Direction"
+            },
+            {
+              "$ref": "#/$defs/Legacy12Preset"
+            },
+            {
+              "$ref": "#/$defs/Legacy12AutomaticSubmission"
+            }
+          ]
+        }
+      }
+    },
+    "Legacy12ChalkMove": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "row",
+        "column"
+      ],
+      "properties": {
+        "row": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        }
+      }
+    },
+    "Legacy12Direction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        }
+      }
+    },
+    "Legacy12Preset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "preset"
+      ],
+      "properties": {
+        "preset": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "thanks",
+            "good_luck",
+            "well_done"
+          ]
+        }
+      }
+    },
+    "Legacy12AutomaticSubmission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rules_version",
+        "blueprint_sha256",
+        "program_base64"
+      ],
+      "properties": {
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "blueprint_sha256": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "program_base64": {
+          "type": "string",
+          "maxLength": 16384
+        }
+      }
+    },
+    "Legacy11MatchReply": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "command_id",
+        "accepted",
+        "snapshot"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "ack",
+            "error"
+          ]
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "accepted": {
+          "type": "boolean"
+        },
+        "error": {
+          "$ref": "#/$defs/Legacy11Error"
+        },
+        "snapshot": {
+          "$ref": "#/$defs/Legacy11MatchSnapshot"
+        }
+      }
+    },
+    "Legacy11Error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "message_key",
+        "retryable",
+        "request_id"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "message_key": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "retryable": {
+          "type": "boolean"
+        },
+        "request_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "current_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "snapshot": {
+          "$ref": "#/$defs/Legacy11MatchSnapshot"
+        }
+      }
+    },
+    "Legacy11MatchSnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "contract_version",
+        "match_id",
+        "mode",
+        "state",
+        "revision",
+        "server_time",
+        "self_seat",
+        "seats"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "snapshot"
+          ]
+        },
+        "contract_version": {
+          "type": "string",
+          "enum": [
+            "r1-wire-1.1.0"
+          ]
+        },
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "chalk",
+            "varezhka",
+            "automatics"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "created",
+            "waiting",
+            "ready",
+            "running",
+            "resolving",
+            "settled",
+            "cancelled",
+            "interrupted"
+          ]
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "server_time": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "self_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "seats": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/Legacy11Seat"
+          }
+        },
+        "chalk": {
+          "$ref": "#/$defs/Legacy11ChalkView"
+        },
+        "varezhka": {
+          "$ref": "#/$defs/Legacy11VarezhkaView"
+        },
+        "private_clue": {
+          "$ref": "#/$defs/Legacy11PrivateClue"
+        },
+        "result": {
+          "$ref": "#/$defs/Legacy11MatchResult"
+        }
+      }
+    },
+    "Legacy11Seat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seat",
+        "alias",
+        "connected",
+        "ready",
+        "role"
+      ],
+      "properties": {
+        "seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "alias": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "connected": {
+          "type": "boolean"
+        },
+        "ready": {
+          "type": "boolean"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "x",
+            "o",
+            "executor",
+            "observer",
+            "support",
+            "waiting"
+          ]
+        }
+      }
+    },
+    "Legacy11ChalkView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "size",
+        "line_length",
+        "board",
+        "current_seat",
+        "clocks_ms",
+        "winning_line"
+      ],
+      "properties": {
+        "size": {
+          "const": 5
+        },
+        "line_length": {
+          "const": 4
+        },
+        "board": {
+          "type": "array",
+          "maxItems": 25,
+          "items": {
+            "type": "string",
+            "enum": [
+              "empty",
+              "x",
+              "o"
+            ]
+          }
+        },
+        "current_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "clocks_ms": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "winning_line": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/Legacy11Cell"
+          }
+        }
+      }
+    },
+    "Legacy11Cell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "row",
+        "column"
+      ],
+      "properties": {
+        "row": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "Legacy11VarezhkaView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "round_index",
+        "step_index",
+        "round_remaining_ms",
+        "completed_crossings",
+        "executor_seat",
+        "observer_seat",
+        "last_message"
+      ],
+      "properties": {
+        "round_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "step_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "round_remaining_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "completed_crossings": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "executor_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "observer_seat": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "last_message": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "Legacy11PrivateClue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        }
+      }
+    },
+    "Legacy11MatchResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "outcome",
+        "reason",
+        "winner_seat",
+        "receipt_id",
+        "reward_state"
+      ],
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "win",
+            "loss",
+            "draw",
+            "success",
+            "incomplete",
+            "cancelled",
+            "interrupted"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "winner_seat": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "receipt_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid"
+        },
+        "reward_state": {
+          "type": "string",
+          "enum": [
+            "granted",
+            "zero",
+            "pending_policy",
+            "ineligible"
+          ]
+        }
+      }
+    },
+    "Legacy11MatchCommand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "contract_version",
+        "match_id",
+        "command_id",
+        "expected_revision",
+        "action",
+        "payload"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "command"
+          ]
+        },
+        "contract_version": {
+          "type": "string",
+          "enum": [
+            "r1-wire-1.1.0"
+          ]
+        },
+        "match_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "command_id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "chalk.move",
+            "varezhka.signal",
+            "varezhka.choose",
+            "support",
+            "cancel",
+            "automatics.submit"
+          ]
+        },
+        "payload": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [],
+              "properties": {}
+            },
+            {
+              "$ref": "#/$defs/Legacy11ChalkMove"
+            },
+            {
+              "$ref": "#/$defs/Legacy11Direction"
+            },
+            {
+              "$ref": "#/$defs/Legacy11Preset"
+            },
+            {
+              "$ref": "#/$defs/Legacy11AutomaticSubmission"
+            }
+          ]
+        }
+      }
+    },
+    "Legacy11ChalkMove": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "row",
+        "column"
+      ],
+      "properties": {
+        "row": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "column": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        }
+      }
+    },
+    "Legacy11Direction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction"
+      ],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        }
+      }
+    },
+    "Legacy11Preset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "preset"
+      ],
+      "properties": {
+        "preset": {
+          "type": "string",
+          "enum": [
+            "left",
+            "center",
+            "right",
+            "thanks",
+            "good_luck",
+            "well_done"
+          ]
+        }
+      }
+    },
+    "Legacy11AutomaticSubmission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rules_version",
+        "blueprint_sha256",
+        "program_base64"
+      ],
+      "properties": {
+        "rules_version": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "blueprint_sha256": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "program_base64": {
+          "type": "string",
+          "maxLength": 16384
+        }
+      }
+    },
+    "AutomaticsState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tick",
+        "robots"
+      ],
+      "properties": {
+        "tick": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "robots": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/RobotState"
+          }
+        }
+      }
+    }
+  },
+  "compatibility": {
+    "previous": "r1-wire-1.2.0-cf06",
+    "previous_commit": "66e4312f2a971e48c68c81d0ad46e1705c1a14fd",
+    "migration": "New1.3wireenvelope; old HTTP receipt/outbox/command/source identity preserved, never retroactively repriced. leaderboard query now requires category; typed Automatics blueprint replaces previously gated base64 prototype. Legacy matches/tickets without approved source binding retain old policy; only new started sources receive approved policy snapshots."
+  },
+  "mvp_import": {
+    "format": "mvp002-v2",
+    "encoding": "RFC4648 standard Base64 of exact UTF-8 HeadquartersLocalCodec schema2 bytes",
+    "decoded_schema": {
+      "$ref": "#/$defs/MvpSnapshot"
+    },
+    "source_commit": "1c0051ebfb3afe69292e11856f0936b9fcaae370",
+    "maximum_decoded_bytes": 786432,
+    "source_must_remain_unchanged": true,
+    "scope": "INTERNAL SYNTHETIC care demo only; not a real-account progress claim"
+  },
+  "query_semantics": {
+    "leaderboards": "Required scope + community_id UUID + category chalk|automatics|varezhka|adventure. Optional season_id=r1-NNNN. Currentcutofforclosedseasonone72hcorrection; no profile_id or client score.",
+    "account_profiles": "Optional after UUID exclusive cursor; up to20 profiles per page, ordered UUID ascending. No approved total profile cap.",
+    "shared_events": "Required community_id UUID, active private-family membership; latest ascending-ID first100 cards; no freeform filters.",
+    "other_routes": "EmptyQuery: zero query keys; duplicate key is invalid_schema even if values match."
+  },
+  "activity_reconciliation": {
+    "version": "r1-lease-reconcile-20261021.1",
+    "stale_finish": "Deltaagainstcurrenttransaction;leaseowner/deviceproofandstartrevision<=expected<=currentrequired;future/beforelease rejected;singleimmutablefinishbytes,replayedcommandretainsrejectedreply;newattemptIDonlyafterexpliciterrorandunchangedbusinesssource",
+    "status_route": "GET /v1/activity/leases/{lease_id}",
+    "old_receipt": "Returnedbefore revision check, never second reward. Oldcompleted source cannot be assigned newseason points."
+  },
+  "contract_revision": "r1-wire-1.3.0-e01-r3",
+  "release_scope": {
+    "primary_arenas": [
+      "chalk",
+      "automatics"
+    ],
+    "cooperative": "varezhka",
+    "nearby": "local-zero-progress",
+    "deferred_arena_count": 8,
+    "real_users_enabled": false
+  }
+}
+

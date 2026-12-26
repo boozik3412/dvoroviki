@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "fictional_examples": true,
+  "client_completion": {
+    "schema_version": 1,
+    "event_id": "00000000-0000-4000-8000-000000000101",
+    "profile_id": "00000000-0000-4000-8000-000000000001",
+    "kind": "puzzle_completed",
+    "authorization_id": "00000000-0000-4000-8000-000000000201",
+    "occurred_at": "2026-09-11T12:00:00Z",
+    "payload": {
+      "puzzle_id": "PUZ-001",
+      "commands": [
+        "D",
+        "D",
+        "D",
+        "R",
+        "R",
+        "R"
+      ]
+    }
+  },
+  "receipt": {
+    "receipt_id": "00000000-0000-4000-8000-000000000301",
+    "event_id": "00000000-0000-4000-8000-000000000101",
+    "status": "accepted",
+    "xp_delta": 40,
+    "sparks_delta": 3,
+    "expedition_delta": 0,
+    "trust_delta": 0,
+    "reasons": [
+      "first_solution"
+    ],
+    "balance_version": "balance-0.1.0",
+    "state_revision": 2
+  },
+  "error": {
+    "code": "duplicate_payload",
+    "message_key": "sync.result_conflict",
+    "retryable": false,
+    "request_id": "fixture-request"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "manifest_id": "DV-CONTENT002-PREP-expedition-editorial-v001",
+  "manifest_version": 2,
+  "created_on": "2026-09-24",
+  "purpose": "editorial_index_only",
+  "runtime_schema": false,
+  "region": "Меловые кварталы",
+  "statuses": {
+    "content_status": "draft",
+    "workflow_stage": "editorial_pending",
+    "rights_status": "rights_review_pending",
+    "owner_status": "owner_acceptance_pending",
+    "runtime_status": "NOT_RUN"
+  },
+  "scope": {
+    "existing_event_slots_filled": 3,
+    "new_mechanics": 0,
+    "new_xp_or_sparks": 0,
+    "canonical_files_changed": 0,
+    "runtime_ids_assigned": 0
+  },
+  "source_files": [
+    {
+      "path": "docs/03_activity_expeditions.md",
+      "sha256": "ad0cc1ce9edf2a434bcf7d7c2f937f8866feb22897c9c50042722fac8dfb53e1"
+    },
+    {
+      "path": "docs/08_ux_art_content.md",
+      "sha256": "c7cf46bd241963cb05b32e5781a37067f0a764e93daf4686f3034d31660f65cb"
+    },
+    {
+      "path": "docs/17_prototype_content.md",
+      "sha256": "b10f9101ee9fd1d406c0821d3f9fb450842cf8ad122abb7622322b4addd1ad60"
+    },
+    {
+      "path": "data/content_catalog.json",
+      "sha256": "75a111c5f7fbd78d7a1e42a83d5c2d131ab34fde7b91fda7d44abe91a5c78891"
+    },
+    {
+      "path": "data/tasks.json",
+      "sha256": "9f362a35e6bb53ffc2ca0892b045fb5f3fc287606cebfb947a4a2813629c3242"
+    }
+  ],
+  "continuity": {
+    "predecessor_id": "EVENT-001",
+    "predecessor_source": "docs/17_prototype_content.md",
+    "predecessor_threshold": 500,
+    "predecessor_changed": false,
+    "threshold_kind": "accumulated_weighted_expedition_progress",
+    "progress_resets_between_days": false,
+    "nodes_open_once_per_profile_region_node": true,
+    "node_additional_xp": 0,
+    "node_additional_sparks": 0
+  },
+  "traceability": {
+    "tasks": [
+      "DV-T012",
+      "DV-T009"
+    ],
+    "requirements": [
+      "REQ-002",
+      "REQ-024",
+      "REQ-032",
+      "REQ-045",
+      "REQ-046"
+    ],
+    "not_closed_by_this_package": [
+      "REQ-022",
+      "DV-T009",
+      "DV-T012",
+      "P1",
+      "MVP"
+    ]
+  },
+  "entries": [
+    {
+      "local_draft_id": "DV-CONTENT002-E1500",
+      "canonical_id": null,
+      "kind": "expedition_event_editorial_card",
+      "region": "Меловые кварталы",
+      "threshold": 1500,
+      "theme": "Помощь жителю Междворья",
+      "guaranteed_find_category": "Предмет для комнаты",
+      "panel_count": 3,
+      "reply_variant_count": 2,
+      "reply_variants_have_same_progress_and_find": true,
+      "card": "content/p1/expedition-editorial-v001/EVENTS.md#dv-content002-e1500",
+      "status": "draft",
+      "workflow_stage": "editorial_pending",
+      "rights_status": "rights_review_pending",
+      "owner_status": "owner_acceptance_pending",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "local_draft_id": "DV-CONTENT002-E3000",
+      "canonical_id": null,
+      "kind": "expedition_event_editorial_card",
+      "region": "Меловые кварталы",
+      "threshold": 3000,
+      "theme": "Препятствие с выбором подхода",
+      "guaranteed_find_category": "Модуль боковой специализации",
+      "module_parameters_defined": false,
+      "module_effect_defined": false,
+      "panel_count": 3,
+      "reply_variant_count": 2,
+      "reply_variants_have_same_progress_and_find": true,
+      "card": "content/p1/expedition-editorial-v001/EVENTS.md#dv-content002-e3000",
+      "status": "draft",
+      "workflow_stage": "editorial_pending",
+      "rights_status": "rights_review_pending",
+      "owner_status": "owner_acceptance_pending",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "local_draft_id": "DV-CONTENT002-E5000",
+      "canonical_id": null,
+      "kind": "expedition_event_editorial_card",
+      "region": "Меловые кварталы",
+      "threshold": 5000,
+      "theme": "Главный тайник региона",
+      "guaranteed_find_categories": [
+        "Фрагмент истории",
+        "региональный сувенир"
+      ],
+      "story_fragment_content_defined": true,
+      "story_fragment_status": "draft_editorial_proposal",
+      "story_fragment_owner_status": "owner_acceptance_pending",
+      "story_fragment_is_canonical": false,
+      "reply_variants_preserve_fragment_access": true,
+      "new_runtime_surface": false,
+      "panel_count": 3,
+      "reply_variant_count": 2,
+      "reply_variants_have_same_progress_and_find": true,
+      "card": "content/p1/expedition-editorial-v001/EVENTS.md#dv-content002-e5000",
+      "status": "draft",
+      "workflow_stage": "editorial_pending",
+      "rights_status": "rights_review_pending",
+      "owner_status": "owner_acceptance_pending",
+      "runtime_status": "NOT_RUN"
+    }
+  ],
+  "editorial_proposals_requiring_review": [
+    "three_event_titles",
+    "unnamed_resident_and_display_visuals",
+    "room_item_working_name_and_visuals",
+    "obstacle_visuals",
+    "module_name_visuals_parameters_and_effect",
+    "story_fragment_text",
+    "regional_souvenir_working_name_visuals_and_function"
+  ],
+  "not_run": [
+    "age_specialist_review",
+    "pedagogical_review",
+    "rights_review",
+    "owner_acceptance",
+    "copyediting_approval",
+    "illustration_review",
+    "child_playtest",
+    "family_pilot",
+    "Unity_runtime",
+    "Android_runtime",
+    "iOS_runtime",
+    "DV-T009_acceptance",
+    "DV-T012_acceptance",
+    "P1_acceptance",
+    "MVP_acceptance"
+  ]
+}

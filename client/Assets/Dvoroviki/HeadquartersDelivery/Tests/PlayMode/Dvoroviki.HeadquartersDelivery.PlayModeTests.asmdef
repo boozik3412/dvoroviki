@@ -1,0 +1,22 @@
+{
+  "name": "Dvoroviki.HeadquartersDelivery.PlayModeTests",
+  "rootNamespace": "Dvoroviki.HeadquartersDelivery.Tests.PlayMode",
+  "references": [
+    "Dvoroviki.HeadquartersDelivery.Client",
+    "Dvoroviki.Headquarters.Client",
+    "Dvoroviki.StoriesPuzzles.Client",
+    "Dvoroviki.ChalkDuel.Client",
+    "Dvoroviki.ImpulseRuntime.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Headquarters.dll", "Progression.dll", "ChalkDuel.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

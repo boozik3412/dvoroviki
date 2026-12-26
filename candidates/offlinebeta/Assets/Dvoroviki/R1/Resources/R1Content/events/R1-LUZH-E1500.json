@@ -1,0 +1,93 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "event_id": "R1-LUZH-E1500",
+  "event_family": "puddle_islands_node_1500",
+  "region_key": "puddle_islands",
+  "node_order": 2,
+  "payload": {
+    "schema_version": 1,
+    "fixture_kind": "local_expedition_event",
+    "source_id": "R1-LUZH-E1500",
+    "source_id_kind": "local_editorial_id",
+    "source_path": "content/r1-v001/events/R1-LUZH-E1500.json",
+    "display_title": "Бумажный причал",
+    "content_status": "draft",
+    "editorial_status": "editorial_pending",
+    "rights_status": "rights_review_pending",
+    "owner_status": "owner_acceptance_pending",
+    "runtime_status": "NOT_RUN",
+    "runtime_schema": false,
+    "runtime_event_id": null,
+    "region_label": "Лужные острова",
+    "region_id": null,
+    "node_order": 2,
+    "threshold": {
+      "value": 1500,
+      "unit": "accumulated_weighted_expedition_progress"
+    },
+    "progress_resets_between_days": false,
+    "progress_resets_between_nodes": false,
+    "prerequisite_text": "Регион «Лужные острова» доступен после четвёртого узла предыдущего региона; накоплено 1500 единиц взвешенного прогресса этого региона, предыдущий узел уже доступен.",
+    "panels": [
+      {
+        "order": 1,
+        "text": "У жителя вымышленного островка перепутались бумажные лодочки для настольного представления. У каждой на борту свой узор. Житель хочет поставить их у подходящих рисунков причала, а не отправлять в настоящую воду."
+      },
+      {
+        "order": 2,
+        "text": "Герой предлагает разложить карточки рядом. Одни узоры можно сравнить по кругам, другие — по полоскам. Обе реплики дают время жителю самому проверить получившиеся пары, без спешки и оценки участников."
+      },
+      {
+        "order": 3,
+        "text": "Лодочки стоят у своих рисунков. Житель дарит герою маленькую бумажную подвеску для личного штаба. На обороте одной карточки замечают зелёную линию, похожую на жилку листа."
+      }
+    ],
+    "reply_variants": [
+      {
+        "order": 1,
+        "text": "Сначала сравним круглые узоры",
+        "fragment_available": false
+      },
+      {
+        "order": 2,
+        "text": "Разложим карточки и проверим полоски",
+        "fragment_available": false
+      }
+    ],
+    "reply_variants_equivalent": true,
+    "outcome_text": "Житель подготовил представление, а герой сохранил новую деталь для журнала.",
+    "guaranteed_finds": [
+      {
+        "category": "Предмет для комнаты",
+        "item_id": null,
+        "working_label": "Подвеска бумажных лодочек"
+      }
+    ],
+    "story_fragment": null,
+    "module_parameters": null,
+    "module_effect": null,
+    "opens_once_per": "profile_region_node",
+    "repeat_grants_find": false,
+    "additional_xp": 0,
+    "additional_sparks": 0,
+    "editorial_open_questions": [
+      "Принять или отредактировать точные сюжет/название/формулировки до production content.",
+      "Подтвердить возрастную понятность и права; арт и озвучка не изготовлены.",
+      "Канонические event/region/item IDs и эффект модуля остаются OPEN."
+    ]
+  },
+  "legacy_source": null
+}

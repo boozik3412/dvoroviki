@@ -1,0 +1,96 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "event_id": "DV-CONTENT002-E1500",
+  "event_family": "chalk_node_1500",
+  "region_key": "chalk_quarters",
+  "node_order": 2,
+  "payload": {
+    "schema_version": 1,
+    "fixture_kind": "local_expedition_event",
+    "source_id": "DV-CONTENT002-E1500",
+    "source_id_kind": "local_editorial_id",
+    "source_path": "content/p1/expedition-editorial-v001/EVENTS.md",
+    "display_title": "Картинки для дворового стенда",
+    "content_status": "draft",
+    "editorial_status": "editorial_pending",
+    "rights_status": "rights_review_pending",
+    "owner_status": "owner_acceptance_pending",
+    "runtime_status": "NOT_RUN",
+    "runtime_schema": false,
+    "runtime_event_id": null,
+    "region_label": "Меловые кварталы",
+    "region_id": null,
+    "node_order": 2,
+    "threshold": {
+      "value": 1500,
+      "unit": "accumulated_weighted_expedition_progress"
+    },
+    "progress_resets_between_days": false,
+    "progress_resets_between_nodes": false,
+    "prerequisite_text": "Профиль впервые достиг порога 1500 накопленного взвешенного прогресса региона; узел 500 уже доступен",
+    "panels": [
+      {
+        "order": 1,
+        "text": "На площади Меловых кварталов безымянный житель собирает картинки, которые ветер сдвинул с низкого дворового стенда. Часть карточек лежит рисунком вверх, часть перевёрнута. Герой останавливается рядом, а житель говорит: «Хочу вернуть картинки на места, но одному долго»."
+      },
+      {
+        "order": 2,
+        "text": "Герой замечает, что на рамках и карточках повторяются уголки и короткие линии. Он предлагает не спешить и разложить картинки так, чтобы жителю было удобно их проверять. Выбор реплики игрока определяет тон помощи, но не результат."
+      },
+      {
+        "order": 3,
+        "text": "Картинки снова стоят на стенде. Житель показывает герою небольшой предмет для комнаты — рабочее редакторское название «Меловая рамка для находок» — и говорит: «Пусть в ней будет место для того, что захочется запомнить». Герой отмечает новый узел в журнале."
+      }
+    ],
+    "reply_variants": [
+      {
+        "order": 1,
+        "text": "Сначала соберём картинки с одинаковыми уголками",
+        "fragment_available": false
+      },
+      {
+        "order": 2,
+        "text": "Давай разложим их рядом и спокойно найдём пары",
+        "fragment_available": false
+      }
+    ],
+    "reply_variants_equivalent": true,
+    "outcome_text": "жителю помогли восстановить стенд; экспедиция продолжилась.",
+    "guaranteed_finds": [
+      {
+        "category": "Предмет для комнаты",
+        "item_id": null,
+        "working_label": "Меловая рамка для находок"
+      }
+    ],
+    "story_fragment": null,
+    "module_parameters": null,
+    "module_effect": null,
+    "opens_once_per": "profile_region_node",
+    "repeat_grants_find": false,
+    "additional_xp": 0,
+    "additional_sparks": 0,
+    "editorial_open_questions": [
+      "Утвердить или заменить название события и предмета.",
+      "Утвердить внешний вид безымянного жителя и стенда; житель — эпизодическая роль, не новый герой.",
+      "Проверить возрастную понятность слов «дворовый стенд» и «рамка для находок»."
+    ]
+  },
+  "legacy_source": {
+    "path": "content/p1/expedition-events-source-v001/event1500.json",
+    "revision": "f728142f02aa902898fa0fa501a45ad45f18b594"
+  }
+}

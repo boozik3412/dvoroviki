@@ -1,0 +1,78 @@
+{
+  "extension_version": "r1-content-answers-1",
+  "compatible_with": "r1-wire-1.0.0",
+  "$defs": {
+    "RouteCommandsAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "commands"
+      ],
+      "properties": {
+        "commands": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "enum": [
+              "U",
+              "R",
+              "D",
+              "L"
+            ]
+          }
+        }
+      }
+    },
+    "EnergyPairsAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "edges"
+      ],
+      "properties": {
+        "edges": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "maxLength": 80
+            }
+          }
+        }
+      }
+    },
+    "SequenceOrderAnswer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order"
+      ],
+      "properties": {
+        "order": {
+          "type": "array",
+          "maxItems": 256,
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        }
+      }
+    }
+  },
+  "completion_answer_oneOf": [
+    {
+      "$ref": "#/$defs/RouteCommandsAnswer"
+    },
+    {
+      "$ref": "#/$defs/EnergyPairsAnswer"
+    },
+    {
+      "$ref": "#/$defs/SequenceOrderAnswer"
+    }
+  ]
+}

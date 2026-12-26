@@ -1,0 +1,22 @@
+{
+  "name": "Dvoroviki.ChalkDuel.Tests.PlayMode",
+  "rootNamespace": "Dvoroviki.Arenas.ChalkDuel.Tests.PlayMode",
+  "references": [
+    "Dvoroviki.ChalkDuel.Client",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "ChalkDuel.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

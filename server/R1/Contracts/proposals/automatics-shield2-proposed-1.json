@@ -1,0 +1,127 @@
+{
+  "proposal_version": "automatics-r1-proposed-shield2",
+  "active": false,
+  "state": "PROPOSED_NOT_APPROVED",
+  "source_commit": "adfed002a8d0ed6ff3711d00c190cf2710c23bc5",
+  "source_path": "reports/DV-R1-CONTENT/OWNER-DECISIONS.md",
+  "source_sha256": "4a72d73e1206b3d28e2dd1b1842779e5064df440075de068825b5cd3e59f9056",
+  "field": {
+    "width": 7,
+    "height": 5,
+    "obstacles": [],
+    "initial_positions": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        2
+      ]
+    ]
+  },
+  "robot": {
+    "hp": 12,
+    "energy": 3,
+    "max_energy": 6,
+    "regeneration_per_tick": 1
+  },
+  "battle": {
+    "ticks": 60,
+    "tick_ms": 500,
+    "randomness": false,
+    "simultaneous": true
+  },
+  "build": {
+    "budget": 10,
+    "max_distinct_modules": 4,
+    "mandatory_modules": [
+      "move",
+      "impulse"
+    ],
+    "module_budget_cost": {
+      "move": 2,
+      "impulse": 3,
+      "shield": 2,
+      "repair": 3,
+      "dash": 3
+    }
+  },
+  "program": {
+    "ordered_cards": 2,
+    "conditions": [
+      "always",
+      "hp_lte_1_to_12",
+      "enemy_manhattan_within2",
+      "energy_gte_1_to_6"
+    ],
+    "first_true_only": true,
+    "no_fallthrough_on_failed_action": true,
+    "no_matching_condition": "wait"
+  },
+  "actions": {
+    "move": {
+      "energy": 1,
+      "steps": 1,
+      "horizontal_first": true
+    },
+    "impulse": {
+      "energy": 2,
+      "damage": 2,
+      "manhattan_range": 2
+    },
+    "shield": {
+      "energy": 2,
+      "blocked_damage": 2,
+      "stacks": false
+    },
+    "repair": {
+      "energy": 3,
+      "heal": 2,
+      "hp_cap": 12
+    },
+    "dash": {
+      "energy": 2,
+      "steps": 2
+    },
+    "wait": {
+      "energy": 0
+    }
+  },
+  "order": [
+    "refill",
+    "snapshot_conditions_and_range",
+    "pay_selected_action_or_wait",
+    "simultaneous_repair_and_shield",
+    "simultaneous_damage",
+    "two_shared_movement_subphases_for_survivors",
+    "terminal"
+  ],
+  "movement": {
+    "bounds": true,
+    "old_occupied_cell_forbidden": true,
+    "swap_forbidden": true,
+    "same_target_blocks_both": true,
+    "collision_energy_refund": false
+  },
+  "result": {
+    "one_dead": "other_wins",
+    "both_dead": "draw",
+    "tick60": "higher_hp_wins_else_draw",
+    "energy_tiebreak": false,
+    "id_tiebreak": false
+  },
+  "lifecycle_reference": "Unchanged owner proposal: online/ready; waiting120s; fixed programs after ready; disconnect does not pause; one settle/replay/receipt. NOT_EXECUTED_BY_THIS_MODEL.",
+  "awards": {
+    "active": false,
+    "win_xp": null,
+    "participation_xp": 0,
+    "loss_xp": 0,
+    "draw_xp": 0
+  },
+  "only_delta": {
+    "path": "actions.shield.energy",
+    "before": 1,
+    "after": 2
+  }
+}

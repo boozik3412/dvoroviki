@@ -1,0 +1,94 @@
+[
+  {
+    "id": "moderate",
+    "title": "Умеренный",
+    "steps": 3000,
+    "walk_every": 1,
+    "stories": 1,
+    "puzzles": 2,
+    "active": 2,
+    "automatic": 1,
+    "win_rate": 0.5,
+    "absent_days": []
+  },
+  {
+    "id": "rare_walks",
+    "title": "Редкие прогулки",
+    "steps": 2000,
+    "walk_every": 3,
+    "stories": 1,
+    "puzzles": 1,
+    "active": 1,
+    "automatic": 0,
+    "win_rate": 0.5,
+    "absent_days": []
+  },
+  {
+    "id": "reading",
+    "title": "Чтение",
+    "steps": 0,
+    "walk_every": 1,
+    "stories": 2,
+    "puzzles": 1,
+    "active": 0,
+    "automatic": 0,
+    "win_rate": 0,
+    "absent_days": []
+  },
+  {
+    "id": "competitions",
+    "title": "Соревнования",
+    "steps": 0,
+    "walk_every": 1,
+    "stories": 0,
+    "puzzles": 0,
+    "active": 5,
+    "automatic": 2,
+    "win_rate": 0.5,
+    "absent_days": []
+  },
+  {
+    "id": "frequent_losses",
+    "title": "Частые поражения",
+    "steps": 3000,
+    "walk_every": 1,
+    "stories": 1,
+    "puzzles": 2,
+    "active": 2,
+    "automatic": 1,
+    "win_rate": 0,
+    "absent_days": []
+  },
+  {
+    "id": "absence",
+    "title": "Перерыв 8–14 день",
+    "steps": 3000,
+    "walk_every": 1,
+    "stories": 1,
+    "puzzles": 2,
+    "active": 2,
+    "automatic": 1,
+    "win_rate": 0.5,
+    "absent_days": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "id": "maximizer",
+    "title": "Максимизация",
+    "steps": 12000,
+    "walk_every": 1,
+    "stories": 10,
+    "puzzles": 10,
+    "active": 20,
+    "automatic": 10,
+    "win_rate": 1,
+    "absent_days": []
+  }
+]

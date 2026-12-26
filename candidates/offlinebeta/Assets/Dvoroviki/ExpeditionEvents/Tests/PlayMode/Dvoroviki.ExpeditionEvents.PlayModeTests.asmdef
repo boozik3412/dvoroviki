@@ -1,0 +1,15 @@
+{
+  "name": "Dvoroviki.ExpeditionEvents.PlayModeTests",
+  "rootNamespace": "Dvoroviki.ExpeditionEvents.Client.Tests.PlayMode",
+  "references": ["Dvoroviki.ExpeditionEvents.Client", "Unity.ugui"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

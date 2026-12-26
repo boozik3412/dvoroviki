@@ -1,0 +1,232 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "puzzle_id": "PUZ-011",
+  "puzzle_type": "route",
+  "difficulty": "challenge",
+  "title": "Маршрут 11",
+  "prompt": "Пройди от S до G. Координата x идёт вправо, y вниз. Составь 1–12 команд; кратчайший путь не обязателен.",
+  "definition": {
+    "id": "PUZ-011",
+    "size": 6,
+    "start": [
+      0,
+      0
+    ],
+    "goal": [
+      5,
+      5
+    ],
+    "blocked": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "solution": [
+      "D",
+      "D",
+      "D",
+      "R",
+      "R",
+      "U",
+      "R",
+      "R",
+      "R",
+      "D",
+      "D",
+      "D"
+    ],
+    "hint": "За первой стенкой немного поднимись, чтобы обойти вторую."
+  },
+  "hints": [
+    "За первой стенкой немного поднимись, чтобы обойти вторую.",
+    "Можно начать так: D, D. Затем проверь соседние свободные клетки."
+  ],
+  "author_solution": {
+    "commands": [
+      "D",
+      "D",
+      "D",
+      "R",
+      "R",
+      "U",
+      "R",
+      "R",
+      "R",
+      "D",
+      "D",
+      "D"
+    ]
+  },
+  "walkthrough": [
+    {
+      "step": 1,
+      "text": "D → (0, 1). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 2,
+      "text": "D → (0, 2). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 3,
+      "text": "D → (0, 3). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 4,
+      "text": "R → (1, 3). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 5,
+      "text": "R → (2, 3). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 6,
+      "text": "U → (2, 2). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 7,
+      "text": "R → (3, 2). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 8,
+      "text": "R → (4, 2). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 9,
+      "text": "R → (5, 2). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 10,
+      "text": "D → (5, 3). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 11,
+      "text": "D → (5, 4). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 12,
+      "text": "D → (5, 5). Это цель: последняя команда привела к G."
+    }
+  ],
+  "fixtures": {
+    "positive": [
+      {
+        "id": "author",
+        "answer": {
+          "commands": [
+            "D",
+            "D",
+            "D",
+            "R",
+            "R",
+            "U",
+            "R",
+            "R",
+            "R",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "expected": "solved",
+        "explanation": "Допустимый маршрут заканчивается в цели."
+      }
+    ],
+    "negative": [
+      {
+        "id": "empty",
+        "answer": {
+          "commands": []
+        },
+        "expected": "invalid",
+        "explanation": "Нужна хотя бы одна команда."
+      },
+      {
+        "id": "stops_early",
+        "answer": {
+          "commands": [
+            "D",
+            "D",
+            "D",
+            "R",
+            "R",
+            "U",
+            "R",
+            "R",
+            "R",
+            "D",
+            "D"
+          ]
+        },
+        "expected": "unsolved",
+        "explanation": "Этот путь заканчивается до цели."
+      },
+      {
+        "id": "foreign",
+        "answer": {
+          "commands": [
+            "Q"
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Q не является направлением U/R/D/L."
+      },
+      {
+        "id": "too_long",
+        "answer": {
+          "commands": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R"
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Максимум12 команд, а здесь13."
+      }
+    ]
+  },
+  "legacy_source": null
+}

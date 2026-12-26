@@ -1,0 +1,192 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "puzzle_id": "PUZ-003",
+  "puzzle_type": "route",
+  "difficulty": "intro",
+  "title": "Маршрут 3",
+  "prompt": "Пройди от S до G. Координата x идёт вправо, y вниз. Составь 1–12 команд; кратчайший путь не обязателен.",
+  "definition": {
+    "id": "PUZ-003",
+    "size": 4,
+    "start": [
+      0,
+      0
+    ],
+    "goal": [
+      3,
+      3
+    ],
+    "blocked": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "solution": [
+      "R",
+      "R",
+      "R",
+      "D",
+      "D",
+      "D"
+    ],
+    "hint": "Пройди по верхнему ряду."
+  },
+  "hints": [
+    "Пройди по верхнему ряду.",
+    "Первые две команды могут быть R, R. После них герой окажется в (2, 0)"
+  ],
+  "author_solution": {
+    "commands": [
+      "R",
+      "R",
+      "R",
+      "D",
+      "D",
+      "D"
+    ]
+  },
+  "walkthrough": [
+    {
+      "step": 1,
+      "text": "R → (1, 0). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 2,
+      "text": "R → (2, 0). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 3,
+      "text": "R → (3, 0). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 4,
+      "text": "D → (3, 1). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 5,
+      "text": "D → (3, 2). Клетка внутри поля и не закрыта."
+    },
+    {
+      "step": 6,
+      "text": "D → (3, 3). Это цель: последняя команда привела к G."
+    }
+  ],
+  "fixtures": {
+    "positive": [
+      {
+        "id": "author",
+        "answer": {
+          "commands": [
+            "R",
+            "R",
+            "R",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "expected": "solved",
+        "explanation": "Допустимый маршрут заканчивается в цели."
+      },
+      {
+        "id": "valid_detour",
+        "answer": {
+          "commands": [
+            "R",
+            "L",
+            "R",
+            "R",
+            "R",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "expected": "solved",
+        "explanation": "Первый шаг и возврат допустимы. Более длинный маршрут тоже верен."
+      }
+    ],
+    "negative": [
+      {
+        "id": "empty",
+        "answer": {
+          "commands": []
+        },
+        "expected": "invalid",
+        "explanation": "Нужна хотя бы одна команда."
+      },
+      {
+        "id": "stops_early",
+        "answer": {
+          "commands": [
+            "R",
+            "R",
+            "R",
+            "D",
+            "D"
+          ]
+        },
+        "expected": "unsolved",
+        "explanation": "Этот путь заканчивается до цели."
+      },
+      {
+        "id": "foreign",
+        "answer": {
+          "commands": [
+            "Q"
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Q не является направлением U/R/D/L."
+      },
+      {
+        "id": "too_long",
+        "answer": {
+          "commands": [
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R",
+            "R"
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Максимум12 команд, а здесь13."
+      }
+    ]
+  },
+  "legacy_source": {
+    "path": "data/puzzle_fixtures.json",
+    "entry_id": "PUZ-003"
+  }
+}

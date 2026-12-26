@@ -1,0 +1,1169 @@
+[
+  {
+    "id": "REQ-001",
+    "title": "Свой постоянный супергерой; реальные занятия создают личную историю",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P1",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T007",
+      "DV-T015"
+    ],
+    "tests": [
+      "QA-001",
+      "QA-036"
+    ]
+  },
+  {
+    "id": "REQ-002",
+    "title": "Смешанная/семейная целевая аудитория; дети7–12 остаются важной группой с двумя подачами, старшие сегменты/игровые сценарии ещё проектируются",
+    "status": "approved",
+    "source": "USER-PLAN-20260911, audience clarified by USER-RADIUS-AUDIENCE-20260914/REDACTED/coordination/DV-DOC-PLACES-002_PACKET.md/message_id=not_exposed",
+    "stage": "P1",
+    "spec": "docs/01_scenarios.md",
+    "tasks": [
+      "DV-T006",
+      "DV-T012",
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-028",
+      "QA-036",
+      "QA-062"
+    ]
+  },
+  {
+    "id": "REQ-003",
+    "title": "Первый рынок Россия, русский язык",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "R1",
+    "spec": "docs/11_sources_constraints.md",
+    "tasks": [
+      "DV-T022"
+    ],
+    "tests": [
+      "QA-029",
+      "QA-042"
+    ]
+  },
+  {
+    "id": "REQ-004",
+    "title": "Android и iPhone",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "T1",
+    "spec": "docs/09_architecture.md",
+    "tasks": [
+      "DV-T001",
+      "DV-T002",
+      "DV-T003"
+    ],
+    "tests": [
+      "QA-005",
+      "QA-006",
+      "QA-043",
+      "QA-046",
+      "QA-047"
+    ]
+  },
+  {
+    "id": "REQ-005",
+    "title": "Разработка автором и Codex с точечными специалистами",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "G0",
+    "spec": "docs/13_roadmap.md",
+    "tasks": [
+      "DV-T001"
+    ],
+    "tests": [
+      "QA-034",
+      "QA-043"
+    ]
+  },
+  {
+    "id": "REQ-006",
+    "title": "Полная игра с этапами, GDD пригоден для исполнения",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "G0",
+    "spec": "GDD.md",
+    "tasks": [
+      "DV-T001"
+    ],
+    "tests": [
+      "QA-034",
+      "QA-046"
+    ]
+  },
+  {
+    "id": "REQ-007",
+    "title": "Первый результат — играбельный семейный цикл",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P1",
+    "spec": "docs/01_scenarios.md",
+    "tasks": [
+      "DV-T013",
+      "DV-T015"
+    ],
+    "tests": [
+      "QA-036"
+    ]
+  },
+  {
+    "id": "REQ-008",
+    "title": "Сначала 3D-герой/отдельные сцены, свободный мир позже",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P1",
+    "spec": "docs/08_ux_art_content.md",
+    "tasks": [
+      "DV-T007",
+      "DV-T027"
+    ],
+    "tests": [
+      "QA-028",
+      "QA-035"
+    ]
+  },
+  {
+    "id": "REQ-009",
+    "title": "Первый герой появляется сюрпризом",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P1",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T007",
+      "DV-T021"
+    ],
+    "tests": [
+      "QA-001",
+      "QA-002"
+    ]
+  },
+  {
+    "id": "REQ-010",
+    "title": "Второй геройL4 и7содержательныхдней; третийL6, наличие второго и тот же счётчик; первый герой сохраняется",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "R1",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T021"
+    ],
+    "tests": [
+      "QA-003",
+      "QA-027"
+    ],
+    "latest_owner_amendment": "coordination/DV-R1-OWNER-DECISIONS-20261021.json"
+  },
+  {
+    "id": "REQ-011",
+    "title": "Мягкий уход без потери постоянного прогресса",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P1",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T004",
+      "DV-T007"
+    ],
+    "tests": [
+      "QA-004"
+    ]
+  },
+  {
+    "id": "REQ-012",
+    "title": "Управляемые и автоматические соревнования — отдельные режимы",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P2",
+    "spec": "docs/05_competitions.md",
+    "tasks": [
+      "DV-T011",
+      "DV-T017",
+      "DV-T030"
+    ],
+    "tests": [
+      "QA-017",
+      "QA-018",
+      "QA-052",
+      "QA-050"
+    ]
+  },
+  {
+    "id": "REQ-013",
+    "title": "PvP и одновременный кооператив обязательны в R1",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P2",
+    "spec": "docs/05_competitions.md",
+    "tasks": [
+      "DV-T016",
+      "DV-T018"
+    ],
+    "tests": [
+      "QA-020",
+      "QA-021",
+      "QA-022",
+      "QA-051"
+    ]
+  },
+  {
+    "id": "REQ-014",
+    "title": "Общение готовыми фразами и эмоциями",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P2",
+    "spec": "docs/06_social_parent.md",
+    "tasks": [
+      "DV-T018",
+      "DV-T019"
+    ],
+    "tests": [
+      "QA-023",
+      "QA-025"
+    ]
+  },
+  {
+    "id": "REQ-015",
+    "title": "Дом, двор, школа, район, город, страна в первом публичном выпуске",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P2",
+    "spec": "docs/06_social_parent.md",
+    "tasks": [
+      "DV-T019",
+      "DV-T022"
+    ],
+    "tests": [
+      "QA-024"
+    ]
+  },
+  {
+    "id": "REQ-016",
+    "title": "Дом означает жилой дом, семья отдельно",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P2",
+    "spec": "docs/06_social_parent.md",
+    "tasks": [
+      "DV-T019"
+    ],
+    "tests": [
+      "QA-024",
+      "QA-033"
+    ]
+  },
+  {
+    "id": "REQ-017",
+    "title": "Личный и семейный телефон",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "P1",
+    "spec": "docs/03_activity_expeditions.md",
+    "tasks": [
+      "DV-T006",
+      "DV-T008"
+    ],
+    "tests": [
+      "QA-010",
+      "QA-025"
+    ]
+  },
+  {
+    "id": "REQ-018",
+    "title": "Прогулки оплачиваются только по измеренным шагам",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "T1",
+    "spec": "docs/03_activity_expeditions.md",
+    "tasks": [
+      "DV-T002",
+      "DV-T003",
+      "DV-T008"
+    ],
+    "tests": [
+      "QA-005",
+      "QA-006",
+      "QA-009"
+    ]
+  },
+  {
+    "id": "REQ-019",
+    "title": "Один выбранный носитель несёт общий телефон; измеренный интервал принадлежит только ему",
+    "status": "approved",
+    "source": "USER-PLAN-20260911, carrier clarified by USER-FAMILY-20260915/DEC-031/thread=REDACTED/message=msg_REDACTED/turn=REDACTED/approved_at_utc=2026-09-15T14:43:30.832Z",
+    "stage": "P1",
+    "spec": "docs/03_activity_expeditions.md",
+    "tasks": [
+      "DV-T008"
+    ],
+    "tests": [
+      "QA-008",
+      "QA-010"
+    ]
+  },
+  {
+    "id": "REQ-020",
+    "title": "Камера и распознавание чтения после проверки основной игры",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "R2",
+    "spec": "docs/12_experiments.md",
+    "tasks": [
+      "DV-T023",
+      "DV-T024"
+    ],
+    "tests": [
+      "QA-038",
+      "QA-039"
+    ]
+  },
+  {
+    "id": "REQ-021",
+    "title": "Бесплатная основа, дополнительные покупки взрослым без силы",
+    "status": "approved",
+    "source": "USER-PLAN-20260911",
+    "stage": "R1",
+    "spec": "docs/07_economy.md",
+    "tasks": [
+      "DV-T020"
+    ],
+    "tests": [
+      "QA-031"
+    ]
+  },
+  {
+    "id": "REQ-022",
+    "title": "Истории и нейросказки с подготовленной редактурой",
+    "status": "design_baseline",
+    "source": "SOURCE-SUMMARY",
+    "stage": "P1",
+    "spec": "docs/04_reading_puzzles.md",
+    "tasks": [
+      "DV-T010",
+      "DV-T012",
+      "DV-T028"
+    ],
+    "tests": [
+      "QA-013",
+      "QA-029"
+    ]
+  },
+  {
+    "id": "REQ-023",
+    "title": "Совместные задания вне экрана на одном телефоне с гостями",
+    "status": "design_baseline",
+    "source": "SOURCE-SUMMARY",
+    "stage": "P2",
+    "spec": "docs/05_competitions.md",
+    "tasks": [
+      "DV-T018"
+    ],
+    "tests": [
+      "QA-023"
+    ]
+  },
+  {
+    "id": "REQ-024",
+    "title": "Прогулки, накопительная экспедиция, гарантированные находки",
+    "status": "design_baseline",
+    "source": "SOURCE-SUMMARY",
+    "stage": "P1",
+    "spec": "docs/03_activity_expeditions.md",
+    "tasks": [
+      "DV-T009"
+    ],
+    "tests": [
+      "QA-011",
+      "QA-012"
+    ]
+  },
+  {
+    "id": "REQ-025",
+    "title": "Задачи с проверяемым ответом, бесплатными подсказками и практикой",
+    "status": "design_baseline",
+    "source": "SOURCE-SUMMARY",
+    "stage": "P1",
+    "spec": "docs/04_reading_puzzles.md",
+    "tasks": [
+      "DV-T010",
+      "DV-T028"
+    ],
+    "tests": [
+      "QA-015",
+      "QA-016"
+    ]
+  },
+  {
+    "id": "REQ-026",
+    "title": "Повторные истории дают меньше XP, новизна не сбрасывается сменой версии",
+    "status": "design_baseline",
+    "source": "SOURCE-SUMMARY",
+    "stage": "P1",
+    "spec": "docs/04_reading_puzzles.md",
+    "tasks": [
+      "DV-T004",
+      "DV-T010"
+    ],
+    "tests": [
+      "QA-013",
+      "QA-014"
+    ]
+  },
+  {
+    "id": "REQ-027",
+    "title": "Короткое управляемое испытание и ограниченное влияние параметров",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "P1",
+    "spec": "docs/05_competitions.md",
+    "tasks": [
+      "DV-T011",
+      "DV-T016"
+    ],
+    "tests": [
+      "QA-017",
+      "QA-020",
+      "QA-050",
+      "QA-051"
+    ]
+  },
+  {
+    "id": "REQ-028",
+    "title": "Подготовка, объяснимый автоматический расчёт, дневные квоты",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "P2",
+    "spec": "docs/05_competitions.md",
+    "tasks": [
+      "DV-T017",
+      "DV-T030"
+    ],
+    "tests": [
+      "QA-018",
+      "QA-052"
+    ]
+  },
+  {
+    "id": "REQ-029",
+    "title": "Кооператив с ролями и проверкой вклада",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "P2",
+    "spec": "docs/05_competitions.md",
+    "tasks": [
+      "DV-T018"
+    ],
+    "tests": [
+      "QA-021",
+      "QA-022"
+    ]
+  },
+  {
+    "id": "REQ-030",
+    "title": "Нет GPS ребёнка/связывания дома и школы через публичные таблицы",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "P2",
+    "spec": "docs/06_social_parent.md",
+    "tasks": [
+      "DV-T014",
+      "DV-T019"
+    ],
+    "tests": [
+      "QA-030",
+      "QA-033"
+    ]
+  },
+  {
+    "id": "REQ-031",
+    "title": "Авторизация, полномочия, согласие, восстановление и удаление",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1; mandatory parent administrator/cabinet superseded by USER-FAMILY-20260915/DEC-031/thread=REDACTED/message=msg_REDACTED/turn=REDACTED/approved_at_utc=2026-09-15T14:43:30.832Z",
+    "stage": "P1",
+    "spec": "docs/06_social_parent.md",
+    "tasks": [
+      "DV-T006",
+      "DV-T014"
+    ],
+    "tests": [
+      "QA-025",
+      "QA-026",
+      "QA-032"
+    ],
+    "boundary": "Техническая модель остаётся design_baseline: самостоятельный старт не отменяет авторизацию, изоляцию, восстановление, удаление и проверку права на покупку. Постоянный родительский кабинет и общее согласование каждого друга исключены; минимальные применимые действия взрослого исследуются по EXP-05/08 для конкретного сценария/канала. Организатор семейной группы не считается подтверждённым законным представителем."
+  },
+  {
+    "id": "REQ-032",
+    "title": "Экраны, состояния, доступность, полный реестр материалов",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "P1",
+    "spec": "docs/08_ux_art_content.md",
+    "tasks": [
+      "DV-T012",
+      "DV-T021"
+    ],
+    "tests": [
+      "QA-028",
+      "QA-029"
+    ]
+  },
+  {
+    "id": "REQ-033",
+    "title": "Трассировка, типизированные интерфейсы, точные задачи и версии",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "G0",
+    "spec": "docs/10_api_data.md",
+    "tasks": [
+      "DV-T001",
+      "DV-T005"
+    ],
+    "tests": [
+      "QA-034",
+      "QA-037",
+      "QA-044",
+      "QA-045",
+      "QA-048"
+    ]
+  },
+  {
+    "id": "REQ-034",
+    "title": "Непроверенные свойства датчиков проверяются на реальных устройствах",
+    "status": "research_required",
+    "source": "DESIGN-0.1",
+    "stage": "T1",
+    "spec": "docs/12_experiments.md",
+    "tasks": [
+      "DV-T002",
+      "DV-T003"
+    ],
+    "tests": [
+      "QA-005",
+      "QA-006",
+      "QA-009"
+    ]
+  },
+  {
+    "id": "REQ-035",
+    "title": "Серверная награда, идемпотентность, квоты, офлайн-очередь",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "P1",
+    "spec": "docs/10_api_data.md",
+    "tasks": [
+      "DV-T004",
+      "DV-T005",
+      "DV-T008"
+    ],
+    "tests": [
+      "QA-007",
+      "QA-008",
+      "QA-019"
+    ]
+  },
+  {
+    "id": "REQ-036",
+    "title": "Отдельная доступность платежей в России и восстановление прав",
+    "status": "research_required",
+    "source": "DESIGN-0.1",
+    "stage": "R1",
+    "spec": "docs/11_sources_constraints.md",
+    "tasks": [
+      "DV-T020"
+    ],
+    "tests": [
+      "QA-031",
+      "QA-042"
+    ]
+  },
+  {
+    "id": "REQ-037",
+    "title": "Требования магазинов, права/лицензии и допуск работы с детьми",
+    "status": "research_required",
+    "source": "DESIGN-0.1",
+    "stage": "P1",
+    "spec": "docs/11_sources_constraints.md",
+    "tasks": [
+      "DV-T014",
+      "DV-T022"
+    ],
+    "tests": [
+      "QA-029",
+      "QA-032",
+      "QA-042"
+    ]
+  },
+  {
+    "id": "REQ-038",
+    "title": "Производительность и семейная проверка с измеримыми критериями",
+    "status": "research_required",
+    "source": "DESIGN-0.1",
+    "stage": "P1",
+    "spec": "docs/12_experiments.md",
+    "tasks": [
+      "DV-T015",
+      "DV-T027"
+    ],
+    "tests": [
+      "QA-035",
+      "QA-036"
+    ]
+  },
+  {
+    "id": "REQ-039",
+    "title": "Локальная камера/движения после отдельного прототипа",
+    "status": "research_required",
+    "source": "DESIGN-0.1",
+    "stage": "R2",
+    "spec": "docs/12_experiments.md",
+    "tasks": [
+      "DV-T023"
+    ],
+    "tests": [
+      "QA-038"
+    ]
+  },
+  {
+    "id": "REQ-040",
+    "title": "Речь/русский язык после отдельной проверки, без идентификации",
+    "status": "research_required",
+    "source": "DESIGN-0.1",
+    "stage": "R2",
+    "spec": "docs/12_experiments.md",
+    "tasks": [
+      "DV-T024"
+    ],
+    "tests": [
+      "QA-039"
+    ]
+  },
+  {
+    "id": "REQ-041",
+    "title": "Экспедиции по местам и Академии: исследовать допустимый геостарт, таймер, партнёрскую модель и отсутствие двойной выплаты",
+    "status": "research_required",
+    "source": "DESIGN-0.1, clarified by USER-PLACES-20260914/REDACTED/coordination/DV-DOC-PLACES-001_PACKET.md/message_id=not_exposed",
+    "stage": "R2",
+    "spec": "docs/23_place_expeditions.md",
+    "tasks": [
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-040"
+    ]
+  },
+  {
+    "id": "REQ-042",
+    "title": "Свободный мир — возможный отдельный этап, не обязательство R1",
+    "status": "deferred",
+    "source": "DESIGN-0.1",
+    "stage": "R3",
+    "spec": "docs/12_experiments.md",
+    "tasks": [
+      "DV-T026"
+    ],
+    "tests": [
+      "QA-041"
+    ]
+  },
+  {
+    "id": "REQ-043",
+    "title": "Документация, численные расчёты, реальные тесты и принятие раздельны",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "G0",
+    "spec": "docs/15_qa.md",
+    "tasks": [
+      "DV-T001",
+      "DV-T013"
+    ],
+    "tests": [
+      "QA-034",
+      "QA-047",
+      "QA-048"
+    ]
+  },
+  {
+    "id": "REQ-044",
+    "title": "Баланс 1/7/30 дней, конечный каталог, повторы и проигрыши",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "G0",
+    "spec": "docs/07_economy.md",
+    "tasks": [
+      "DV-T004"
+    ],
+    "tests": [
+      "QA-034"
+    ]
+  },
+  {
+    "id": "REQ-045",
+    "title": "Лор, современные персонажи и первая арка имеют рабочий статус",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "G0",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T012",
+      "DV-T021"
+    ],
+    "tests": [
+      "QA-029"
+    ]
+  },
+  {
+    "id": "REQ-046",
+    "title": "Происхождение исходника/контента, референсы не выдаются за осмотренные",
+    "status": "design_baseline",
+    "source": "DESIGN-0.1",
+    "stage": "G0",
+    "spec": "docs/00_contract.md",
+    "tasks": [
+      "DV-T012"
+    ],
+    "tests": [
+      "QA-034",
+      "QA-029"
+    ]
+  },
+  {
+    "id": "REQ-047",
+    "title": "Фольклорные герои рассматриваются позже, редкость без превосходства",
+    "status": "deferred",
+    "source": "SOURCE-SUMMARY",
+    "stage": "R2",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-040"
+    ]
+  },
+  {
+    "id": "REQ-048",
+    "title": "Основной набор ровно из десяти арен с утверждёнными названиями",
+    "status": "approved",
+    "source": "USER-ARENAS-20260911/REDACTED/received_at_utc=2026-09-11T11:07:10Z",
+    "stage": "G0",
+    "spec": "docs/20_arena_catalog.md",
+    "tasks": [
+      "DV-T029",
+      "DV-T030",
+      "DV-T031"
+    ],
+    "tests": [
+      "QA-049",
+      "QA-052",
+      "QA-053"
+    ],
+    "current_release_plan_ref": "data/arena_catalog.json#current_release_plan",
+    "boundary": "Общий каталог10арен сохраняется; текущийR1 включаетМеловуюдуэль/Автоматику,8послеR1. Решение состава не означает реализацию."
+  },
+  {
+    "id": "REQ-049",
+    "title": "Категории арен: Смекалка, Скорость, Знания; конкретное распределение отдельно как design_baseline",
+    "status": "approved",
+    "source": "USER-ARENAS-20260911/REDACTED/received_at_utc=2026-09-11T11:07:10Z",
+    "stage": "G0",
+    "spec": "docs/20_arena_catalog.md",
+    "tasks": [
+      "DV-T029",
+      "DV-T031"
+    ],
+    "tests": [
+      "QA-049",
+      "QA-053"
+    ]
+  },
+  {
+    "id": "REQ-050",
+    "title": "Меловая дуэль выбрана первой ареной прототипа P1",
+    "status": "approved",
+    "source": "USER-FIRST-ARENA-20260911/direct-answer=Меловая дуэль — крестики-нолики",
+    "stage": "P1",
+    "spec": "docs/21_first_arena_plan.md",
+    "tasks": [
+      "DV-T029",
+      "DV-T011"
+    ],
+    "tests": [
+      "QA-049",
+      "QA-050"
+    ]
+  },
+  {
+    "id": "REQ-051",
+    "title": "Меловая дуэль: рабочие правила поля и будущего матча chalk-duel-0.1.0",
+    "status": "design_baseline",
+    "source": "DESIGN/DEC-018/chalk-duel-0.1.0",
+    "stage": "P1",
+    "spec": "docs/22_chalk_duel_spec.md",
+    "tasks": [
+      "DV-T011",
+      "DV-T016"
+    ],
+    "tests": [
+      "QA-050",
+      "QA-051"
+    ]
+  },
+  {
+    "id": "REQ-052",
+    "title": "XP арены только за зачётную победу человека:30XP, positive5/день, auto2; прочие исходы/бот/тренировка0; точные квотыR1 от21октября",
+    "status": "approved",
+    "source": "USER-PROGRESSION-20260914/REDACTED/coordination/DV-DOC-PROGRESSION-001_PACKET.md/message_id=not_exposed",
+    "stage": "P1",
+    "spec": "docs/07_economy.md",
+    "tasks": [
+      "DV-T004",
+      "DV-T011",
+      "DV-T016",
+      "DV-T017",
+      "DV-T030"
+    ],
+    "tests": [
+      "QA-054"
+    ],
+    "latest_owner_amendment": "coordination/DV-R1-OWNER-DECISIONS-20261021.json"
+  },
+  {
+    "id": "REQ-053",
+    "title": "XP события сохраняется: 100%, 80/20, 80/10/10; остаток активному, состав и активный закреплены на старте в одном детском профиле",
+    "status": "approved",
+    "source": "USER-PROGRESSION-20260914/REDACTED/coordination/DV-DOC-PROGRESSION-001_PACKET.md/message_id=not_exposed",
+    "stage": "P1",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T004",
+      "DV-T021"
+    ],
+    "tests": [
+      "QA-027",
+      "QA-055"
+    ]
+  },
+  {
+    "id": "REQ-054",
+    "title": "Новый герой L1, свободный выбор активного до занятия без переноса XP; Искры профиля, доверие герою взаимодействия",
+    "status": "approved",
+    "source": "USER-PROGRESSION-20260914/REDACTED/coordination/DV-DOC-PROGRESSION-001_PACKET.md/message_id=not_exposed",
+    "stage": "P1",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T004",
+      "DV-T007",
+      "DV-T021"
+    ],
+    "tests": [
+      "QA-055"
+    ]
+  },
+  {
+    "id": "REQ-055",
+    "title": "Счётчик7содержательныхдней вне арен без серии/сброса; принятые уровни командыL4/L6 и наличие второго перед третьим",
+    "status": "approved",
+    "source": "USER-PROGRESSION-20260914/REDACTED/coordination/DV-DOC-PROGRESSION-001_PACKET.md/message_id=not_exposed",
+    "stage": "R1",
+    "spec": "docs/02_hero_world.md",
+    "tasks": [
+      "DV-T004",
+      "DV-T021"
+    ],
+    "tests": [
+      "QA-056"
+    ],
+    "latest_owner_amendment": "coordination/DV-R1-OWNER-DECISIONS-20261021.json"
+  },
+  {
+    "id": "REQ-056",
+    "title": "Единые Экспедиции: измеренные маршруты и отдельные таймеры мест; один исследователь профиля на место, продолжение после ухода",
+    "status": "approved",
+    "source": "USER-PLACES-20260914/REDACTED/coordination/DV-DOC-PLACES-001_PACKET.md/message_id=not_exposed",
+    "stage": "R2",
+    "spec": "docs/23_place_expeditions.md",
+    "tasks": [
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-057"
+    ]
+  },
+  {
+    "id": "REQ-057",
+    "title": "Длительности мест, школьные коэффициенты 1/1.25/1.5 и квоты XP 1 на место, 2 на профиль за сутки приняты как baseline для проверки",
+    "status": "approved",
+    "source": "USER-PLACES-20260914/REDACTED/coordination/DV-DOC-PLACES-001_PACKET.md/message_id=not_exposed",
+    "stage": "R2",
+    "spec": "docs/23_place_expeditions.md",
+    "tasks": [
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-058"
+    ]
+  },
+  {
+    "id": "REQ-058",
+    "title": "Результат места: XP закреплённому составу, история исследователю, предмет профилю; гарантированные находки без виртуальных шагов и платного тупика",
+    "status": "approved",
+    "source": "USER-PLACES-20260914/REDACTED/coordination/DV-DOC-PLACES-001_PACKET.md/message_id=not_exposed",
+    "stage": "R2",
+    "spec": "docs/23_place_expeditions.md",
+    "tasks": [
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-060"
+    ]
+  },
+  {
+    "id": "REQ-059",
+    "title": "GPS/ГЛОНАСС и Яндекс Карты — желаемый старт экспедиции места; намерение не равно допуску SDK/канала",
+    "status": "approved",
+    "source": "USER-PLACES-20260914/REDACTED/coordination/DV-DOC-PLACES-001_PACKET.md/message_id=not_exposed",
+    "stage": "R2",
+    "spec": "docs/23_place_expeditions.md",
+    "tasks": [
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-059"
+    ]
+  },
+  {
+    "id": "REQ-060",
+    "title": "Допуск geo/MapKit для реальной mixed-аудитории и child/older/unknown flow; качество позиции, закрытые данные/лицензия исследуются отдельно от радиуса600м",
+    "status": "research_required",
+    "source": "DEC-028/USER-PLACES-20260914/REDACTED/coordination/DV-DOC-PLACES-001_PACKET.md/message_id=not_exposed; applicability clarified by USER-RADIUS-AUDIENCE-20260914/REDACTED/coordination/DV-DOC-PLACES-002_PACKET.md/message_id=not_exposed",
+    "stage": "R2",
+    "spec": "docs/12_experiments.md",
+    "tasks": [
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-059",
+      "QA-062"
+    ]
+  },
+  {
+    "id": "REQ-061",
+    "title": "Доступ к месту в круге d≤600м от опорной точки включительно; игрок выбирает кандидата, радиус не GPS-погрешность и не attendance",
+    "status": "approved",
+    "source": "USER-RADIUS-AUDIENCE-20260914/REDACTED/coordination/DV-DOC-PLACES-002_PACKET.md/message_id=not_exposed",
+    "stage": "R2",
+    "spec": "docs/23_place_expeditions.md",
+    "tasks": [
+      "DV-T025"
+    ],
+    "tests": [
+      "QA-061"
+    ]
+  },
+  {
+    "id": "REQ-062",
+    "title": "Самостоятельный старт без обязательного родительского кабинета и общего одобрения каждого друга; личный контроль игрока (контракт; поставка spec_pending)",
+    "status": "approved",
+    "source": "USER-FAMILY-20260915/DEC-031/thread=REDACTED/message=msg_REDACTED/turn=REDACTED/approved_at_utc=2026-09-15T14:43:30.832Z",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 обозначает спецификацию принятой продуктовой модели; этап поставки семейной функции ещё не назначен (delivery_stage=spec_pending). Документные проверки не подтверждают работающую функцию.",
+    "spec": "docs/24_family_group.md",
+    "tasks": [
+      "DV-T032"
+    ],
+    "tests": [
+      "QA-063"
+    ]
+  },
+  {
+    "id": "REQ-063",
+    "title": "Частная группа «Наш уголок»: личное приглашение и подтверждение, организатор управляет членством; взрослый гость или полноценный игрок (контракт; поставка spec_pending)",
+    "status": "approved",
+    "source": "USER-FAMILY-20260915/DEC-031/thread=REDACTED/message=msg_REDACTED/turn=REDACTED/approved_at_utc=2026-09-15T14:43:30.832Z",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 обозначает спецификацию принятой продуктовой модели; этап поставки семейной функции ещё не назначен (delivery_stage=spec_pending). Документные проверки не подтверждают работающую функцию.",
+    "spec": "docs/24_family_group.md",
+    "tasks": [
+      "DV-T032"
+    ],
+    "tests": [
+      "QA-064",
+      "QA-065"
+    ]
+  },
+  {
+    "id": "REQ-064",
+    "title": "Семейная летопись только по «Показать семье»: выбранные события, реакции и история недели без автоматической публикации или контроля отстающих (контракт; поставка spec_pending)",
+    "status": "approved",
+    "source": "USER-FAMILY-20260915/DEC-031/thread=REDACTED/message=msg_REDACTED/turn=REDACTED/approved_at_utc=2026-09-15T14:43:30.832Z",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 обозначает спецификацию принятой продуктовой модели; этап поставки семейной функции ещё не назначен (delivery_stage=spec_pending). Документные проверки не подтверждают работающую функцию.",
+    "spec": "docs/24_family_group.md",
+    "tasks": [
+      "DV-T032"
+    ],
+    "tests": [
+      "QA-066",
+      "QA-067"
+    ]
+  },
+  {
+    "id": "REQ-065",
+    "title": "Совместные форматы и первый семейный срез: приглашение/группа, летопись, реакции, совместное чтение и одна прогулочная история (контракт; поставка spec_pending)",
+    "status": "approved",
+    "source": "USER-FAMILY-20260915/DEC-031/thread=REDACTED/message=msg_REDACTED/turn=REDACTED/approved_at_utc=2026-09-15T14:43:30.832Z",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 обозначает спецификацию принятой продуктовой модели; этап поставки семейной функции ещё не назначен (delivery_stage=spec_pending). Документные проверки не подтверждают работающую функцию.",
+    "spec": "docs/24_family_group.md",
+    "tasks": [
+      "DV-T032"
+    ],
+    "tests": [
+      "QA-068"
+    ]
+  },
+  {
+    "id": "REQ-066",
+    "title": "Дополнительные семейные бонусы только косметические и сюжетные; обычные награды сохраняются, измеренные шаги и XP одного носителя не дублируются (контракт; поставка spec_pending)",
+    "status": "approved",
+    "source": "USER-FAMILY-20260915/DEC-031/thread=REDACTED/message=msg_REDACTED/turn=REDACTED/approved_at_utc=2026-09-15T14:43:30.832Z",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 обозначает спецификацию принятой продуктовой модели; этап поставки семейной функции ещё не назначен (delivery_stage=spec_pending). Документные проверки не подтверждают работающую функцию.",
+    "spec": "docs/24_family_group.md",
+    "tasks": [
+      "DV-T032"
+    ],
+    "tests": [
+      "QA-069",
+      "QA-070"
+    ]
+  },
+  {
+    "id": "REQ-067",
+    "title": "Семья отделена от команды героев одного игрока, команд игроков и будущих кланов; поздние возможности не обещаны автоматически в R1 (контракт; поставка spec_pending)",
+    "status": "approved",
+    "source": "USER-FAMILY-20260915/DEC-031/thread=REDACTED/message=msg_REDACTED/turn=REDACTED/approved_at_utc=2026-09-15T14:43:30.832Z",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 обозначает спецификацию принятой продуктовой модели; этап поставки семейной функции ещё не назначен (delivery_stage=spec_pending). Документные проверки не подтверждают работающую функцию.",
+    "spec": "docs/24_family_group.md",
+    "tasks": [
+      "DV-T032"
+    ],
+    "tests": [
+      "QA-071"
+    ]
+  },
+  {
+    "id": "REQ-068",
+    "title": "Отдельная базовая модель и собственный скелет каждого героя; совместимость по герою, стадии и версии",
+    "status": "approved",
+    "source": "USER-CHARACTERS-20260928/DEC-032/thread=REDACTED/message=msg_REDACTED/recorded_at_utc=2026-09-28T11:11:55.952Z; per-hero clarification=msg_REDACTED; exact quotes=reports/DV-DOC-CHARACTERS-001/authority.json",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 — место спецификации; реализация требует отдельного пакета и назначенного этапа (delivery_stage=spec_pending). Документные проверки не исполняют художественные, деформационные и runtime-сценарии.",
+    "spec": "docs/25_character_animation_wardrobe.md",
+    "tasks": [
+      "DV-T033"
+    ],
+    "tests": [
+      "QA-072",
+      "QA-073",
+      "QA-075",
+      "QA-078"
+    ]
+  },
+  {
+    "id": "REQ-069",
+    "title": "Убедительные движения, мимика и предметные контакты в стилизованном реализме",
+    "status": "approved",
+    "source": "USER-CHARACTERS-20260928/DEC-032/thread=REDACTED/message=msg_REDACTED/recorded_at_utc=2026-09-28T11:11:55.952Z; per-hero clarification=msg_REDACTED; exact quotes=reports/DV-DOC-CHARACTERS-001/authority.json",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 — место спецификации; реализация требует отдельного пакета и назначенного этапа (delivery_stage=spec_pending). Документные проверки не исполняют художественные, деформационные и runtime-сценарии.",
+    "spec": "docs/25_character_animation_wardrobe.md",
+    "tasks": [
+      "DV-T033"
+    ],
+    "tests": [
+      "QA-073",
+      "QA-074",
+      "QA-077",
+      "QA-080"
+    ]
+  },
+  {
+    "id": "REQ-070",
+    "title": "Сменная многослойная одежда с подгонкой, совместимостью и обратимым скрытием зон тела",
+    "status": "approved",
+    "source": "USER-CHARACTERS-20260928/DEC-032/thread=REDACTED/message=msg_REDACTED/recorded_at_utc=2026-09-28T11:11:55.952Z; per-hero clarification=msg_REDACTED; exact quotes=reports/DV-DOC-CHARACTERS-001/authority.json",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 — место спецификации; реализация требует отдельного пакета и назначенного этапа (delivery_stage=spec_pending). Документные проверки не исполняют художественные, деформационные и runtime-сценарии.",
+    "spec": "docs/25_character_animation_wardrobe.md",
+    "tasks": [
+      "DV-T033"
+    ],
+    "tests": [
+      "QA-075",
+      "QA-078",
+      "QA-080"
+    ]
+  },
+  {
+    "id": "REQ-071",
+    "title": "Независимые причёски и цвета волос, сменные аксессуары и предметы с корректным хватом",
+    "status": "approved",
+    "source": "USER-CHARACTERS-20260928/DEC-032/thread=REDACTED/message=msg_REDACTED/recorded_at_utc=2026-09-28T11:11:55.952Z; per-hero clarification=msg_REDACTED; exact quotes=reports/DV-DOC-CHARACTERS-001/authority.json",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 — место спецификации; реализация требует отдельного пакета и назначенного этапа (delivery_stage=spec_pending). Документные проверки не исполняют художественные, деформационные и runtime-сценарии.",
+    "spec": "docs/25_character_animation_wardrobe.md",
+    "tasks": [
+      "DV-T033"
+    ],
+    "tests": [
+      "QA-076",
+      "QA-077",
+      "QA-078",
+      "QA-080"
+    ]
+  },
+  {
+    "id": "REQ-072",
+    "title": "Производственный процесс персонажей, пробный набор и отдельная визуальная/мобильная приёмка",
+    "status": "design_baseline",
+    "source": "USER-CHARACTERS-20260928/DEC-033/thread=REDACTED/message=msg_REDACTED/recorded_at_utc=2026-09-28T11:11:55.952Z; per-hero clarification=msg_REDACTED; exact quotes=reports/DV-DOC-CHARACTERS-001/authority.json",
+    "stage": "G0",
+    "delivery_stage": "spec_pending",
+    "planning_note": "G0 — место спецификации; реализация требует отдельного пакета и назначенного этапа (delivery_stage=spec_pending). Документные проверки не исполняют художественные, деформационные и runtime-сценарии.",
+    "spec": "docs/25_character_animation_wardrobe.md",
+    "tasks": [
+      "DV-T033"
+    ],
+    "tests": [
+      "QA-072",
+      "QA-073",
+      "QA-074",
+      "QA-075",
+      "QA-076",
+      "QA-077",
+      "QA-078",
+      "QA-079",
+      "QA-080"
+    ]
+  }
+]

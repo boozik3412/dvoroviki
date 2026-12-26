@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "task_id": "DV-T001",
+  "packet_id": "DV-Q003",
+  "prepared_by_packet_id": "DV-Q002",
+  "qa_id": "QA-045",
+  "qa_ids": [
+    "QA-045",
+    "QA-046"
+  ],
+  "checked_at_utc": "2026-09-11T10:54:22.775Z",
+  "primary_platform": "Android",
+  "repository": {
+    "root": "X:/Workspace/Project"
+  },
+  "lock_policy": {
+    "floating_latest_allowed": false,
+    "version_ranges_allowed": false,
+    "automatic_highest_android_api_allowed": false,
+    "project_package_lock_required_in_DV_Q003": true,
+    "source_summary_attribute": "text eol=lf",
+    "repository_local_core_autocrlf": false,
+    "global_core_autocrlf_observed_unchanged": true
+  },
+  "unity": {
+    "hub": {
+      "version": "3.21.2",
+      "path": "X:\\Program Files\\Unity Hub\\Unity Hub.exe"
+    },
+    "editor": {
+      "version": "6000.3.24f1",
+      "changeset": "4e7b9b5b6244",
+      "file_version": "6000.3.24.5143451",
+      "path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Unity.exe",
+      "release_date_utc": "2026-09-10T14:47:57.906Z",
+      "source_type": "official_unity_release_api",
+      "source_url": "https://services.api.unity.com/unity/editor/release/v1/releases?limit=1&offset=0&order=RELEASE_DATE_DESC&stream=LTS&platform=WINDOWS&architecture=X86_64&version=6000.3.24f1"
+    },
+    "urp": {
+      "package": "com.unity.render-pipelines.universal",
+      "candidate_version": "17.3.0",
+      "unity_compatibility_declared": "6000.3",
+      "verification_state": "verified_in_client_manifest_and_packages_lock_prebuild",
+      "reason": "The installed official package metadata declares URP 17.3.0 for Unity 6000.3; client manifest and packages-lock both resolve the exact package, and Editor validation/tests compile. Artifact correspondence is still pending the implementation-commit build.",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.3.0",
+        "com.unity.shadergraph": "17.3.0",
+        "com.unity.render-pipelines.universal-config": "17.0.3"
+      },
+      "installed_metadata_path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\Resources\\PackageManager\\BuiltInPackages\\com.unity.render-pipelines.universal\\package.json",
+      "installed_metadata_sha256": "040CDFEC7F05101EEAEC0F097448CEA49681A874FB89FAE5A9F61F3D6408DC4B",
+      "official_documentation_url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.3/manual/index.html",
+      "official_compatibility_url": "https://docs.unity3d.com/6000.3/Documentation/Manual/urp/requirements.html",
+      "source_checked_at_utc": "2026-09-11T09:41:16.620Z",
+      "client_manifest_sha256": "3bd9a7304b0219ee358640635121419943d4b6daa1fc443258c3ec1ebb8bb983",
+      "client_packages_lock_sha256": "3ae763e0deb4b4828a51e2d53ae4913321ea51abd5ea15c597c4723d8a48e7f9"
+    }
+  },
+  "android_build_toolchain": {
+    "root": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer",
+    "minimum_api": 31,
+    "compile_api": 36,
+    "internal_target_api": 36,
+    "scripting_backend": "IL2CPP",
+    "target_architecture": "X86_64",
+    "supported_target_architectures": [
+      "X86_64",
+      "ARM64"
+    ],
+    "graphics_api": "OpenGLES3",
+    "build_system": "Gradle",
+    "artifact_format": "APK",
+    "verification_state": "configured_and_editor_validated_build_pending",
+    "api_selection_reason": "API 36 is an explicitly installed stable platform in the Unity-bundled SDK, matches Build Tools 36.0.0, and avoids floating Auto/highest behavior. API 37.0 is installed but is not selected without project validation. Google Play requires API 36 for new apps and updates from 2026-08-31; store release acceptance remains a later task.",
+    "api_policy_source_url": "https://support.google.com/googleplay/android-developer/answer/11926878?hl=en",
+    "sdk": {
+      "path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\SDK",
+      "platform_tools_version": "36.0.0",
+      "build_tools_version": "36.0.0",
+      "command_line_tools_version": "16.0",
+      "installed_platforms": [
+        {
+          "api": 34,
+          "package_revision": "2"
+        },
+        {
+          "api": 35,
+          "package_revision": "1"
+        },
+        {
+          "api": 36,
+          "package_revision": "2"
+        },
+        {
+          "api": "37.0",
+          "package_revision": "2"
+        }
+      ]
+    },
+    "ndk": {
+      "version": "27.2.12479018",
+      "release": "r27c",
+      "path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\NDK"
+    },
+    "jdk": {
+      "version": "17.0.18",
+      "runtime_version": "17.0.18+8",
+      "implementor": "Eclipse Adoptium",
+      "path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\OpenJDK"
+    },
+    "aapt2": {
+      "path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\SDK\\build-tools\\36.0.0\\aapt2.exe",
+      "version": "Android Asset Packaging Tool (aapt) 2.20-13193326",
+      "sha256": "babf3122e515ddb954c5ac4669e085ce990536c035e3072de30127bddd6e3608"
+    },
+    "apksigner": {
+      "wrapper_path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\SDK\\build-tools\\36.0.0\\apksigner.bat",
+      "wrapper_sha256": "549dd0028b0314a5112d6b56e2de7800e713f297da4508b513a735546e52ce38",
+      "jar_path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\SDK\\build-tools\\36.0.0\\lib\\apksigner.jar",
+      "jar_sha256": "3716d9311e55d2b0918a2fd9d54ba9e406c5f6abeea700b287f11259bc163dec",
+      "version": "0.9",
+      "java_path": "X:\\UnityEditors\\6000.3.24f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\OpenJDK\\bin\\java.exe",
+      "java_sha256": "5369cf92fc590944793e47cc9c9fef7955ce1a68de22ba22023cdd3513e87c2b",
+      "invocation": "java -jar"
+    }
+  },
+  "android_emulator_toolchain": {
+    "sdk_path": "X:\\Program Files (x86)\\Android\\android-sdk",
+    "platform_tools_version": "37.0.1",
+    "adb": {
+      "version": "37.0.1-15733141",
+      "path": "X:\\Program Files (x86)\\Android\\android-sdk\\platform-tools\\adb.exe"
+    },
+    "emulator": {
+      "version": "37.1.11.0",
+      "build_id": "15917651",
+      "path": "X:\\Program Files (x86)\\Android\\android-sdk\\emulator\\emulator.exe"
+    },
+    "command_line_tools_version": "23.0",
+    "system_image": {
+      "android_version": "12",
+      "api": 31,
+      "tag": "google_apis",
+      "abi": "x86_64",
+      "package_revision": "12",
+      "path": "X:\\Program Files (x86)\\Android\\android-sdk\\system-images\\android-31\\google_apis\\x86_64"
+    },
+    "avd": {
+      "name": "Dvoroviki_API31",
+      "alias": "android-emulator-01",
+      "hardware_profile": "pixel_4",
+      "ram_mb": 4096,
+      "gpu_enabled": true,
+      "gpu_mode": "auto",
+      "config_path": "X:\\Workspace\\.android\\avd\\Dvoroviki_API31.avd\\config.ini"
+    }
+  },
+  "server_dotnet": {
+    "executable": "X:\\Program Files\\dotnet\\dotnet.exe",
+    "selected_sdk": "10.0.401",
+    "installed_sdks": [
+      "9.0.315",
+      "10.0.301",
+      "10.0.401"
+    ],
+    "selected_runtime": {
+      "Microsoft.NETCore.App": "10.0.12",
+      "Microsoft.AspNetCore.App": "10.0.12"
+    },
+    "installed_runtimes": {
+      "Microsoft.NETCore.App": [
+        "8.0.28",
+        "9.0.17",
+        "10.0.9",
+        "10.0.12"
+      ],
+      "Microsoft.AspNetCore.App": [
+        "8.0.28",
+        "9.0.17",
+        "10.0.9",
+        "10.0.12"
+      ],
+      "Microsoft.WindowsDesktop.App": [
+        "8.0.28",
+        "9.0.17",
+        "10.0.9",
+        "10.0.12"
+      ]
+    }
+  },
+  "support_tools": {
+    "git": {
+      "version": "2.47.1.windows.2",
+      "path": "X:\\Program Files\\Git\\cmd\\git.exe"
+    },
+    "python": {
+      "version": "3.13.1",
+      "path": "X:\\Python313\\python.exe"
+    }
+  },
+  "client_project": {
+    "root": "client",
+    "scene": "client/Assets/Dvoroviki/Scenes/Bootstrap.unity",
+    "bootstrap_view": "client/Assets/Dvoroviki/Scripts/BootstrapView.cs",
+    "build_entry": "client/Assets/Dvoroviki/Editor/SmokeBuild.cs",
+    "build_script": "build-scripts/build-smoke.ps1",
+    "urp_asset": "client/Assets/Dvoroviki/Settings/DvorovikiURP.asset",
+    "renderer_asset": "client/Assets/Dvoroviki/Settings/DvorovikiRenderer.asset",
+    "package_identifier": "com.dvoroviki.prototype",
+    "orientation": "Portrait",
+    "manifest_sha256": "3bd9a7304b0219ee358640635121419943d4b6daa1fc443258c3ec1ebb8bb983",
+    "packages_lock_sha256": "3ae763e0deb4b4828a51e2d53ae4913321ea51abd5ea15c597c4723d8a48e7f9",
+    "project_version_sha256": "7a43a06dfe51c4e3933c5a7848320925ce96e667f8c7736557d13a02007e9860",
+    "editor_validation": "PASS",
+    "editmode_tests": {
+      "red": "3 failed because Dvoroviki.BootstrapView was absent",
+      "green": "3 passed"
+    },
+    "network_or_sensor_features": false,
+    "additional_android_permissions_requested": false
+  },
+  "ios": {
+    "state": "deferred_by_owner",
+    "mac_access": "not_verified",
+    "xcode_version": "not_verified",
+    "ios_sdk_version": "not_verified",
+    "signing": "not_verified",
+    "physical_iphone": "not_verified"
+  },
+  "completion_limit": "The client package lock and Editor validation are fixed. Correspondence with the implementation commit and actual APK is recorded by the DV-Q003 build evidence; physical QA-047 and iOS remain incomplete."
+}

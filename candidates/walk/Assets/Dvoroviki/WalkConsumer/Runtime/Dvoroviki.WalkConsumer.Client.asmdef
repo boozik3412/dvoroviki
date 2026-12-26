@@ -1,0 +1,19 @@
+{
+  "name": "Dvoroviki.WalkConsumer.Client",
+  "rootNamespace": "Dvoroviki.WalkConsumer.Client",
+  "references": [
+    "Dvoroviki.Headquarters.Client",
+    "Dvoroviki.Activity.Client",
+    "Dvoroviki.ActivityDelivery.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Headquarters.dll", "Progression.dll"],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

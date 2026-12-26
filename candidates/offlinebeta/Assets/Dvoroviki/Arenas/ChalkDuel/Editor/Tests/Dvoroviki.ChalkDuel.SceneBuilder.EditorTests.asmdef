@@ -1,0 +1,21 @@
+{
+  "name": "Dvoroviki.ChalkDuel.SceneBuilder.EditorTests",
+  "rootNamespace": "Dvoroviki.Arenas.ChalkDuel.Editor.Tests",
+  "references": [
+    "Dvoroviki.ChalkDuel.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Dvoroviki.HeadquartersDelivery.EditorTests",
+  "rootNamespace": "Dvoroviki.HeadquartersDelivery.Tests.Editor",
+  "references": [
+    "Dvoroviki.HeadquartersDelivery.Client",
+    "Dvoroviki.HeadquartersDelivery.Editor",
+    "Dvoroviki.Headquarters.Client",
+    "Dvoroviki.ChalkDuel.Client",
+    "Dvoroviki.ImpulseRuntime.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Headquarters.dll", "Progression.dll", "ChalkDuel.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

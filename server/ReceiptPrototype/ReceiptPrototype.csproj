@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="10.0.3" />
+    <ProjectReference Include="../../domain/Progression/Progression.csproj" />
+    <EmbeddedResource Include="Storage/001_initial.sql" Condition="Exists('Storage/001_initial.sql')" />
+    <EmbeddedResource Include="Storage/002_activity.sql" Condition="Exists('Storage/002_activity.sql')" />
+    <None Include="../../data/balance.json" Link="balance.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../data/puzzle_fixtures.json" Link="puzzle_fixtures.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

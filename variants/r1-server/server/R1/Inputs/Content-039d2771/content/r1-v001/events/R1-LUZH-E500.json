@@ -1,0 +1,93 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "event_id": "R1-LUZH-E500",
+  "event_family": "puddle_islands_node_500",
+  "region_key": "puddle_islands",
+  "node_order": 1,
+  "payload": {
+    "schema_version": 1,
+    "fixture_kind": "local_expedition_event",
+    "source_id": "R1-LUZH-E500",
+    "source_id_kind": "local_editorial_id",
+    "source_path": "content/r1-v001/events/R1-LUZH-E500.json",
+    "display_title": "Круг на синей бумаге",
+    "content_status": "draft",
+    "editorial_status": "editorial_pending",
+    "rights_status": "rights_review_pending",
+    "owner_status": "owner_acceptance_pending",
+    "runtime_status": "NOT_RUN",
+    "runtime_schema": false,
+    "runtime_event_id": null,
+    "region_label": "Лужные острова",
+    "region_id": null,
+    "node_order": 1,
+    "threshold": {
+      "value": 500,
+      "unit": "accumulated_weighted_expedition_progress"
+    },
+    "progress_resets_between_days": false,
+    "progress_resets_between_nodes": false,
+    "prerequisite_text": "Регион «Лужные острова» доступен после четвёртого узла предыдущего региона; накоплено 500 единиц взвешенного прогресса этого региона.",
+    "panels": [
+      {
+        "order": 1,
+        "text": "В журнале героя остаются четыре меловые отметки. На следующем вымышленном развороте они складываются в круглую рамку вокруг синих островков. Это продолжение рассказа после прогулки, а не карта настоящей воды."
+      },
+      {
+        "order": 2,
+        "text": "На одном островке виден незамкнутый круг. Герой сравнивает его с отметкой из Меловых кварталов: часть узора похожа, но полного совпадения ещё нет. Можно сначала рассмотреть форму или рядом нарисовать оба знака."
+      },
+      {
+        "order": 3,
+        "text": "Герой сохраняет зарисовку и прикрепляет наклейку «Синий круг». На странице остаётся место для дальнейшей проверки. История продолжится по накопленному прогрессу, без поиска реального берега."
+      }
+    ],
+    "reply_variants": [
+      {
+        "order": 1,
+        "text": "Сравним форму двух знаков",
+        "fragment_available": false
+      },
+      {
+        "order": 2,
+        "text": "Нарисуем их рядом в журнале",
+        "fragment_available": false
+      }
+    ],
+    "reply_variants_equivalent": true,
+    "outcome_text": "Герой заметил сходство знаков и сохранил точную зарисовку, не объявляя Мяч найденным.",
+    "guaranteed_finds": [
+      {
+        "category": "Наклейка в журнал",
+        "item_id": null,
+        "working_label": "Синий круг"
+      }
+    ],
+    "story_fragment": null,
+    "module_parameters": null,
+    "module_effect": null,
+    "opens_once_per": "profile_region_node",
+    "repeat_grants_find": false,
+    "additional_xp": 0,
+    "additional_sparks": 0,
+    "editorial_open_questions": [
+      "Принять или отредактировать точные сюжет/название/формулировки до production content.",
+      "Подтвердить возрастную понятность и права; арт и озвучка не изготовлены.",
+      "Канонические event/region/item IDs и эффект модуля остаются OPEN."
+    ]
+  },
+  "legacy_source": null
+}

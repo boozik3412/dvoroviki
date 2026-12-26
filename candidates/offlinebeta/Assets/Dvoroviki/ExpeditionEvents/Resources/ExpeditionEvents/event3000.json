@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "fixture_kind": "local_expedition_event",
+  "source_id": "DV-CONTENT002-E3000",
+  "source_id_kind": "local_editorial_id",
+  "source_path": "content/p1/expedition-editorial-v001/EVENTS.md",
+  "display_title": "Обход меловой стены",
+  "content_status": "draft",
+  "editorial_status": "editorial_pending",
+  "rights_status": "rights_review_pending",
+  "owner_status": "owner_acceptance_pending",
+  "runtime_status": "NOT_RUN",
+  "runtime_schema": false,
+  "runtime_event_id": null,
+  "region_label": "Меловые кварталы",
+  "region_id": null,
+  "node_order": 3,
+  "threshold": {
+    "value": 3000,
+    "unit": "accumulated_weighted_expedition_progress"
+  },
+  "progress_resets_between_days": false,
+  "progress_resets_between_nodes": false,
+  "prerequisite_text": "Профиль впервые достиг порога 3000 накопленного взвешенного прогресса региона; узел 1500 уже доступен",
+  "panels": [
+    {
+      "order": 1,
+      "text": "На нарисованной дорожке перед героем оказывается невысокая меловая стена из крупных плит. Через неё не нужно перелезать: по краям видны свободные клетки, а на земле достаточно места, чтобы сначала наметить обход."
+    },
+    {
+      "order": 2,
+      "text": "Герой рассматривает край стены и раскрывает журнал на чистой странице. Игрок выбирает реплику: сначала проверить свободные клетки или сначала набросать маршрут. В обоих вариантах герой спокойно находит безопасный обход в пределах вымышленной сцены."
+    },
+    {
+      "order": 3,
+      "text": "За стеной герой замечает закрытый футляр с обозначением боковой специализации. Внутри находится модуль без указанных характеристик. Герой не устанавливает его в этой карточке, а только фиксирует находку в журнале."
+    }
+  ],
+  "reply_variants": [
+    {"order": 1, "text": "Проверим свободные клетки по краю", "fragment_available": false},
+    {"order": 2, "text": "Сначала нарисуем обход в журнале", "fragment_available": false}
+  ],
+  "reply_variants_equivalent": true,
+  "outcome_text": "герой обошёл препятствие и продолжил экспедицию.",
+  "guaranteed_finds": [
+    {"category": "Модуль боковой специализации", "item_id": null, "working_label": null}
+  ],
+  "story_fragment": null,
+  "module_parameters": null,
+  "module_effect": null,
+  "opens_once_per": "profile_region_node",
+  "repeat_grants_find": false,
+  "additional_xp": 0,
+  "additional_sparks": 0,
+  "editorial_open_questions": [
+    "Утвердить или заменить название события и вид мелового препятствия.",
+    "Проверить, достаточно ли явно комикс отделяет вымышленный обход от задания перелезать через реальные препятствия.",
+    "Название, параметры и эффект модуля оставить будущей продуктовой и балансной спецификации."
+  ]
+}

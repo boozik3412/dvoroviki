@@ -1,0 +1,21 @@
+{
+  "name": "Dvoroviki.WalkConsumer.PlayModeTests",
+  "rootNamespace": "Dvoroviki.WalkConsumer.Client.Tests.PlayMode",
+  "references": [
+    "Dvoroviki.WalkConsumer.Client",
+    "Dvoroviki.Headquarters.Client",
+    "Dvoroviki.Activity.Client",
+    "Dvoroviki.ActivityDelivery.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Headquarters.dll", "Progression.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

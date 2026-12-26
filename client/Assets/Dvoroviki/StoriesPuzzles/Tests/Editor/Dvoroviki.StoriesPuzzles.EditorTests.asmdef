@@ -1,0 +1,19 @@
+{
+  "name": "Dvoroviki.StoriesPuzzles.EditorTests",
+  "rootNamespace": "Dvoroviki.StoriesPuzzles.Client.Tests.Editor",
+  "references": [
+    "Dvoroviki.StoriesPuzzles.Client",
+    "Dvoroviki.Headquarters.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Headquarters.dll", "Progression.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

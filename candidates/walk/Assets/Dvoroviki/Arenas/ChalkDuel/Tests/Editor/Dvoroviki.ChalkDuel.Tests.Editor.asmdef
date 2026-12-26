@@ -1,0 +1,24 @@
+{
+  "name": "Dvoroviki.ChalkDuel.Tests.Editor",
+  "rootNamespace": "Dvoroviki.Arenas.ChalkDuel.Tests.Editor",
+  "references": [
+    "Dvoroviki.ChalkDuel.Client",
+    "Dvoroviki.ChalkDuel.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "ChalkDuel.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

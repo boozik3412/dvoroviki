@@ -1,0 +1,93 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "event_id": "R1-LEAF-E3000",
+  "event_family": "leaf_city_node_3000",
+  "region_key": "leaf_city",
+  "node_order": 3,
+  "payload": {
+    "schema_version": 1,
+    "fixture_kind": "local_expedition_event",
+    "source_id": "R1-LEAF-E3000",
+    "source_id_kind": "local_editorial_id",
+    "source_path": "content/r1-v001/events/R1-LEAF-E3000.json",
+    "display_title": "Лента одинаковых кругов",
+    "content_status": "draft",
+    "editorial_status": "editorial_pending",
+    "rights_status": "rights_review_pending",
+    "owner_status": "owner_acceptance_pending",
+    "runtime_status": "NOT_RUN",
+    "runtime_schema": false,
+    "runtime_event_id": null,
+    "region_label": "Листоград",
+    "region_id": null,
+    "node_order": 3,
+    "threshold": {
+      "value": 3000,
+      "unit": "accumulated_weighted_expedition_progress"
+    },
+    "progress_resets_between_days": false,
+    "progress_resets_between_nodes": false,
+    "prerequisite_text": "Регион «Листоград» доступен после четвёртого узла предыдущего региона; накоплено 3000 единиц взвешенного прогресса этого региона, предыдущий узел уже доступен.",
+    "panels": [
+      {
+        "order": 1,
+        "text": "На следующей странице вымышленная машина штампует одинаковые бумажные круги. Лента закрывает проход к шкафчику с надписью «Образцы». Герой не предлагает трогать настоящие механизмы."
+      },
+      {
+        "order": 2,
+        "text": "Герой находит нарисованный рычажок паузы внутри комикса. Можно сначала проверить знак на нём или проследить, откуда выходит лента. В обоих вариантах бумажная машина замирает, а проход остаётся свободным."
+      },
+      {
+        "order": 3,
+        "text": "Рядом со шкафчиком лежит футляр модуля боковой специализации. Герой отмечает его отдельно от круглого образца. Эффект модуля остаётся будущим продуктовым решением; находка не добавляет вторую награду за шаги."
+      }
+    ],
+    "reply_variants": [
+      {
+        "order": 1,
+        "text": "Сначала проверим знак паузы",
+        "fragment_available": false
+      },
+      {
+        "order": 2,
+        "text": "Проследим путь бумажной ленты",
+        "fragment_available": false
+      }
+    ],
+    "reply_variants_equivalent": true,
+    "outcome_text": "Вымышленная машина поставлена на паузу; проход к образцам открыт.",
+    "guaranteed_finds": [
+      {
+        "category": "Модуль боковой специализации",
+        "item_id": null,
+        "working_label": null
+      }
+    ],
+    "story_fragment": null,
+    "module_parameters": null,
+    "module_effect": null,
+    "opens_once_per": "profile_region_node",
+    "repeat_grants_find": false,
+    "additional_xp": 0,
+    "additional_sparks": 0,
+    "editorial_open_questions": [
+      "Принять или отредактировать точные сюжет/название/формулировки до production content.",
+      "Подтвердить возрастную понятность и права; арт и озвучка не изготовлены.",
+      "Канонические event/region/item IDs и эффект модуля остаются OPEN."
+    ]
+  },
+  "legacy_source": null
+}

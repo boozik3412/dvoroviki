@@ -1,0 +1,34 @@
+{
+  "contract_version": "r1-wire-1.2.0",
+  "file": "contract-v1.2-cf06.json",
+  "sha256": "7539ddbb54164d65c9c570b36969fc13f2a16816478cd9a6b08d06998ad22ee0",
+  "checkpoint_commit": "67629431cdef72aa54b36934018e928bbc6a5944",
+  "contract_revision": "r1-wire-1.2.0-cf06",
+  "erratum": {"id":"CF06","path":"/rules/varezhka/version","before":"varezhka-baseline-0.1","after":"varezhka-r1-1","wire_version_unchanged":true,"gameplay_changed":false},
+  "self_contained": true,
+  "required_extensions": [],
+  "previous": [
+    {
+      "file": "contract-v1.2.json",
+      "sha256": "699c112340e790fbf3fa5eb6e971df53fead378b597a91b4f2ef28841eace4dc",
+      "commit": "edb9298d12ed6ed7cddf4e46b0cc5cb2609d90c3"
+    },
+    {
+      "file": "contract-v1.1.json",
+      "sha256": "f456d7ef1aac377d3b633742ea08952cf8bf2b7095bcf8dba14a46d99483cf7d",
+      "commit": "6b217d6951536dff25c9e94ab00523bb80d84100"
+    },
+    {
+      "file": "contract-v1.json",
+      "sha256": "b30088be2e74342ddeec7264512953bb0758170936380130a1ea25287ceae839",
+      "commit": "78c218fcb835f75f788a2da76b75c6e034f0f749"
+    }
+  ],
+  "proposals_active": false,
+  "runtime_acceptance": "NOT_ESTABLISHED_FOR_1_2; new runtime authority required,8/8 consumed",
+  "endpoint": {
+    "server_fixture": "http://127.0.0.1:18190",
+    "postgres_fixture": "127.0.0.1:18191",
+    "client_copied_fixture_port": "18193 separately coordinator-authorized; not bound or controlled by this server task"
+  }
+}

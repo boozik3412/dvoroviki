@@ -1,0 +1,25 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "catalog_id": "HQ-R1-010",
+  "runtime_item_id": null,
+  "title": "Часы без спешки",
+  "description": "Декоративный циферблат с крупными цветными секторами. Не изменяет серверные сутки, сроки, награды или продолжительность занятий.",
+  "placement": "wall",
+  "price_sparks": 120,
+  "cash_price": 0,
+  "functional_effect": "none",
+  "source_status": "design_baseline_catalog_draft"
+}

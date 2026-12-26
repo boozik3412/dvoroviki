@@ -1,0 +1,271 @@
+{
+  "source": "reports\\DV-ART004-APPROVAL\\20260913-final-pair-review\\inputs\\interaction_layout.png",
+  "source_sha256": "246166a9782c64031e20cd06594aed64426aa9f9c75cc65997e54fd4542251f4",
+  "assets": [
+    {
+      "name": "avatar",
+      "source_crop": [
+        139,
+        32,
+        269,
+        165
+      ],
+      "operation": "crop + circular edge mask",
+      "sha256": "39f42dd69ec14b940ca7a0f214b516ef1c2d337a026d71b4705c76a8784e6a02"
+    },
+    {
+      "name": "logo",
+      "source_crop": [
+        405,
+        11,
+        634,
+        101
+      ],
+      "operation": "crop",
+      "sha256": "48356d319a332058bcfa6cb1c706b4c69d9f388e2b0509289c67c61a0b1e77ce"
+    },
+    {
+      "name": "need-food",
+      "source_crop": [
+        173,
+        188,
+        252,
+        267
+      ],
+      "operation": "crop + circular edge mask",
+      "sha256": "e63eeb54b568986530adde8ee63abecad345d3e8b3db741b99a734a454b832e9"
+    },
+    {
+      "name": "need-energy",
+      "source_crop": [
+        409,
+        187,
+        487,
+        265
+      ],
+      "operation": "crop + circular edge mask",
+      "sha256": "a16b13b97c50ef7f2a35902c226bc08fe56dbe68e895ae85eb4b7dadc1998151"
+    },
+    {
+      "name": "need-mood",
+      "source_crop": [
+        641,
+        187,
+        718,
+        266
+      ],
+      "operation": "crop + circular edge mask",
+      "sha256": "8155d5c7bac3442363e90847f1a05e83ae6619d523ab90b57fb5cb40bc94a96f"
+    },
+    {
+      "name": "walk",
+      "source_crop": [
+        177,
+        1031,
+        253,
+        1114
+      ],
+      "operation": "crop",
+      "sha256": "a3c5e64a0b2260b03bba2ca1e18a533272667972944445faccf04cb66636b81e"
+    },
+    {
+      "name": "arena",
+      "source_crop": [
+        539,
+        1020,
+        651,
+        1114
+      ],
+      "operation": "crop",
+      "sha256": "cfbd1bb9745e93dd463e468d28a0d2bdaa84adcdfd045290b41ea049e370c6be"
+    },
+    {
+      "name": "stories",
+      "source_crop": [
+        181,
+        1138,
+        311,
+        1215
+      ],
+      "operation": "crop",
+      "sha256": "773af999a152781084d83448265d678e633b19e4055559273ef67a27f887739f"
+    },
+    {
+      "name": "tasks",
+      "source_crop": [
+        545,
+        1138,
+        653,
+        1215
+      ],
+      "operation": "crop",
+      "sha256": "e6c347d2b221972f5e8f28276f21ed912e841414ccbd9ccb7172a94d6c87f5c3"
+    },
+    {
+      "name": "care-food",
+      "source_crop": [
+        212,
+        1268,
+        308,
+        1325
+      ],
+      "operation": "crop",
+      "sha256": "f905a55f37705965ae4bfdabb6097b9201ccaef9c01da0524976c0fb092dd658"
+    },
+    {
+      "name": "care-play",
+      "source_crop": [
+        384,
+        1268,
+        463,
+        1325
+      ],
+      "operation": "crop",
+      "sha256": "4cdaf2182a50e1baa1fd0ed376d464267ac77fd90a5226260d5ec1771329b2c8"
+    },
+    {
+      "name": "care-wash",
+      "source_crop": [
+        570,
+        1266,
+        641,
+        1325
+      ],
+      "operation": "crop",
+      "sha256": "01a5f324896dd4f3f6116bb63ae834a01357ee9a8767492e91efd3433fdf3c5c"
+    },
+    {
+      "name": "care-rest",
+      "source_crop": [
+        726,
+        1268,
+        808,
+        1324
+      ],
+      "operation": "crop",
+      "sha256": "6ce5b87396dbd499f9b4bc1ec8423da7a8c522a254994c20d950d371b97b78f0"
+    },
+    {
+      "name": "nav-home",
+      "source_crop": [
+        187,
+        1387,
+        263,
+        1447
+      ],
+      "operation": "crop",
+      "sha256": "36ca02aa10bbaa33a6729dad7fa76a0e880b2ac5c3254df044706a390c9e1012"
+    },
+    {
+      "name": "nav-adventures",
+      "source_crop": [
+        381,
+        1388,
+        450,
+        1450
+      ],
+      "operation": "crop",
+      "sha256": "5b53f601504d121213ba88079403a78cab7bd2727b4c29102203e9ae75bb5d28"
+    },
+    {
+      "name": "nav-games",
+      "source_crop": [
+        557,
+        1389,
+        651,
+        1451
+      ],
+      "operation": "crop",
+      "sha256": "a57f162fbfdf3244b73bc7f2dbb87f533c19b01c29577d58b69ab801b6292afb"
+    },
+    {
+      "name": "nav-friends",
+      "source_crop": [
+        751,
+        1389,
+        826,
+        1452
+      ],
+      "operation": "crop",
+      "sha256": "87c2f7f1a4126fbcc7fa29f57a5f1273b213fdbc22f8981d0899481703855be5"
+    },
+    {
+      "name": "skin-blue",
+      "source_crop": [
+        686,
+        78,
+        888,
+        146
+      ],
+      "operation": "preserve original end caps; stretch supplied clean background strip across text/icon area",
+      "strip_x": 750,
+      "edge": 18,
+      "sha256": "9e04851734bf654f268e988243ea065fb6ed92d2721d94ab2a1e58c3d9372f31"
+    },
+    {
+      "name": "skin-gold",
+      "source_crop": [
+        147,
+        1009,
+        505,
+        1128
+      ],
+      "operation": "preserve original end caps; stretch supplied clean background strip across text/icon area",
+      "strip_x": 257,
+      "edge": 20,
+      "sha256": "755ef6740b4fb77f140967aa79be9653f4206fdd42bfebe63e28b349671b4580"
+    },
+    {
+      "name": "skin-arena",
+      "source_crop": [
+        519,
+        1009,
+        882,
+        1128
+      ],
+      "operation": "preserve original end caps; stretch supplied clean background strip across text/icon area",
+      "strip_x": 665,
+      "edge": 20,
+      "sha256": "aa559498398052fe77a58e649748523770836b82fd69d3e25f9fa94fba2f4562"
+    },
+    {
+      "name": "skin-orange",
+      "source_crop": [
+        146,
+        1133,
+        506,
+        1222
+      ],
+      "operation": "preserve original end caps; stretch supplied clean background strip across text/icon area",
+      "strip_x": 311,
+      "edge": 18,
+      "sha256": "65f6d723d660534aad93a19188600e5083497f5f69d7b36d44384197e890d7ac"
+    },
+    {
+      "name": "skin-purple",
+      "source_crop": [
+        518,
+        1133,
+        882,
+        1222
+      ],
+      "operation": "preserve original end caps; stretch supplied clean background strip across text/icon area",
+      "strip_x": 655,
+      "edge": 18,
+      "sha256": "08f52e9f3c9cd4725dd97124995edc18b12321178c7157f0331c98822fcc0a5d"
+    },
+    {
+      "name": "skin-nav",
+      "source_crop": [
+        108,
+        1379,
+        919,
+        1510
+      ],
+      "operation": "preserve original end caps; stretch supplied clean background strip across text/icon area",
+      "strip_x": 286,
+      "edge": 26,
+      "sha256": "94fcb85b88b2ee5a4f4b4933461221ea10a2870fd66090e3aaca2296b6ee282b"
+    }
+  ]
+}

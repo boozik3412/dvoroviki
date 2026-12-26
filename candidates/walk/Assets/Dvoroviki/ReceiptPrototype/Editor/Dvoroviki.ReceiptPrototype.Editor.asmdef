@@ -1,0 +1,13 @@
+{
+  "name": "Dvoroviki.ReceiptPrototype.Editor",
+  "rootNamespace": "Dvoroviki.ReceiptPrototype.Editor",
+  "references": ["Dvoroviki.ReceiptPrototype.Client"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": false,
+  "defineConstraints": ["DV_INTERNAL_RECEIPT"],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

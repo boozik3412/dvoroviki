@@ -1,0 +1,21 @@
+{
+  "name": "Dvoroviki.ChalkDuel.Editor",
+  "rootNamespace": "Dvoroviki.Arenas.ChalkDuel.Editor",
+  "references": [
+    "Dvoroviki.ChalkDuel.Client",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "ChalkDuel.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

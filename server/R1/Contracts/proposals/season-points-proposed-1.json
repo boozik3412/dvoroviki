@@ -1,0 +1,96 @@
+{
+  "proposal_version": "r1-season-points-proposed-1",
+  "active": false,
+  "status": "OWNER_DECISION_PENDING",
+  "scopes": [
+    "home",
+    "yard",
+    "school",
+    "district",
+    "city",
+    "country"
+  ],
+  "family_is_territorial_scope": false,
+  "no_cross_mode_total": true,
+  "no_elo": true,
+  "epoch": "Owner-fixed actual R1 launch UTC day, never fixture epoch",
+  "season_days": 28,
+  "day_timezone": "UTC",
+  "tables": {
+    "chalk": {
+      "win": 10,
+      "draw": 5,
+      "loss": 0,
+      "source": "settled server human PvP",
+      "ranked_match_daily_pool": "digital_pvp_5",
+      "pair_first_settled_per_day": 2
+    },
+    "automatics": {
+      "active": false,
+      "requires": "Owner-approved corrected complete model",
+      "win": 10,
+      "draw": 5,
+      "loss": 0,
+      "source": "settled server equal-class human program PvP",
+      "ranked_match_daily_pool": "digital_pvp_5",
+      "own_ranked_matches_per_day": 2,
+      "pair_first_settled_per_day": 2
+    },
+    "varezhka": {
+      "success": 10,
+      "incomplete": 0,
+      "requires": "two crossings and own executor+observer contribution and connected at settle",
+      "positive_sessions_per_day": 2,
+      "same_composition_first_settled_per_day": 2
+    },
+    "adventure": {
+      "walk": "min(30,floor(accepted_weighted_progress_utc_day/100))",
+      "first_free_story_per_day": 10,
+      "first_rewarded_new_puzzle_per_day": 10,
+      "day_max": 50,
+      "paid_story": 0,
+      "care": 0,
+      "manual_guest": 0,
+      "node_extra": 0
+    }
+  },
+  "digital_pvp_shared_ranked_matches_per_profile_day": 5,
+  "pair_key": "Sorted two private profile IDs across both digital PvP tables; never client supplied",
+  "composition_key": "Sorted full 2/3/4 profile roster; per-profile receipt eligibility, no guest multiplier",
+  "friend_bot_cancel_interrupted": {
+    "points": 0,
+    "quota": 0,
+    "bot_label_required": true
+  },
+  "membership_at_source_start": true,
+  "no_retroactive_membership_transfer": true,
+  "publication": {
+    "cutoff": "D 00:00 UTC persisted daily job; accepted_utc<cutoff, source_day<=D-1",
+    "delay_days": 1,
+    "min_public_active": 20,
+    "min_closed_active": 3,
+    "raw_private_only": true,
+    "score_rounding": "floor(raw/10)*10",
+    "ties": "equal rounded points have competition rank 1,1,3; no hidden tiebreak",
+    "avatar": "common_catalogue_only",
+    "alias": "HMAC(profile,scope,community,season)",
+    "no_profile_links": true,
+    "no_fake_rows": true,
+    "hide_again_after_deletion_or_below_minimum": true
+  },
+  "aggregate": {
+    "kind": "informational rounded arithmetic mean of same-table eligible cohort; not extra leaderboard or sum",
+    "minimum_applies": true,
+    "no_cross_table_sum": true
+  },
+  "season_reset": {
+    "season_points": 0,
+    "hero_xp": "unchanged",
+    "trust": "unchanged",
+    "inventory": "unchanged",
+    "meaningful_days": "unchanged",
+    "elo_soft_reset": "not_applicable"
+  },
+  "late_offline": "Recompute original source day and original season/membership, publish on next cutoff only; 72h delivery window; no client-day quota reset",
+  "private_family_rewards": "none in these tables; support/share/invitations do not mint XP/steps/points"
+}

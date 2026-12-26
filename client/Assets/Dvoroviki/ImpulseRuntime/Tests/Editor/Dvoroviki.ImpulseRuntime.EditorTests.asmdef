@@ -1,0 +1,26 @@
+{
+  "name": "Dvoroviki.ImpulseRuntime.EditorTests",
+  "rootNamespace": "Dvoroviki.ImpulseRuntime.Tests.Editor",
+  "references": [
+    "Dvoroviki.ImpulseRuntime.Client",
+    "Dvoroviki.ImpulseRuntime.Editor",
+    "Dvoroviki.Headquarters.Client"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Headquarters.dll",
+    "Progression.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

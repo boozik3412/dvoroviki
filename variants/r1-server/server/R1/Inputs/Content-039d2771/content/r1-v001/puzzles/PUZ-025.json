@@ -1,0 +1,135 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "puzzle_id": "PUZ-025",
+  "puzzle_type": "lyuma_sequence",
+  "difficulty": "intro",
+  "title": "Три карточки журнала",
+  "prompt": "Восстанови порядок карточек. Следуй подсказкам Люмы, спешить не нужно.",
+  "definition": {
+    "cards": [
+      {
+        "id": "look",
+        "label": "Посмотреть на рисунок"
+      },
+      {
+        "id": "notice",
+        "label": "Заметить круглую отметку"
+      },
+      {
+        "id": "draw",
+        "label": "Нарисовать отметку в журнале"
+      }
+    ],
+    "precedence": [
+      [
+        "look",
+        "notice"
+      ],
+      [
+        "notice",
+        "draw"
+      ]
+    ],
+    "initial_order": [
+      "draw",
+      "look",
+      "notice"
+    ],
+    "clues": [
+      "Сначала посмотри на рисунок, потом заметь круглую отметку.",
+      "Сначала заметь круглую отметку, потом нарисуй её в журнале."
+    ]
+  },
+  "hints": [
+    "Карточка «Посмотреть на рисунок» должна быть первой.",
+    "После «Заметить круглую отметку» поставь «Нарисовать отметку в журнале»."
+  ],
+  "author_solution": {
+    "order": [
+      "look",
+      "notice",
+      "draw"
+    ]
+  },
+  "walkthrough": [
+    {
+      "step": 1,
+      "text": "Посмотреть нужно раньше, чем заметить: поставь look."
+    },
+    {
+      "step": 2,
+      "text": "notice идёт после look, но раньше draw."
+    },
+    {
+      "step": 3,
+      "text": "Поставь draw последней. Обе подсказки выполнены."
+    }
+  ],
+  "fixtures": {
+    "positive": [
+      {
+        "id": "ordered",
+        "answer": {
+          "order": [
+            "look",
+            "notice",
+            "draw"
+          ]
+        },
+        "expected": "solved",
+        "explanation": "Оба условия раньше/позже выполнены."
+      }
+    ],
+    "negative": [
+      {
+        "id": "swap",
+        "answer": {
+          "order": [
+            "notice",
+            "look",
+            "draw"
+          ]
+        },
+        "expected": "unsolved",
+        "explanation": "Нельзя заметить отметку раньше карточки look по условию задачи."
+      },
+      {
+        "id": "duplicate",
+        "answer": {
+          "order": [
+            "look",
+            "look",
+            "draw"
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Одна карточка повторилась, другой нет."
+      },
+      {
+        "id": "missing",
+        "answer": {
+          "order": [
+            "look",
+            "draw"
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Нужно использовать все три карточки."
+      }
+    ]
+  },
+  "legacy_source": null
+}

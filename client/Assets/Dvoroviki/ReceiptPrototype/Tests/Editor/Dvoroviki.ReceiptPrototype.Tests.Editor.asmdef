@@ -1,0 +1,14 @@
+{
+  "name": "Dvoroviki.ReceiptPrototype.Tests.Editor",
+  "rootNamespace": "Dvoroviki.ReceiptPrototype.Tests.Editor",
+  "references": ["Dvoroviki.ReceiptPrototype.Client", "Dvoroviki.ReceiptPrototype.Editor"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": true,
+  "defineConstraints": ["DV_INTERNAL_RECEIPT"],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

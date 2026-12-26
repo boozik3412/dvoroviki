@@ -1,0 +1,353 @@
+{
+  "mapping_version": "r1-expedition-map-20261022.1",
+  "rules_version": "r1-expeditions-20261022.1",
+  "source_commit": "039d277131ad6540c747fcb884de06b744dd6a72",
+  "production_usable": false,
+  "id_algorithm": "UUIDv8(first16 SHA256(UTF8(mapping_version+'|'+technical_key))),big-endian,version/variant bits fixed",
+  "regions": [
+    {
+      "id": "fc4b17ec-740a-8a09-835a-dddeb46721ca",
+      "key": "chalk_quarters",
+      "label": "Меловые кварталы",
+      "order": 1
+    },
+    {
+      "id": "cec51fad-cef8-825c-86ee-6c27184e7daa",
+      "key": "puddle_islands",
+      "label": "Острова луж",
+      "order": 2
+    },
+    {
+      "id": "d10f95ac-313f-8eab-bcf3-3593c669462d",
+      "key": "leaf_city",
+      "label": "Листовой город",
+      "order": 3
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "fe47fdba-7a5e-813b-8a37-e1cf53069db0",
+      "runtime_event_id": "0d9b4ef5-7539-81e6-bf56-59e5feea479a",
+      "region_id": "fc4b17ec-740a-8a09-835a-dddeb46721ca",
+      "source_event_id": "EVENT-001",
+      "source_path": "events/EVENT-001.json",
+      "source_sha256": "d36d916e569ed16431c601efc562509d07446ad9e983253079cabba7cdd86472",
+      "node_order": 1,
+      "threshold": 500,
+      "item_ids": [
+        "cbc375c7-35d2-86fd-bdbc-9c0be245c525"
+      ]
+    },
+    {
+      "node_id": "c82d1531-bc4f-8aef-b881-067cb395bfc0",
+      "runtime_event_id": "fae169e1-4b92-80a2-8eb9-bf5ccbd1f258",
+      "region_id": "fc4b17ec-740a-8a09-835a-dddeb46721ca",
+      "source_event_id": "DV-CONTENT002-E1500",
+      "source_path": "events/DV-CONTENT002-E1500.json",
+      "source_sha256": "1d5bac7a1c01e06f8cdb9204d6282dd83fc95f0d8146be5727a71f17bac9034b",
+      "node_order": 2,
+      "threshold": 1500,
+      "item_ids": [
+        "3dfa0e26-5b33-8e25-a528-c9a3cf1a4613"
+      ]
+    },
+    {
+      "node_id": "8e59f094-89f4-88cb-9182-46b45de5a8cb",
+      "runtime_event_id": "f1a939a5-892f-853f-98f5-2786587cb093",
+      "region_id": "fc4b17ec-740a-8a09-835a-dddeb46721ca",
+      "source_event_id": "DV-CONTENT002-E3000",
+      "source_path": "events/DV-CONTENT002-E3000.json",
+      "source_sha256": "a9edde5f7cb8c1be4d437ac7e7926a9e40093afd2b1622cb1b5ba35a8ef12145",
+      "node_order": 3,
+      "threshold": 3000,
+      "item_ids": [
+        "03277717-e15a-8e16-9ba5-6c40bf72eca6"
+      ]
+    },
+    {
+      "node_id": "1053210b-d72f-8fe0-8aeb-3ed3dbc7e699",
+      "runtime_event_id": "2f6116d6-67ce-8d72-adb9-c04868dede23",
+      "region_id": "fc4b17ec-740a-8a09-835a-dddeb46721ca",
+      "source_event_id": "DV-CONTENT002-E5000",
+      "source_path": "events/DV-CONTENT002-E5000.json",
+      "source_sha256": "1b5f13cf398c09eca96ebfe75590ae56840aa77c18249b0f8a1427acb95c9bcd",
+      "node_order": 4,
+      "threshold": 5000,
+      "item_ids": [
+        "06106ff4-75ed-8ae6-952c-18a6f3df838d",
+        "2905dba1-8c0c-8423-bd65-de0c63dae841"
+      ]
+    },
+    {
+      "node_id": "5694eccc-c076-83f9-9d2d-69f2f9cb05a7",
+      "runtime_event_id": "fd9a6445-a4cc-8f4d-a9df-eaadf7e16886",
+      "region_id": "cec51fad-cef8-825c-86ee-6c27184e7daa",
+      "source_event_id": "R1-LUZH-E500",
+      "source_path": "events/R1-LUZH-E500.json",
+      "source_sha256": "4f73499b87b195fa17da21b2532204b7372e44c2d86b045cbcb9158557c52ed2",
+      "node_order": 1,
+      "threshold": 500,
+      "item_ids": [
+        "0d2b2c43-0eb7-8f62-a7f1-00f2df7356ff"
+      ]
+    },
+    {
+      "node_id": "4f544aa3-05fb-8e7e-ab64-d762f854a8d3",
+      "runtime_event_id": "a583beaa-6ea1-8414-bdbd-dfd57be1c3e8",
+      "region_id": "cec51fad-cef8-825c-86ee-6c27184e7daa",
+      "source_event_id": "R1-LUZH-E1500",
+      "source_path": "events/R1-LUZH-E1500.json",
+      "source_sha256": "117bc4d1e6c8ca33b566237dd25de3324162d930bd3d6c7ac76c3ca8c723e74b",
+      "node_order": 2,
+      "threshold": 1500,
+      "item_ids": [
+        "784223cd-91b2-8f94-bb58-6a91dd6dc335"
+      ]
+    },
+    {
+      "node_id": "513364e1-0a30-8e30-9ce9-a18836b77840",
+      "runtime_event_id": "cefd7a98-4d65-85ea-8f0d-738565120cc5",
+      "region_id": "cec51fad-cef8-825c-86ee-6c27184e7daa",
+      "source_event_id": "R1-LUZH-E3000",
+      "source_path": "events/R1-LUZH-E3000.json",
+      "source_sha256": "6f8e4ffdeba078d35fc27a79d7f9a6bccae5945e68875c7125ae57c4dcb2fc86",
+      "node_order": 3,
+      "threshold": 3000,
+      "item_ids": [
+        "03277717-e15a-8e16-9ba5-6c40bf72eca6"
+      ]
+    },
+    {
+      "node_id": "19e13211-092e-8f7c-8bf3-a29e3cd746b2",
+      "runtime_event_id": "ed8385c8-cc79-81f2-925d-6d39228155a1",
+      "region_id": "cec51fad-cef8-825c-86ee-6c27184e7daa",
+      "source_event_id": "R1-LUZH-E5000",
+      "source_path": "events/R1-LUZH-E5000.json",
+      "source_sha256": "76b41b1be59960c29b318c781ddc315b0bbaaf35615324a7dc8f2dea5ac5bd15",
+      "node_order": 4,
+      "threshold": 5000,
+      "item_ids": [
+        "ba3a3d15-bcb9-87b9-a45d-f6b4aba0a3f8",
+        "67fd91e7-9748-8136-967d-71672865769e"
+      ]
+    },
+    {
+      "node_id": "095bbb8d-2a44-857e-a24b-31e063559dca",
+      "runtime_event_id": "f1e3b6d9-8be8-84a7-88f8-50b4041232d8",
+      "region_id": "d10f95ac-313f-8eab-bcf3-3593c669462d",
+      "source_event_id": "R1-LEAF-E500",
+      "source_path": "events/R1-LEAF-E500.json",
+      "source_sha256": "d7d027031d8bdc10c97978c81ed070fc1978d950441763ba3c28c75ec1822477",
+      "node_order": 1,
+      "threshold": 500,
+      "item_ids": [
+        "5236bf88-8136-8676-9e93-7f3f950a5b60"
+      ]
+    },
+    {
+      "node_id": "1b8f7761-391c-85b9-acbc-648d76081dd0",
+      "runtime_event_id": "c6096317-9adc-8fd5-97ca-c1fa2edf4e47",
+      "region_id": "d10f95ac-313f-8eab-bcf3-3593c669462d",
+      "source_event_id": "R1-LEAF-E1500",
+      "source_path": "events/R1-LEAF-E1500.json",
+      "source_sha256": "2045de7827398e3fe1e1d231d612a5cf7544cc3b12071bc8c4b3be4fbb0e1963",
+      "node_order": 2,
+      "threshold": 1500,
+      "item_ids": [
+        "7f8a6119-745c-84bf-85fa-86723716f920"
+      ]
+    },
+    {
+      "node_id": "4d6f6fb3-76be-8010-9738-e0d9994a33c3",
+      "runtime_event_id": "2a1da9da-4e37-8ab0-87aa-b2489ed6be5c",
+      "region_id": "d10f95ac-313f-8eab-bcf3-3593c669462d",
+      "source_event_id": "R1-LEAF-E3000",
+      "source_path": "events/R1-LEAF-E3000.json",
+      "source_sha256": "887b4861eec353c967ef0c0bbc7d789621171fa1f8a84ed7398ed3968770a751",
+      "node_order": 3,
+      "threshold": 3000,
+      "item_ids": [
+        "03277717-e15a-8e16-9ba5-6c40bf72eca6"
+      ]
+    },
+    {
+      "node_id": "2eb76498-3278-8419-98b2-12e41fb0f706",
+      "runtime_event_id": "42d9dc82-dfe4-8be7-bb7e-26c1eb368efc",
+      "region_id": "d10f95ac-313f-8eab-bcf3-3593c669462d",
+      "source_event_id": "R1-LEAF-E5000",
+      "source_path": "events/R1-LEAF-E5000.json",
+      "source_sha256": "77bd684b9bf3c40ed15902021d821c5613d6cb987cd0965779ff456767742685",
+      "node_order": 4,
+      "threshold": 5000,
+      "item_ids": [
+        "4170305e-42e2-8659-91c7-f7b6184a9085",
+        "4bcbdb1d-fdda-876a-b652-da0dc2383f77"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "03277717-e15a-8e16-9ba5-6c40bf72eca6",
+      "kind": "module",
+      "title": "Меловой след",
+      "price_sparks": 0
+    },
+    {
+      "id": "06106ff4-75ed-8ae6-952c-18a6f3df838d",
+      "kind": "story_fragment",
+      "title": "Фрагмент истории",
+      "price_sparks": 0
+    },
+    {
+      "id": "0d2b2c43-0eb7-8f62-a7f1-00f2df7356ff",
+      "kind": "sticker",
+      "title": "Синий круг",
+      "price_sparks": 0
+    },
+    {
+      "id": "168ab6e7-6ebb-8874-b5da-4a4e12c0b7e8",
+      "kind": "decor",
+      "title": "Панно «Место для продолжения»",
+      "placement": "wall",
+      "price_sparks": 120,
+      "source_catalog_id": "HQ-R1-012"
+    },
+    {
+      "id": "2905dba1-8c0c-8423-bd65-de0c63dae841",
+      "kind": "talisman",
+      "title": "Первый маршрут",
+      "price_sparks": 0
+    },
+    {
+      "id": "3dfa0e26-5b33-8e25-a528-c9a3cf1a4613",
+      "kind": "decor",
+      "title": "Меловая рамка для находок",
+      "placement": "wall",
+      "price_sparks": 60,
+      "source_catalog_id": "HQ-R1-005"
+    },
+    {
+      "id": "4170305e-42e2-8659-91c7-f7b6184a9085",
+      "kind": "story_fragment",
+      "title": "Фрагмент истории",
+      "price_sparks": 0
+    },
+    {
+      "id": "450dd85b-7c00-8f39-b45e-d654bbd0895d",
+      "kind": "decor",
+      "title": "Светильник «Тёплый круг»",
+      "placement": "shelf",
+      "price_sparks": 30,
+      "source_catalog_id": "HQ-R1-004"
+    },
+    {
+      "id": "4bcbdb1d-fdda-876a-b652-da0dc2383f77",
+      "kind": "souvenir",
+      "title": "Круг разных игр",
+      "price_sparks": 0
+    },
+    {
+      "id": "4dcb85c6-b823-89f8-b67f-56092f7fe842",
+      "kind": "decor",
+      "title": "Постер «Разные дорожки»",
+      "placement": "wall",
+      "price_sparks": 30,
+      "source_catalog_id": "HQ-R1-003"
+    },
+    {
+      "id": "5236bf88-8136-8676-9e93-7f3f950a5b60",
+      "kind": "sticker",
+      "title": "Листовая дорожка",
+      "price_sparks": 0
+    },
+    {
+      "id": "67fd91e7-9748-8136-967d-71672865769e",
+      "kind": "souvenir",
+      "title": "Волна на ладони",
+      "price_sparks": 0
+    },
+    {
+      "id": "784223cd-91b2-8f94-bb58-6a91dd6dc335",
+      "kind": "decor",
+      "title": "Подвеска бумажных лодочек",
+      "placement": "ceiling",
+      "price_sparks": 120,
+      "source_catalog_id": "HQ-R1-011"
+    },
+    {
+      "id": "7f8a6119-745c-84bf-85fa-86723716f920",
+      "kind": "decor",
+      "title": "Ширма двух узоров",
+      "placement": "floor",
+      "price_sparks": 60,
+      "source_catalog_id": "HQ-R1-006"
+    },
+    {
+      "id": "872267af-cd0c-879d-b0cb-2f7a868cddbd",
+      "kind": "decor",
+      "title": "Подставка для журнала",
+      "placement": "shelf",
+      "price_sparks": 60,
+      "source_catalog_id": "HQ-R1-008"
+    },
+    {
+      "id": "a66b5fde-0575-8cd6-b085-eebe37b419b0",
+      "kind": "decor",
+      "title": "Подушка «Спокойный вечер»",
+      "placement": "floor",
+      "price_sparks": 60,
+      "source_catalog_id": "HQ-R1-007"
+    },
+    {
+      "id": "b1ee9394-990c-814a-ad98-244e64124364",
+      "kind": "decor",
+      "title": "Ковёр «Три вымышленных региона»",
+      "placement": "floor",
+      "price_sparks": 120,
+      "source_catalog_id": "HQ-R1-009"
+    },
+    {
+      "id": "ba3a3d15-bcb9-87b9-a45d-f6b4aba0a3f8",
+      "kind": "story_fragment",
+      "title": "Фрагмент истории",
+      "price_sparks": 0
+    },
+    {
+      "id": "cbc375c7-35d2-86fd-bdbc-9c0be245c525",
+      "kind": "sticker",
+      "title": "Первый след",
+      "price_sparks": 0
+    },
+    {
+      "id": "d8168cd5-000e-8afd-b284-7cf109d45c29",
+      "kind": "decor",
+      "title": "Коврик «Точка старта»",
+      "placement": "floor",
+      "price_sparks": 30,
+      "source_catalog_id": "HQ-R1-001"
+    },
+    {
+      "id": "f75b2cbd-79ae-8689-87e3-d011eeff7e8a",
+      "kind": "decor",
+      "title": "Полка для маленьких находок",
+      "placement": "shelf",
+      "price_sparks": 30,
+      "source_catalog_id": "HQ-R1-002"
+    },
+    {
+      "id": "f7e3b922-0888-8a4d-a6a2-03a5090a01e3",
+      "kind": "decor",
+      "title": "Часы без спешки",
+      "placement": "wall",
+      "price_sparks": 120,
+      "source_catalog_id": "HQ-R1-010"
+    }
+  ],
+  "equipment_examples": {
+    "module_item_id": "03277717-e15a-8e16-9ba5-6c40bf72eca6",
+    "talisman_item_id": "2905dba1-8c0c-8423-bd65-de0c63dae841",
+    "numeric_bonus": 0
+  },
+  "semantics": "Room find and identically titled decor share one item; module repeats are already-owned with no conversion; first souvenir is the existing powerless First Route talisman. Editorial/art/rights acceptance remains separate."
+}
+

@@ -1,0 +1,16 @@
+{
+  "name": "Dvoroviki.StoriesPuzzles.Client",
+  "rootNamespace": "Dvoroviki.StoriesPuzzles.Client",
+  "references": [
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

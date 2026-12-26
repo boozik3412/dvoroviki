@@ -1,0 +1,306 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "shape_status": "stable_checkpoint",
+  "product_status": "OWNER_DECISION_PENDING",
+  "purpose": "Static versioned integration data, not a network API or automatic publication approval.",
+  "conventions": {
+    "encoding": "UTF-8",
+    "newlines": "LF",
+    "integers": "JSON integers only; bool is not an integer",
+    "unknown_fields": "reject except documented legacy_source definition",
+    "ids": "case-sensitive stable local IDs; not canonical runtime IDs until reviewed mapping",
+    "status": "Every content object has the common status object; draft is not production entitlement.",
+    "hashes": "manifest pins SHA-256 of exact file bytes; manifest never hashes itself.",
+    "quota_clock": "Server UTC; client clock never resets novelty.",
+    "answer_validation": "Accept every rule-valid answer, not just stored author_solution."
+  },
+  "common": {
+    "fields": {
+      "schema_version": "constant r1-content-1",
+      "content_version": "constant r1-v001",
+      "locale": "constant ru",
+      "free": "constant true",
+      "status": "Status"
+    },
+    "Status": {
+      "content": "draft",
+      "editorial": "editorial_pending",
+      "rights": "rights_review_pending",
+      "age": "specialist_review_pending",
+      "owner": "pending",
+      "art": "not_delivered",
+      "audio": "not_delivered",
+      "runtime": "NOT_RUN"
+    }
+  },
+  "objects": {
+    "Story": {
+      "required": [
+        "schema_version",
+        "content_version",
+        "locale",
+        "free",
+        "status",
+        "story_id",
+        "content_id",
+        "story_family",
+        "title",
+        "presentations",
+        "legacy_source"
+      ],
+      "fields": {
+        "story_id": "STORY-001..STORY-012",
+        "content_id": "stable family content key",
+        "story_family": "one lifetime novelty key across both presentations",
+        "title": "nonempty Russian string",
+        "presentations": "exactly two Presentation records ordered 7-9 then 10-12",
+        "legacy_source": "null or {path,revision}; immutable old gameplay fields preserved in 10-12 presentation"
+      },
+      "Presentation": {
+        "fields": {
+          "presentation_id": "<story_id>:<age_band>:r1-v001",
+          "age_band": "7-9 | 10-12 (draft presentation, not age certification)",
+          "version": "r1-v001",
+          "source_kind": "authored_draft | adapted_draft | legacy_unchanged",
+          "pages": "ordered nonempty [{id:page-01,order:1,text:Russian string},...] (4..6)",
+          "factual_question": "{prompt,options:[{id:A|B|C,text,is_correct:boolean,explanation}]}; exactly one true; order varies by story",
+          "open_question": "{prompt,optional:true,skippable:true,answer_storage:none,graded:false}",
+          "reactions": "{selected,after_correct,after_explanation,after_skip_open,evening}: strings"
+        }
+      }
+    },
+    "Puzzle": {
+      "required": [
+        "schema_version",
+        "content_version",
+        "locale",
+        "free",
+        "status",
+        "puzzle_id",
+        "puzzle_type",
+        "difficulty",
+        "title",
+        "prompt",
+        "definition",
+        "hints",
+        "author_solution",
+        "walkthrough",
+        "fixtures",
+        "legacy_source"
+      ],
+      "fields": {
+        "puzzle_id": "PUZ-001..PUZ-036; 001..006 unchanged maps",
+        "puzzle_type": "route | energy_network | lyuma_sequence",
+        "difficulty": "intro | practice | challenge; four of each per type",
+        "title": "Russian string",
+        "prompt": "Russian string",
+        "definition": "closed union selected by puzzle_type (below)",
+        "hints": "exactly 2 ordered nonempty Russian strings; free",
+        "author_solution": "typed answer union",
+        "walkthrough": "nonempty ordered [{step:integer,text:string}]",
+        "fixtures": "{positive:[Case],negative:[Case]}; Case={id,answer,expected:solved|unsolved|invalid,explanation}",
+        "legacy_source": "null or {path,entry_id}; first six definitions exactly equal original JSON entry"
+      }
+    },
+    "RouteDefinition": {
+      "fields": {
+        "id": "same puzzle_id",
+        "size": "integer4..6",
+        "start": "[int x,int y]",
+        "goal": "[int x,int y], distinct from start",
+        "blocked": "unique coordinate pairs within board excluding endpoints",
+        "solution": "nonempty array U|R|D|L, maximum12",
+        "hint": "original first hint or authored string"
+      },
+      "answer": {
+        "commands": "array U|R|D|L, 1..12; unknown token/wrong type/empty/overlong invalid"
+      },
+      "semantics": "Apply sequentially. First boundary/wall hit halts with unsolved; do not skip through it. Solved iff all commands applied and final position is goal. Coordinates x right/y down from0; no shortest-path requirement."
+    },
+    "EnergyDefinition": {
+      "fields": {
+        "nodes": "unique node IDs string A..L (4..12)",
+        "source": "one node ID",
+        "targets": "unique non-source marked node IDs, nonempty",
+        "edges": "unique undirected node pairs, no self edges; no implicit geometric connections",
+        "positions": "[{id,x:int,y:int}] one per node, distinct positions",
+        "max_edges": "positive integer <= allowed edges count"
+      },
+      "answer": {
+        "edges": "array of unique allowed undirected pairs, length0..max_edges"
+      },
+      "semantics": "Solved iff each marked target is graph-reachable from source through selected edges. Empty/disconnected answer is unsolved. Unknown/self/duplicate edge, bool/count/type mismatch or excess length is invalid. Edge orientation/order irrelevant. Cycles/unused branches allowed within budget; not equality to stored tree. This is a fictional light graph, not real electrical instruction."
+    },
+    "SequenceDefinition": {
+      "fields": {
+        "cards": "unique [{id:string,label:Russian string}]",
+        "precedence": "unique directed [before,after] ID pairs, acyclic",
+        "initial_order": "permutation of all card IDs",
+        "clues": "one Russian before/after sentence per precedence edge"
+      },
+      "answer": {
+        "order": "permutation of all card IDs, once each"
+      },
+      "semantics": "Solved iff every before/after constraint holds. Any valid topological order accepted. Repeated/missing/foreign ID or wrong type invalid, complete order breaking a constraint unsolved. No speed/memory/reading rating."
+    },
+    "Event": {
+      "required": [
+        "schema_version",
+        "content_version",
+        "locale",
+        "free",
+        "status",
+        "event_id",
+        "event_family",
+        "region_key",
+        "node_order",
+        "payload",
+        "legacy_source"
+      ],
+      "fields": {
+        "event_id": "local source ID; legacy first four retained exactly",
+        "event_family": "stable narrative family key",
+        "region_key": "chalk_quarters | puddle_islands | leaf_city",
+        "node_order": "1..4",
+        "payload": "EventPayload below; old four payloads exactly preserved",
+        "legacy_source": "null or {path,revision}"
+      }
+    },
+    "EventPayload": {
+      "fields": {
+        "schema_version": "integer1 (legacy format)",
+        "fixture_kind": "local_expedition_event",
+        "source_id": "same event_id",
+        "source_id_kind": "existing_draft_event_id | local_editorial_id",
+        "source_path": "existing or new source file path",
+        "display_title": "Russian string",
+        "content_status": "draft",
+        "editorial_status": "editorial_pending",
+        "rights_status": "rights_review_pending",
+        "owner_status": "owner_acceptance_pending",
+        "runtime_status": "NOT_RUN",
+        "runtime_schema": "false",
+        "runtime_event_id": "null",
+        "region_label": "Russian region name",
+        "region_id": "null",
+        "node_order": "1..4",
+        "threshold": "{value:500|1500|3000|5000,unit:accumulated_weighted_expedition_progress}",
+        "progress_resets_between_days": "false",
+        "progress_resets_between_nodes": "false",
+        "prerequisite_text": "Russian string",
+        "panels": "exactly3 [{order:1..3,text}]",
+        "reply_variants": "exactly2 [{order:1..2,text,fragment_available:boolean}]; both flags equal story_fragment is not null",
+        "reply_variants_equivalent": "true",
+        "outcome_text": "Russian string",
+        "guaranteed_finds": "[{category,item_id:null,working_label:string|null}]",
+        "story_fragment": "null or full Russian text; mandatory on node4",
+        "module_parameters": "null",
+        "module_effect": "null",
+        "opens_once_per": "profile_region_node",
+        "repeat_grants_find": "false",
+        "additional_xp": "0",
+        "additional_sparks": "0",
+        "editorial_open_questions": "array of Russian strings"
+      },
+      "semantics": "Each region uses accumulated weighted thresholds, no daily/node resets, no extra XP/Sparks. Next region follows fourth node. Choices have equal mechanical outcomes. No physical locations/GPS."
+    },
+    "Decor": {
+      "required": [
+        "schema_version",
+        "content_version",
+        "locale",
+        "free",
+        "status",
+        "catalog_id",
+        "runtime_item_id",
+        "title",
+        "description",
+        "placement",
+        "price_sparks",
+        "cash_price",
+        "functional_effect",
+        "source_status"
+      ],
+      "fields": {
+        "catalog_id": "local HQ-R1-001..012",
+        "runtime_item_id": "null (mapping pending)",
+        "title": "Russian string",
+        "description": "Russian string",
+        "placement": "floor | wall | shelf | ceiling",
+        "price_sparks": "30|60|120; exactly four of each (docs/07 baseline, not new balance)",
+        "cash_price": "0",
+        "functional_effect": "none",
+        "source_status": "design_baseline_catalog_draft"
+      },
+      "semantics": "Earned Sparks only, unique permanent profile decoration, no duplicate conversion, no hero strength/unlock advantage. Personal HQ, not shared family corner."
+    }
+  },
+  "legacy_preservation": {
+    "stories": {
+      "ids": [
+        "STORY-001",
+        "STORY-002",
+        "STORY-003"
+      ],
+      "fields_equal_in_presentation_10_12": [
+        "pages",
+        "factual_question",
+        "open_question"
+      ],
+      "families": [
+        "story_bridge",
+        "story_lights",
+        "story_second"
+      ]
+    },
+    "puzzles": {
+      "ids": [
+        "PUZ-001",
+        "PUZ-002",
+        "PUZ-003",
+        "PUZ-004",
+        "PUZ-005",
+        "PUZ-006"
+      ],
+      "definition_equal": "data/puzzle_fixtures.json entry"
+    },
+    "events": {
+      "ids": [
+        "EVENT-001",
+        "DV-CONTENT002-E1500",
+        "DV-CONTENT002-E3000",
+        "DV-CONTENT002-E5000"
+      ],
+      "payload_equal": "corresponding content/p1/expedition-events-source-v001/event*.json"
+    }
+  },
+  "consumer_policy": {
+    "draft_import": "Allowed for technical integration under actor packet; do not publish or reward an unapproved production catalogue.",
+    "required_checks": [
+      "exact version/hash",
+      "ID/family novelty mapping",
+      "all typed answer invariants",
+      "draft/rights/age gates",
+      "server-authoritative reward and dedupe",
+      "profile isolation"
+    ],
+    "not_delivered": [
+      "voice recordings",
+      "illustrations",
+      "hero models/stages",
+      "Unity/HTTP runtime acceptance",
+      "expert age/legal/family acceptance"
+    ],
+    "numeric_owner_proposals": "reports/DV-R1-CONTENT/OWNER-DECISIONS.md is not an active balance table."
+  },
+  "examples": [
+    "examples/story.json",
+    "examples/route.json",
+    "examples/energy-network.json",
+    "examples/sequence.json",
+    "examples/event.json",
+    "examples/decor.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Dvoroviki.R1.PlayModeTests",
+  "rootNamespace": "Dvoroviki.R1.Tests",
+  "references": ["Dvoroviki.R1.Client", "Unity.ugui"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": ["Newtonsoft.Json.dll"],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": ["TestAssemblies"]
+}

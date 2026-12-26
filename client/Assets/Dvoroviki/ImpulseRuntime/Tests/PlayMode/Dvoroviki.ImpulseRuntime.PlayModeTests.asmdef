@@ -1,0 +1,24 @@
+{
+  "name": "Dvoroviki.ImpulseRuntime.PlayModeTests",
+  "rootNamespace": "Dvoroviki.ImpulseRuntime.Tests.PlayMode",
+  "references": [
+    "Dvoroviki.ImpulseRuntime.Client",
+    "Dvoroviki.Headquarters.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Headquarters.dll",
+    "Progression.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

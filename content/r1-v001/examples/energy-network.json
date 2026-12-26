@@ -1,0 +1,179 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "puzzle_id": "PUZ-013",
+  "puzzle_type": "energy_network",
+  "difficulty": "intro",
+  "title": "Две световые дорожки",
+  "prompt": "Соедини источник A с отмеченным огоньком D. Выбирай только показанные связи, не больше двух. Это вымышленный рисунок света.",
+  "definition": {
+    "nodes": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "source": "A",
+    "targets": [
+      "D"
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ],
+      [
+        "C",
+        "D"
+      ]
+    ],
+    "positions": [
+      {
+        "id": "A",
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": "B",
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": "C",
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": "D",
+        "x": 2,
+        "y": 1
+      }
+    ],
+    "max_edges": 2
+  },
+  "hints": [
+    "От A идут две дорожки. Каждая может привести к D.",
+    "Можно выбрать A–B, а затем B–D."
+  ],
+  "author_solution": {
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "D"
+      ]
+    ]
+  },
+  "walkthrough": [
+    {
+      "step": 1,
+      "text": "Выбери A–B: огонёк B связан с источником."
+    },
+    {
+      "step": 2,
+      "text": "Выбери B–D: D связан с A через B. Двух связей достаточно."
+    }
+  ],
+  "fixtures": {
+    "positive": [
+      {
+        "id": "upper",
+        "answer": {
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ]
+        },
+        "expected": "solved",
+        "explanation": "D достижим от A."
+      },
+      {
+        "id": "lower_reversed",
+        "answer": {
+          "edges": [
+            [
+              "D",
+              "C"
+            ],
+            [
+              "C",
+              "A"
+            ]
+          ]
+        },
+        "expected": "solved",
+        "explanation": "Другая допустимая дорожка, порядок и направление пар не важны."
+      }
+    ],
+    "negative": [
+      {
+        "id": "empty",
+        "answer": {
+          "edges": []
+        },
+        "expected": "unsolved",
+        "explanation": "До D нет соединения."
+      },
+      {
+        "id": "shortcut",
+        "answer": {
+          "edges": [
+            [
+              "A",
+              "D"
+            ]
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Связь A–D не показана."
+      },
+      {
+        "id": "duplicate",
+        "answer": {
+          "edges": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "B",
+              "A"
+            ]
+          ]
+        },
+        "expected": "invalid",
+        "explanation": "Одна неориентированная связь указана дважды."
+      }
+    ]
+  },
+  "legacy_source": null
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "balance_version": "balance-0.1.0",
+  "balance_status": "design_baseline",
+  "balance_git_blob": "831de3ba5806c6f760576481eeaf73838e680547",
+  "balance_sha256": "6f72afe709edd159ac683d195413c1aa0d3ac072d75086f482b4b92e0a3689be",
+  "hero_doc_git_blob": "73b09aac24485da6c922e54ce081ecaccc90e0f7",
+  "hero_doc_sha256": "22f983c7e0056611abda3d6eb1e4149618abc58dadf21da06d3e436368a90abd",
+  "day_timezone": "UTC",
+  "hero": { "max_level": 30, "xp_coefficient": 100, "primary_share_percent": 80 },
+  "steps": {
+    "bands": [
+      { "count": 3000, "quarter_weight": 4 },
+      { "count": 3000, "quarter_weight": 2 },
+      { "count": 3000, "quarter_weight": 1 }
+    ],
+    "xp_divisor": 10,
+    "sparks_divisor": 100
+  },
+  "stories": { "xp": [80, 50, 30], "sparks": 5, "daily_limit": 2, "catalog_families": 12 },
+  "puzzles": { "xp": 40, "sparks": 3, "daily_limit": 3, "catalog_unique": 36 },
+  "active": { "base_xp": 30, "win_bonus": 20, "draw_bonus": 10, "sparks": 4, "daily_limit": 5 },
+  "automatic": { "base_xp": 20, "win_bonus": 10, "draw_bonus": 5, "sparks": 2, "daily_limit": 2 },
+  "care": { "xp": 0, "sparks": 0, "trust_daily_cap": 10 },
+  "headquarters": {
+    "need_minimum": 0,
+    "need_maximum": 100,
+    "initial_need": 70,
+    "screen_decay_minutes": 10,
+    "screen_decay_amount": 1,
+    "offline_recovery_minutes": 60,
+    "offline_satiety_floor": 60,
+    "offline_energy_target": 80,
+    "offline_mood_floor": 70,
+    "feed_increase": 20,
+    "play_increase": 20,
+    "clean_increase": 10,
+    "rest_target": 100,
+    "trust_per_unique_action": 2,
+    "care_trust_daily_cap": 6,
+    "trust_milestones": [20, 60, 120]
+  }
+}

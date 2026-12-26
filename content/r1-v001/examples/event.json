@@ -1,0 +1,92 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "event_id": "EVENT-001",
+  "event_family": "chalk_node_500",
+  "region_key": "chalk_quarters",
+  "node_order": 1,
+  "payload": {
+    "schema_version": 1,
+    "fixture_kind": "local_expedition_event",
+    "source_id": "EVENT-001",
+    "source_id_kind": "existing_draft_event_id",
+    "source_path": "docs/17_prototype_content.md",
+    "display_title": "След, который свернул",
+    "content_status": "draft",
+    "editorial_status": "editorial_pending",
+    "rights_status": "rights_review_pending",
+    "owner_status": "owner_acceptance_pending",
+    "runtime_status": "NOT_RUN",
+    "runtime_schema": false,
+    "runtime_event_id": null,
+    "region_label": "Меловые кварталы",
+    "region_id": null,
+    "node_order": 1,
+    "threshold": {
+      "value": 500,
+      "unit": "accumulated_weighted_expedition_progress"
+    },
+    "progress_resets_between_days": false,
+    "progress_resets_between_nodes": false,
+    "prerequisite_text": "достигнут первый порог измеренной экспедиции.",
+    "panels": [
+      {
+        "order": 1,
+        "text": "герой замечает на меловой дорожке круглую отметку."
+      },
+      {
+        "order": 2,
+        "text": "две линии расходятся; Глиф показывает маленький след в сторону площади."
+      },
+      {
+        "order": 3,
+        "text": "Импульс прикрепляет рисунок следа в журнал."
+      }
+    ],
+    "reply_variants": [
+      {
+        "order": 1,
+        "text": "Посмотрим внимательнее",
+        "fragment_available": false
+      },
+      {
+        "order": 2,
+        "text": "Спросим у друзей",
+        "fragment_available": false
+      }
+    ],
+    "reply_variants_equivalent": true,
+    "outcome_text": "Импульс прикрепляет рисунок следа в журнал.",
+    "guaranteed_finds": [
+      {
+        "category": "Наклейка в журнал",
+        "item_id": null,
+        "working_label": "Первый след"
+      }
+    ],
+    "story_fragment": null,
+    "module_parameters": null,
+    "module_effect": null,
+    "opens_once_per": "profile_region_node",
+    "repeat_grants_find": false,
+    "additional_xp": 0,
+    "additional_sparks": 0,
+    "editorial_open_questions": []
+  },
+  "legacy_source": {
+    "path": "content/p1/expedition-events-source-v001/event500.json",
+    "revision": "f728142f02aa902898fa0fa501a45ad45f18b594"
+  }
+}

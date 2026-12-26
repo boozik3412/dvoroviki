@@ -1,0 +1,22 @@
+{
+  "name": "Dvoroviki.HeadquartersDelivery.Client",
+  "rootNamespace": "Dvoroviki.HeadquartersDelivery.Client",
+  "references": [
+    "Dvoroviki.Headquarters.Client",
+    "Dvoroviki.StoriesPuzzles.Client",
+    "Dvoroviki.ChalkDuel.Client",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Headquarters.dll",
+    "Progression.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

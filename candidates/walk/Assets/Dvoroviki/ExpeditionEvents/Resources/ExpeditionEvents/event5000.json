@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "fixture_kind": "local_expedition_event",
+  "source_id": "DV-CONTENT002-E5000",
+  "source_id_kind": "local_editorial_id",
+  "source_path": "content/p1/expedition-editorial-v001/EVENTS.md",
+  "display_title": "Четвёртая отметка",
+  "content_status": "draft",
+  "editorial_status": "editorial_pending",
+  "rights_status": "rights_review_pending",
+  "owner_status": "owner_acceptance_pending",
+  "runtime_status": "NOT_RUN",
+  "runtime_schema": false,
+  "runtime_event_id": null,
+  "region_label": "Меловые кварталы",
+  "region_id": null,
+  "node_order": 4,
+  "threshold": {
+    "value": 5000,
+    "unit": "accumulated_weighted_expedition_progress"
+  },
+  "progress_resets_between_days": false,
+  "progress_resets_between_nodes": false,
+  "prerequisite_text": "Профиль впервые достиг порога 5000 накопленного взвешенного прогресса региона; три предыдущих узла доступны",
+  "panels": [
+    {
+      "order": 1,
+      "text": "Герой открывает журнал: отметки трёх пройденных узлов складываются в простой рисунок с пустой четвёртой частью. Такой же рисунок виден на крышке небольшого тайника в вымышленном дворе Меловых кварталов. Тайник уже доступен после достижения узла; искать реальное место не нужно."
+    },
+    {
+      "order": 2,
+      "text": "Герой приподнимает крышку и видит сложенный лист и круглый сувенир с меловым узором. Игрок выбирает, с чего начать: внимательно рассмотреть лист или сначала отметить находку в журнале. Оба варианта сохраняют весь комплект."
+    },
+    {
+      "order": 3,
+      "text": "Герой кладёт рядом фрагмент истории и сувенир, а затем добавляет четвёртую отметку в журнал. Подпись сообщает: «Главный тайник Меловых кварталов найден. Историю можно продолжить позже»."
+    }
+  ],
+  "reply_variants": [
+    {"order": 1, "text": "Откроем лист и прочитаем внимательно", "fragment_available": true},
+    {"order": 2, "text": "Сначала отметим находку в журнале", "fragment_available": true}
+  ],
+  "reply_variants_equivalent": true,
+  "outcome_text": "главный тайник региона найден; четыре узла Меловых кварталов собраны в одну последовательность.",
+  "guaranteed_finds": [
+    {"category": "Фрагмент истории", "item_id": null, "working_label": null},
+    {"category": "региональный сувенир", "item_id": null, "working_label": "Знак четырёх узлов"}
+  ],
+  "story_fragment": "«Первый след оказался не концом загадки, а началом пути. Герой заметил знак, помог тому, кто был рядом, и нашёл обход, когда дорогу преградила меловая стена. Три отметки привели к четвёртой, а в журнале осталось место для следующей истории Меловых кварталов».",
+  "module_parameters": null,
+  "module_effect": null,
+  "opens_once_per": "profile_region_node",
+  "repeat_grants_find": false,
+  "additional_xp": 0,
+  "additional_sparks": 0,
+  "editorial_open_questions": [
+    "Утвердить, отредактировать или заменить черновой текст фрагмента до production content.",
+    "Утвердить или заменить название и внешний вид регионального сувенира.",
+    "Проверить понятность связи четырёх узлов без требования помнить детали всех предыдущих комиксов."
+  ]
+}

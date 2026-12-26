@@ -1,0 +1,197 @@
+{
+  "manifest_id": "DV-CONTENT001-PREP-editorial-v001",
+  "manifest_version": 1,
+  "created_on": "2026-09-17",
+  "purpose": "editorial_index_only",
+  "runtime_schema": false,
+  "scope": {
+    "stories": 3,
+    "puzzles": 6,
+    "new_story_plots": 0,
+    "new_puzzle_maps": 0,
+    "new_rewards": 0,
+    "new_mechanics": 0
+  },
+  "statuses": {
+    "content_status": "draft",
+    "workflow_stage": "editorial_pending",
+    "editorial_status": "not_approved",
+    "rights_status": "rights_review_pending"
+  },
+  "source_files": [
+    {
+      "path": "docs/17_prototype_content.md",
+      "sha256": "b10f9101ee9fd1d406c0821d3f9fb450842cf8ad122abb7622322b4addd1ad60"
+    },
+    {
+      "path": "docs/04_reading_puzzles.md",
+      "sha256": "1a73e3a2182ee6296164eb1d65d7e334327458fa0359e00a1e0993145c7fdc56"
+    },
+    {
+      "path": "docs/08_ux_art_content.md",
+      "sha256": "c7cf46bd241963cb05b32e5781a37067f0a764e93daf4686f3034d31660f65cb"
+    },
+    {
+      "path": "data/puzzle_fixtures.json",
+      "sha256": "2c5968afd0cd4d9086c894e583b6189a70cca61b1af4b7efacb53a22424323b9"
+    },
+    {
+      "path": "data/content_catalog.json",
+      "sha256": "75a111c5f7fbd78d7a1e42a83d5c2d131ab34fde7b91fda7d44abe91a5c78891"
+    }
+  ],
+  "reward_contract": {
+    "story_xp_by_family_completion": [
+      80,
+      50,
+      30
+    ],
+    "story_sparks": 5,
+    "puzzle_first_solve_xp": 40,
+    "puzzle_first_solve_sparks": 3,
+    "help_reduces_reward": false,
+    "changed_by_editorial_version": false
+  },
+  "entries": [
+    {
+      "id": "STORY-001",
+      "kind": "story",
+      "story_family": "story_bridge",
+      "editorial_version": "editorial-v001",
+      "source": "docs/17_prototype_content.md",
+      "source_sha256": "b10f9101ee9fd1d406c0821d3f9fb450842cf8ad122abb7622322b4addd1ad60",
+      "card": "content/p1/editorial-v001/STORIES.md#story-001--мост-который-попросил-помощи",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "id": "STORY-002",
+      "kind": "story",
+      "story_family": "story_lights",
+      "editorial_version": "editorial-v001",
+      "source": "docs/17_prototype_content.md",
+      "source_sha256": "b10f9101ee9fd1d406c0821d3f9fb450842cf8ad122abb7622322b4addd1ad60",
+      "card": "content/p1/editorial-v001/STORIES.md#story-002--окно-с-тремя-огоньками",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "id": "STORY-003",
+      "kind": "story",
+      "story_family": "story_second",
+      "editorial_version": "editorial-v001",
+      "source": "docs/17_prototype_content.md",
+      "source_sha256": "b10f9101ee9fd1d406c0821d3f9fb450842cf8ad122abb7622322b4addd1ad60",
+      "card": "content/p1/editorial-v001/STORIES.md#story-003--второе-место-и-первая-находка",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "id": "PUZ-001",
+      "kind": "puzzle",
+      "editorial_version": "editorial-v001",
+      "source": "data/puzzle_fixtures.json",
+      "source_sha256": "2c5968afd0cd4d9086c894e583b6189a70cca61b1af4b7efacb53a22424323b9",
+      "card": "content/p1/editorial-v001/PUZZLES.md#puz-001",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "id": "PUZ-002",
+      "kind": "puzzle",
+      "editorial_version": "editorial-v001",
+      "source": "data/puzzle_fixtures.json",
+      "source_sha256": "2c5968afd0cd4d9086c894e583b6189a70cca61b1af4b7efacb53a22424323b9",
+      "card": "content/p1/editorial-v001/PUZZLES.md#puz-002",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "id": "PUZ-003",
+      "kind": "puzzle",
+      "editorial_version": "editorial-v001",
+      "source": "data/puzzle_fixtures.json",
+      "source_sha256": "2c5968afd0cd4d9086c894e583b6189a70cca61b1af4b7efacb53a22424323b9",
+      "card": "content/p1/editorial-v001/PUZZLES.md#puz-003",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "id": "PUZ-004",
+      "kind": "puzzle",
+      "editorial_version": "editorial-v001",
+      "source": "data/puzzle_fixtures.json",
+      "source_sha256": "2c5968afd0cd4d9086c894e583b6189a70cca61b1af4b7efacb53a22424323b9",
+      "card": "content/p1/editorial-v001/PUZZLES.md#puz-004",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "id": "PUZ-005",
+      "kind": "puzzle",
+      "editorial_version": "editorial-v001",
+      "source": "data/puzzle_fixtures.json",
+      "source_sha256": "2c5968afd0cd4d9086c894e583b6189a70cca61b1af4b7efacb53a22424323b9",
+      "card": "content/p1/editorial-v001/PUZZLES.md#puz-005",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    },
+    {
+      "id": "PUZ-006",
+      "kind": "puzzle",
+      "editorial_version": "editorial-v001",
+      "source": "data/puzzle_fixtures.json",
+      "source_sha256": "2c5968afd0cd4d9086c894e583b6189a70cca61b1af4b7efacb53a22424323b9",
+      "card": "content/p1/editorial-v001/PUZZLES.md#puz-006",
+      "status": "draft",
+      "editorial_status": "not_approved",
+      "rights_status": "rights_review_pending"
+    }
+  ],
+  "verified": [
+    "five_source_hashes_match_assignment",
+    "three_existing_story_ids_and_families_present",
+    "six_existing_puzzle_ids_present",
+    "canonical_puzzle_fields_preserved_in_source",
+    "author_solutions_replayed",
+    "second_hints_are_limited_two_command_prefixes",
+    "factual_options_and_explanations_documented",
+    "open_questions_have_no_single_correct_score",
+    "reward_values_unchanged"
+  ],
+  "not_run": [
+    "age_specialist_review",
+    "pedagogical_review",
+    "rights_review",
+    "copyediting_approval",
+    "owner_content_acceptance",
+    "child_playtest",
+    "family_pilot",
+    "illustration_review",
+    "voiceover_review",
+    "Unity_runtime",
+    "Android_runtime",
+    "iOS_runtime",
+    "T010_acceptance",
+    "T012_acceptance",
+    "P1_acceptance"
+  ],
+  "scope_exclusions": [
+    "additional_age_adaptations",
+    "fourth_story",
+    "additional_expedition_events",
+    "new_characters",
+    "new_puzzle_maps",
+    "new_rewards",
+    "new_mechanics",
+    "runtime_content_format"
+  ]
+}

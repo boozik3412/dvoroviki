@@ -1,0 +1,25 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "catalog_id": "HQ-R1-002",
+  "runtime_item_id": null,
+  "title": "Полка для маленьких находок",
+  "description": "Низкая полка с тремя отделениями. На ней можно представить наклейки и вымышленные сувениры; сама полка не выдаёт предметы и не расширяет квоты.",
+  "placement": "shelf",
+  "price_sparks": 30,
+  "cash_price": 0,
+  "functional_effect": "none",
+  "source_status": "design_baseline_catalog_draft"
+}

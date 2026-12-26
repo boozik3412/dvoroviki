@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="../R1/R1.csproj" /></ItemGroup>
+  <ItemGroup><Compile Include="../../platform/DV-R1-PLAYABLE/S01/team-loadout01/checks/TeamLoadoutChecks.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../../platform/DV-R1-PLAYABLE/S01/team-loadout01/checks/TeamHostBindingChecks.cs" /></ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../platform/DV-R1-PLAYABLE/S01/team-loadout01/revision-fix08/consumer/*.cs" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed">
+      <HintPath>X:\Workspace\Source\Дворовики\reports\DV-PLAYABLE-C08\BETA01\team-beta01\paired07\managed01\run01\payload\Newtonsoft.Json.dll</HintPath>
+      <Private>true</Private>
+      <SpecificVersion>true</SpecificVersion>
+    </Reference>
+  </ItemGroup>
+</Project>

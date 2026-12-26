@@ -1,0 +1,98 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "event_id": "R1-LUZH-E5000",
+  "event_family": "puddle_islands_node_5000",
+  "region_key": "puddle_islands",
+  "node_order": 4,
+  "payload": {
+    "schema_version": 1,
+    "fixture_kind": "local_expedition_event",
+    "source_id": "R1-LUZH-E5000",
+    "source_id_kind": "local_editorial_id",
+    "source_path": "content/r1-v001/events/R1-LUZH-E5000.json",
+    "display_title": "Лист с зелёной жилкой",
+    "content_status": "draft",
+    "editorial_status": "editorial_pending",
+    "rights_status": "rights_review_pending",
+    "owner_status": "owner_acceptance_pending",
+    "runtime_status": "NOT_RUN",
+    "runtime_schema": false,
+    "runtime_event_id": null,
+    "region_label": "Лужные острова",
+    "region_id": null,
+    "node_order": 4,
+    "threshold": {
+      "value": 5000,
+      "unit": "accumulated_weighted_expedition_progress"
+    },
+    "progress_resets_between_days": false,
+    "progress_resets_between_nodes": false,
+    "prerequisite_text": "Регион «Лужные острова» доступен после четвёртого узла предыдущего региона; накоплено 5000 единиц взвешенного прогресса этого региона, предыдущий узел уже доступен.",
+    "panels": [
+      {
+        "order": 1,
+        "text": "На четвёртой странице синие круги складываются в рисунок конверта. Герой открывает вымышленный тайник в журнале. В нём полный лист истории и небольшой сувенир с волнистой линией."
+      },
+      {
+        "order": 2,
+        "text": "На листе изображён круглый предмет у ворот из листьев. Герой может сначала прочитать текст или отметить конверт на карте. При любом выборе весь лист и сувенир остаются доступны."
+      },
+      {
+        "order": 3,
+        "text": "Герой соединяет наблюдения с двух регионов: меловую отметку и зелёную жилку. Следующий вымышленный разворот называется «Листоград». Фрагмент не превращает рисунок в указание идти к настоящим воротам."
+      }
+    ],
+    "reply_variants": [
+      {
+        "order": 1,
+        "text": "Прочитаем лист до конца",
+        "fragment_available": true
+      },
+      {
+        "order": 2,
+        "text": "Сначала отметим конверт в журнале",
+        "fragment_available": true
+      }
+    ],
+    "reply_variants_equivalent": true,
+    "outcome_text": "Четыре узла Лужных островов завершены; открыт следующий вымышленный регион.",
+    "guaranteed_finds": [
+      {
+        "category": "Фрагмент истории",
+        "item_id": null,
+        "working_label": null
+      },
+      {
+        "category": "региональный сувенир",
+        "item_id": null,
+        "working_label": "Волна на ладони"
+      }
+    ],
+    "story_fragment": "«Синие острова хранили не Мяч, а часть его истории. Круг на бумаге повторился на борту маленькой лодочки, а зелёная линия на обороте оказалась похожа на жилку листа. Герой положил рядом обе зарисовки. Теперь он знал, какой узор искать в следующем рассказе, но не называл догадку готовым ответом.\n\nНа новом развороте виднелись ворота из нарисованных листьев. Под ними была подпись: “Листоград. Для каждой игры найдётся место”. Герой закрыл конверт так, чтобы позже его можно было перечитать целиком».",
+    "module_parameters": null,
+    "module_effect": null,
+    "opens_once_per": "profile_region_node",
+    "repeat_grants_find": false,
+    "additional_xp": 0,
+    "additional_sparks": 0,
+    "editorial_open_questions": [
+      "Принять или отредактировать точные сюжет/название/формулировки до production content.",
+      "Подтвердить возрастную понятность и права; арт и озвучка не изготовлены.",
+      "Канонические event/region/item IDs и эффект модуля остаются OPEN."
+    ]
+  },
+  "legacy_source": null
+}

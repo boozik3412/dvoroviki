@@ -1,0 +1,14 @@
+{
+  "name": "Dvoroviki.ExpeditionEvents.Editor",
+  "rootNamespace": "Dvoroviki.ExpeditionEvents.Client.Editor",
+  "references": ["Dvoroviki.ExpeditionEvents.Client"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "r1-content-1",
+  "content_version": "r1-v001",
+  "locale": "ru",
+  "free": true,
+  "status": {
+    "content": "draft",
+    "editorial": "editorial_pending",
+    "rights": "rights_review_pending",
+    "age": "specialist_review_pending",
+    "owner": "pending",
+    "art": "not_delivered",
+    "audio": "not_delivered",
+    "runtime": "NOT_RUN"
+  },
+  "catalog_id": "HQ-R1-008",
+  "runtime_item_id": null,
+  "title": "Подставка для журнала",
+  "description": "Подставка, на которой видна закрытая обложка журнала. Не публикует записи, не открывает семейную летопись и не передаёт личные события.",
+  "placement": "shelf",
+  "price_sparks": 60,
+  "cash_price": 0,
+  "functional_effect": "none",
+  "source_status": "design_baseline_catalog_draft"
+}

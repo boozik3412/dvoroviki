@@ -1,0 +1,68 @@
+{
+  "manifest_kind": "local_story_source_manifest",
+  "schema_version": 1,
+  "fixture_kind": "local_story_content",
+  "story_id": "STORY-001",
+  "content_id": "story_bridge",
+  "story_family": "story_bridge",
+  "editorial_source": "editorial-v001",
+  "locale": "ru",
+  "status": "draft",
+  "editorial_status": "not_approved",
+  "rights_status": "rights_review_pending",
+  "runtime_schema": false,
+  "server_content_version": "OPEN",
+  "age_variants_approved": false,
+  "files": [
+    {
+      "path": "content/p1/story001-source-v001/SCHEMA.md",
+      "bytes": 8579,
+      "sha256": "37fc15872b8e6b9b14b980324344095b6d64f21a32d11e26ad4e8fd4ca5d4fe0"
+    },
+    {
+      "path": "content/p1/story001-source-v001/story.json",
+      "bytes": 5199,
+      "sha256": "04eb395fb719233d89921ab700e4289768d10bf3668aa80cfc4bbc4c417e50c4"
+    }
+  ],
+  "source_inputs": [
+    {
+      "path": "content/p1/editorial-v001/STORIES.md",
+      "bytes": 23360,
+      "sha256": "b951d2aa46d4564427c24f749b237502c85da0e8f764abbed969e8ee96719398"
+    },
+    {
+      "path": "content/p1/editorial-v001/MANIFEST.json",
+      "bytes": 6595,
+      "sha256": "1b0427b4a31ea0521f3c330640b17593da98e0a1c0cdae213c82cf496ae7f7e0"
+    },
+    {
+      "path": "reports/DV-CONTENT003-HANDOFF/HANDOFF.md",
+      "bytes": 15817,
+      "sha256": "1263b1ac0b7d2312e297abf576f587bc1dd10ad18fb8c87764d27ecd5610d257"
+    },
+    {
+      "path": "docs/17_prototype_content.md",
+      "bytes": 13184,
+      "sha256": "b10f9101ee9fd1d406c0821d3f9fb450842cf8ad122abb7622322b4addd1ad60"
+    }
+  ],
+  "scope": {
+    "page_count": 5,
+    "factual_option_ids": ["A", "B", "C"],
+    "open_question_optional": true,
+    "open_question_skippable": true,
+    "open_answer_storage": "none",
+    "new_text": false,
+    "reward_fields": false,
+    "runtime_implemented": false
+  },
+  "open_contracts": [
+    "server_content_id_and_version_mapping",
+    "story_completed_ticket_and_receipt",
+    "UX-08_navigation",
+    "story_and_puzzle_or_single_activity_decision",
+    "page_position_storage_and_completion_runtime",
+    "age_editorial_rights_owner_acceptance"
+  ]
+}

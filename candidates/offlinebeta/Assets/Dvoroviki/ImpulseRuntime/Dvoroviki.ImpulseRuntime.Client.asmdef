@@ -1,0 +1,17 @@
+{
+  "name": "Dvoroviki.ImpulseRuntime.Client",
+  "rootNamespace": "Dvoroviki.ImpulseRuntime",
+  "references": [
+    "Unity.ugui",
+    "Dvoroviki.ImpulseMobile.Client"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

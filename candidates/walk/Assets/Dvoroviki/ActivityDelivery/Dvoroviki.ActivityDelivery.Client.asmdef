@@ -1,0 +1,16 @@
+{
+  "name": "Dvoroviki.ActivityDelivery.Client",
+  "rootNamespace": "Dvoroviki.ActivityDelivery.Client",
+  "references": [
+    "Dvoroviki.Activity.Client"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
