@@ -139,9 +139,5 @@
   "domain/README.md": "b8ff846c3735172a8bd7728c9809b56e87ae82148f82a13418c96846406cb847",
   "variants/r1-server/domain/README.md": "b8ff846c3735172a8bd7728c9809b56e87ae82148f82a13418c96846406cb847",
   "variants/r1-server/server/R1/README.md": "036042576ad0c8788798c890c6a10bcad9a76d37640e9aac819b3c7aa9f3e93d",
-  "variants/r1-server/server/R1/Inputs/Content-039d2771/content/r1-v001/README.md": "b332047ec80df2378c5009172ab3932ca838e82d607653c5329c2cc0ff1ee6d1",
-  "server/R1/README.md": "d6d9883d0cb36aa12f9c02818675aeea9fed3c09326cb4189b8cd5866b478a5b",
-  "server/R1/Inputs/Content-039d2771/content/r1-v001/README.md": "b332047ec80df2378c5009172ab3932ca838e82d607653c5329c2cc0ff1ee6d1",
-  "content/r1-v001/README.md": "b332047ec80df2378c5009172ab3932ca838e82d607653c5329c2cc0ff1ee6d1",
-  "candidates/offlinebeta/Assets/Dvoroviki/R1/Resources/R1Content/README.md": "b332047ec80df2378c5009172ab3932ca838e82d607653c5329c2cc0ff1ee6d1"
+  "server/R1/README.md": "d6d9883d0cb36aa12f9c02818675aeea9fed3c09326cb4189b8cd5866b478a5b"
 }
